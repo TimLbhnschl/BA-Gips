@@ -18,12 +18,14 @@ public class CsvToModel {
 
 	Root model = null;
 	HashMap<String, CriticalAllergie> CriticalAllergies;
+	HashMap<String, Language> Languages;
 
 	public void convertCsvToModel(final String pathTeams, final String pathDistanceMatrix) {
 		try {
 
 			this.model = RunningdinnermetamodelFactory.eINSTANCE.createRoot();
-
+			this.CriticalAllergies = new HashMap<String, CriticalAllergie>();
+			this.Languages = new HashMap<String, Language>();
 			// reading csv
 			final List<String> lines = new ArrayList<>();
 			for (String l : Files.readAllLines(Paths.get(pathTeams), StandardCharsets.UTF_8)) {
@@ -63,23 +65,35 @@ public class CsvToModel {
 				t.setName(i);
 
 				String language = get(team, mapping, "Language");
-				t.setLanguage(parseEnum(Language.class, language));
+				String[] allLanguages = language.split(",");
+				for(String singleLanguage: allLanguages) {					
+					if(!singleLanguage.isBlank()) {
+						createLanguage(singleLanguage);
+						t.getSpeaks().add(Languages.get(singleLanguage));						
+						//t.setLanguage(Languages.get(sing:leLanguage));
+					}
+				}
 
 				String eatingHabit = get(team, mapping, "EatingHabit");
 				t.setEatingHabit(parseEnum(EatingHabit.class, eatingHabit));
 
 				String environment = get(team, mapping, "Environment");
-				if (!environment.isBlank()) {
-					createCriticalAllergie(environment);
-					t.setHasCriticalAllergiesAtHome(CriticalAllergies.get(environment));
+				String[] allEnvironments = environment.split(",");
+				for(String singleEnvironment : allEnvironments) {
+					if (!singleEnvironment.isBlank()) {
+						createCriticalAllergie(singleEnvironment);
+						t.getHasCriticalAllergiesAtHome().add(CriticalAllergies.get(singleEnvironment));
+					}					
 				}
 
 				String environmentalAllergies = get(team, mapping, "EnvironmentalAllergies");
-				if (!environmentalAllergies.isBlank()) {
-					createCriticalAllergie(environmentalAllergies);
-					t.setHasCriticalAllergiesAtHome(CriticalAllergies.get(environmentalAllergies));
+				String[] allEnvironmentAllergies = environmentalAllergies.split(",");
+				for(String singleEnvironmentAllergie : allEnvironmentAllergies) {
+					if (!singleEnvironmentAllergie.isBlank()) {
+						createCriticalAllergie(singleEnvironmentAllergie);
+						t.getIsAllergicToCriticalAllergie().add(CriticalAllergies.get(singleEnvironmentAllergie));
+					}
 				}
-
 				String foodAllergies = get(team, mapping, "FoodAllergies");
 				if (!foodAllergies.isBlank()) {
 					t.setFoodAllergies(foodAllergies);
@@ -189,6 +203,16 @@ public class CsvToModel {
 			criticalAllergie.setName(criticalAllergieName);
 			CriticalAllergies.put(criticalAllergieName, criticalAllergie);
 			model.getCriticalAllergies().add(criticalAllergie);
+			
+		}
+	}
+	
+	public void createLanguage(String LanguageName) {
+		if(!Languages.containsKey(LanguageName)) {
+			Language language= RunningdinnermetamodelFactory.eINSTANCE.createLanguage();
+			language.setName(LanguageName);
+			Languages.put(LanguageName, language);
+			model.getLanguages().add(language);
 			
 		}
 	}

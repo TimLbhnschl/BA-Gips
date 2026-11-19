@@ -13,7 +13,9 @@
     <eStructuralFeatures xsi:type="ecore:EReference" name="Course" upperBound="-1"
         eType="#//Course" containment="true"/>
     <eStructuralFeatures xsi:type="ecore:EReference" name="criticalAllergies" upperBound="-1"
-        eType="#//CriticalAllergie"/>
+        eType="#//CriticalAllergie" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="Languages" upperBound="-1"
+        eType="#//Language" containment="true"/>
   </eClassifiers>
   <eClassifiers xsi:type="ecore:EClass" name="Team">
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
@@ -21,8 +23,6 @@
     <eStructuralFeatures xsi:type="ecore:EReference" name="isGuestAt" lowerBound="2"
         upperBound="2" eType="#//Course"/>
     <eStructuralFeatures xsi:type="ecore:EReference" name="group" lowerBound="1" eType="#//Group"/>
-    <eStructuralFeatures xsi:type="ecore:EAttribute" name="language" lowerBound="1"
-        upperBound="-1" eType="#//Language"/>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="eatingHabit" lowerBound="1"
         eType="#//EatingHabit"/>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="foodAllergies" upperBound="-1"
@@ -30,9 +30,11 @@
     <eStructuralFeatures xsi:type="ecore:EReference" name="way" upperBound="-1" eType="#//Way"
         containment="true"/>
     <eStructuralFeatures xsi:type="ecore:EReference" name="hasCriticalAllergiesAtHome"
-        eType="#//CriticalAllergie"/>
+        upperBound="-1" eType="#//CriticalAllergie"/>
     <eStructuralFeatures xsi:type="ecore:EReference" name="isAllergicToCriticalAllergie"
-        eType="#//CriticalAllergie"/>
+        upperBound="-1" eType="#//CriticalAllergie"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="speaks" upperBound="-1"
+        eType="#//Language"/>
   </eClassifiers>
   <eClassifiers xsi:type="ecore:EClass" name="Course">
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="meal" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
@@ -51,10 +53,6 @@
     <eStructuralFeatures xsi:type="ecore:EReference" name="teams" upperBound="-1"
         eType="#//Team"/>
   </eClassifiers>
-  <eClassifiers xsi:type="ecore:EEnum" name="Language">
-    <eLiterals name="german"/>
-    <eLiterals name="english" value="1"/>
-  </eClassifiers>
   <eClassifiers xsi:type="ecore:EEnum" name="EatingHabit">
     <eLiterals name="vegan"/>
     <eLiterals name="vegetarian" value="1"/>
@@ -67,6 +65,9 @@
         eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDouble"/>
   </eClassifiers>
   <eClassifiers xsi:type="ecore:EClass" name="CriticalAllergie">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="Name" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Language">
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="Name" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
   </eClassifiers>
 </ecore:EPackage>
