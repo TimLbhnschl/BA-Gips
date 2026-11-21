@@ -1,0 +1,10 @@
+Name;Language;EatingHabit;Environment;EnvironmentalAllergies;FoodAllergies;hosts;mealType;isGuestAt;group
+Team01;english;vegan;Hunde,Katze;Hunde;Nuesse;Course01;;;
+Team02;german;vegetarian;Hunde;Hunde;Laktose;Course02;;;
+Team03;german;vegan;Hunde;Hunde;Gluten;Course03;;;
+Team04;german;vegetarian;;Hunde;Soja;Course04;;;
+Team05;german,english;vegan;Hunde;Hunde;Erdnuesse;Course05;;;
+Team06;german;vegetarian;Hunde;Hunde,Katze;Fisch;Course06;;;
+Team07;german;vegan;Hunde;Hunde,Katze;Sellerie;Course07;;;
+Team08;german,english;vegetarian;Hunde;Hunde;Ei;Course08;;;
+Team09;german;vegan;Hunde;Hunde;Senf;Course09;;;

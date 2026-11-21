@@ -1,0 +1,10 @@
+Name;Language;EatingHabit;Environment;EnvironmentalAllergies;FoodAllergies
+Team01;english;vegan;Hunde,Katze;Hunde;Nuesse
+Team02;german;vegetarian;Hunde;Hunde;Laktose
+Team03;german;vegan;Hunde;Hunde;Gluten
+Team04;german;vegetarian;;Hunde;Soja
+Team05;german,english;vegan;Hunde;Hunde;Erdnuesse
+Team06;german;vegetarian;Hunde;Hunde,Katze;Fisch
+Team07;german;vegan;Hunde;Hunde,Katze;Sellerie
+Team08;german,english;vegetarian;Hunde;Hunde;Ei
+Team09;german;vegan;Hunde;Hunde;Senf

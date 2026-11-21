@@ -64,13 +64,13 @@ constraint {
 
 pattern environmentConflict { 
 	t:Team{
-		-isAllergicToCriticalAllergie -> c
+		-isAllergicToCriticalAllergie -> ca
 	}
 
 	h:Team{
-		-hasCriticalAllergiesAtHome -> c
+		-hasCriticalAllergiesAtHome -> ca
 	}
-	c:CriticalAllergie
+	ca:CriticalAllergie
 }
 
 condition noEnvironmentConflict = forbid environmentConflict 

@@ -1,0 +1,369 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<runningdinnermetamodel:Root xmlns:runningdinnermetamodel="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0">
+  <teams name="1" eatingHabit="vegan" foodAllergies="Nuesse" group="//@groups.1" hosts="//@Course.0" isGuestAt="//@Course.3 //@Course.2" hasCriticalAllergiesAtHome="//@criticalAllergies.0" isAllergicToCriticalAllergie="//@criticalAllergies.0" speaks="//@Languages.0">
+    <way distance="1656.4" destination="//@teams.1" />
+    <way distance="1768.9" destination="//@teams.2" />
+    <way distance="1791.7" destination="//@teams.3" />
+    <way distance="2012.4" destination="//@teams.4" />
+    <way distance="1610.8" destination="//@teams.5" />
+    <way distance="3055.0" destination="//@teams.6" />
+    <way distance="3314.4" destination="//@teams.7" />
+    <way distance="3610.2" destination="//@teams.8" />
+    <way distance="3096.9" destination="//@teams.9" />
+    <way distance="2002.5" destination="//@teams.10" />
+    <way distance="4097.0" destination="//@teams.11" />
+    <way distance="3390.5" destination="//@teams.12" />
+    <way distance="3250.5" destination="//@teams.13" />
+    <way distance="3775.4" destination="//@teams.14" />
+    <way distance="5174.0" destination="//@teams.15" />
+    <way distance="1236.8" destination="//@teams.16" />
+    <way distance="4842.8" destination="//@teams.17" />
+  </teams>
+  <teams name="2" eatingHabit="vegetarian" foodAllergies="Laktose" group="//@groups.1" hosts="//@Course.1" isGuestAt="//@Course.14 //@Course.16" speaks="//@Languages.1">
+    <way destination="//@teams.0" distance="1656.4" />
+    <way distance="312.7" destination="//@teams.2" />
+    <way distance="285.5" destination="//@teams.3" />
+    <way distance="539.9" destination="//@teams.4" />
+    <way distance="833.3" destination="//@teams.5" />
+    <way distance="1551.7" destination="//@teams.6" />
+    <way distance="1658.0" destination="//@teams.7" />
+    <way distance="1965.0" destination="//@teams.8" />
+    <way distance="2050.1" destination="//@teams.9" />
+    <way distance="2101.5" destination="//@teams.10" />
+    <way distance="2471.4" destination="//@teams.11" />
+    <way distance="2004.3" destination="//@teams.12" />
+    <way distance="2604.8" destination="//@teams.13" />
+    <way distance="2767.8" destination="//@teams.14" />
+    <way distance="4209.6" destination="//@teams.15" />
+    <way distance="1458.3" destination="//@teams.16" />
+    <way distance="3186.4" destination="//@teams.17" />
+  </teams>
+  <teams name="3" eatingHabit="vegan" foodAllergies="Gluten" group="//@groups.1" hosts="//@Course.2" isGuestAt="//@Course.4 //@Course.1" hasCriticalAllergiesAtHome="//@criticalAllergies.1" isAllergicToCriticalAllergie="//@criticalAllergies.1" speaks="//@Languages.1 //@Languages.0">
+    <way destination="//@teams.0" distance="1768.9" />
+    <way destination="//@teams.1" distance="312.7" />
+    <way distance="517.7" destination="//@teams.3" />
+    <way distance="323.6" destination="//@teams.4" />
+    <way distance="705.3" destination="//@teams.5" />
+    <way distance="1366.2" destination="//@teams.6" />
+    <way distance="1714.7" destination="//@teams.7" />
+    <way distance="2080.2" destination="//@teams.8" />
+    <way distance="1807.6" destination="//@teams.9" />
+    <way distance="2377.2" destination="//@teams.10" />
+    <way distance="2586.7" destination="//@teams.11" />
+    <way distance="1691.5" destination="//@teams.12" />
+    <way distance="2836.2" destination="//@teams.13" />
+    <way distance="2533.2" destination="//@teams.14" />
+    <way distance="4324.8" destination="//@teams.15" />
+    <way distance="1330.3" destination="//@teams.16" />
+    <way distance="3314.0" destination="//@teams.17" />
+  </teams>
+  <teams name="4" eatingHabit="vegetarian" foodAllergies="Soja" group="//@groups.0" hosts="//@Course.3" isGuestAt="//@Course.5 //@Course.8" speaks="//@Languages.0">
+    <way destination="//@teams.0" distance="1791.7" />
+    <way destination="//@teams.1" distance="285.5" />
+    <way destination="//@teams.2" distance="517.7" />
+    <way distance="744.9" destination="//@teams.4" />
+    <way distance="978.7" destination="//@teams.5" />
+    <way distance="1658.3" destination="//@teams.6" />
+    <way distance="1684.6" destination="//@teams.7" />
+    <way distance="1848.5" destination="//@teams.8" />
+    <way distance="2233.7" destination="//@teams.9" />
+    <way distance="1908.4" destination="//@teams.10" />
+    <way distance="2368.8" destination="//@teams.11" />
+    <way distance="2197.4" destination="//@teams.12" />
+    <way distance="2349.0" destination="//@teams.13" />
+    <way distance="2949.5" destination="//@teams.14" />
+    <way distance="4022.9" destination="//@teams.15" />
+    <way distance="1603.7" destination="//@teams.16" />
+    <way distance="3183.3" destination="//@teams.17" />
+  </teams>
+  <teams name="5" eatingHabit="vegan" foodAllergies="Erdnuesse" group="//@groups.1" hosts="//@Course.4" isGuestAt="//@Course.16 //@Course.6" speaks="//@Languages.1">
+    <way destination="//@teams.0" distance="2012.4" />
+    <way destination="//@teams.1" distance="539.9" />
+    <way destination="//@teams.2" distance="323.6" />
+    <way destination="//@teams.3" distance="744.9" />
+    <way distance="872.6" destination="//@teams.5" />
+    <way distance="1133.0" destination="//@teams.6" />
+    <way distance="1483.5" destination="//@teams.7" />
+    <way distance="1913.3" destination="//@teams.8" />
+    <way distance="1737.4" destination="//@teams.9" />
+    <way distance="2542.7" destination="//@teams.10" />
+    <way distance="2406.2" destination="//@teams.11" />
+    <way distance="1570.6" destination="//@teams.12" />
+    <way distance="2848.4" destination="//@teams.13" />
+    <way distance="2537.1" destination="//@teams.14" />
+    <way distance="4267.0" destination="//@teams.15" />
+    <way distance="1497.6" destination="//@teams.16" />
+    <way distance="3082.9" destination="//@teams.17" />
+  </teams>
+  <teams name="6" eatingHabit="vegetarian" foodAllergies="Fisch" group="//@groups.1" hosts="//@Course.5" isGuestAt="//@Course.11 //@Course.0" speaks="//@Languages.0">
+    <way destination="//@teams.0" distance="1610.8" />
+    <way destination="//@teams.1" distance="833.3" />
+    <way destination="//@teams.2" distance="705.3" />
+    <way destination="//@teams.3" distance="978.7" />
+    <way destination="//@teams.4" distance="872.6" />
+    <way distance="1938.5" destination="//@teams.6" />
+    <way distance="2313.0" destination="//@teams.7" />
+    <way distance="2742.8" destination="//@teams.8" />
+    <way distance="1684.6" destination="//@teams.9" />
+    <way distance="2461.1" destination="//@teams.10" />
+    <way distance="3235.6" destination="//@teams.11" />
+    <way distance="2086.8" destination="//@teams.12" />
+    <way distance="3298.0" destination="//@teams.13" />
+    <way distance="2363.1" destination="//@teams.14" />
+    <way distance="4988.7" destination="//@teams.15" />
+    <way distance="625.0" destination="//@teams.16" />
+    <way distance="3912.3" destination="//@teams.17" />
+  </teams>
+  <teams name="7" eatingHabit="vegan" foodAllergies="Sellerie" group="//@groups.1" hosts="//@Course.6" isGuestAt="//@Course.7 //@Course.17" hasCriticalAllergiesAtHome="//@criticalAllergies.0 //@criticalAllergies.1" isAllergicToCriticalAllergie="//@criticalAllergies.1" speaks="//@Languages.1 //@Languages.0">
+    <way destination="//@teams.0" distance="3055.0" />
+    <way destination="//@teams.1" distance="1551.7" />
+    <way destination="//@teams.2" distance="1366.2" />
+    <way destination="//@teams.3" distance="1658.3" />
+    <way destination="//@teams.4" distance="1133.0" />
+    <way destination="//@teams.5" distance="1938.5" />
+    <way distance="1123.9" destination="//@teams.7" />
+    <way distance="2043.2" destination="//@teams.8" />
+    <way distance="2086.1" destination="//@teams.9" />
+    <way distance="3360.3" destination="//@teams.10" />
+    <way distance="2081.4" destination="//@teams.11" />
+    <way distance="891.9" destination="//@teams.12" />
+    <way distance="3666.1" destination="//@teams.13" />
+    <way distance="2950.3" destination="//@teams.14" />
+    <way distance="4628.7" destination="//@teams.15" />
+    <way distance="2563.5" destination="//@teams.16" />
+    <way distance="2402.2" destination="//@teams.17" />
+  </teams>
+  <teams name="8" eatingHabit="vegetarian" foodAllergies="Ei" group="//@groups.0" hosts="//@Course.7" isGuestAt="//@Course.12 //@Course.1" speaks="//@Languages.1">
+    <way destination="//@teams.0" distance="3314.4" />
+    <way destination="//@teams.1" distance="1658.0" />
+    <way destination="//@teams.2" distance="1714.7" />
+    <way destination="//@teams.3" distance="1684.6" />
+    <way destination="//@teams.4" distance="1483.5" />
+    <way destination="//@teams.5" distance="2313.0" />
+    <way destination="//@teams.6" distance="1123.9" />
+    <way distance="1330.6" destination="//@teams.8" />
+    <way distance="3068.0" destination="//@teams.9" />
+    <way distance="2835.8" destination="//@teams.10" />
+    <way distance="1134.2" destination="//@teams.11" />
+    <way distance="1701.5" destination="//@teams.12" />
+    <way distance="3115.1" destination="//@teams.13" />
+    <way distance="3897.8" destination="//@teams.14" />
+    <way distance="3890.2" destination="//@teams.15" />
+    <way distance="2938.0" destination="//@teams.16" />
+    <way distance="1649.7" destination="//@teams.17" />
+  </teams>
+  <teams name="9" eatingHabit="vegan" foodAllergies="Senf" group="//@groups.1" hosts="//@Course.8" isGuestAt="//@Course.10 //@Course.17" speaks="//@Languages.0">
+    <way destination="//@teams.0" distance="3610.2" />
+    <way destination="//@teams.1" distance="1965.0" />
+    <way destination="//@teams.2" distance="2080.2" />
+    <way destination="//@teams.3" distance="1848.5" />
+    <way destination="//@teams.4" distance="1913.3" />
+    <way destination="//@teams.5" distance="2742.8" />
+    <way destination="//@teams.6" distance="2043.2" />
+    <way destination="//@teams.7" distance="1330.6" />
+    <way distance="3551.0" destination="//@teams.9" />
+    <way distance="2381.0" destination="//@teams.10" />
+    <way distance="602.8" destination="//@teams.11" />
+    <way distance="2748.9" destination="//@teams.12" />
+    <way distance="2526.9" destination="//@teams.13" />
+    <way distance="4380.8" destination="//@teams.14" />
+    <way distance="2988.2" destination="//@teams.15" />
+    <way distance="3367.8" destination="//@teams.16" />
+    <way distance="2066.8" destination="//@teams.17" />
+  </teams>
+  <teams name="10" eatingHabit="vegetarian" foodAllergies="Nuesse" group="//@groups.0" hosts="//@Course.9" isGuestAt="//@Course.4 //@Course.12" speaks="//@Languages.1">
+    <way destination="//@teams.0" distance="3096.9" />
+    <way destination="//@teams.1" distance="2050.1" />
+    <way destination="//@teams.2" distance="1807.6" />
+    <way destination="//@teams.3" distance="2233.7" />
+    <way destination="//@teams.4" distance="1737.4" />
+    <way destination="//@teams.5" distance="1684.6" />
+    <way destination="//@teams.6" distance="2086.1" />
+    <way destination="//@teams.7" distance="3068.0" />
+    <way destination="//@teams.8" distance="3551.0" />
+    <way distance="3963.3" destination="//@teams.10" />
+    <way distance="3990.6" destination="//@teams.11" />
+    <way distance="1703.5" destination="//@teams.12" />
+    <way distance="4553.1" destination="//@teams.13" />
+    <way distance="864.2" destination="//@teams.14" />
+    <way distance="6004.4" destination="//@teams.15" />
+    <way distance="1928.0" destination="//@teams.16" />
+    <way distance="4310.9" destination="//@teams.17" />
+  </teams>
+  <teams name="11" eatingHabit="vegan" foodAllergies="Laktose" group="//@groups.1" hosts="//@Course.10" isGuestAt="//@Course.13 //@Course.0" speaks="//@Languages.0 //@Languages.1">
+    <way destination="//@teams.0" distance="2002.5" />
+    <way destination="//@teams.1" distance="2101.5" />
+    <way destination="//@teams.2" distance="2377.2" />
+    <way destination="//@teams.3" distance="1908.4" />
+    <way destination="//@teams.4" distance="2542.7" />
+    <way destination="//@teams.5" distance="2461.1" />
+    <way destination="//@teams.6" distance="3360.3" />
+    <way destination="//@teams.7" distance="2835.8" />
+    <way destination="//@teams.8" distance="2381.0" />
+    <way destination="//@teams.9" distance="3963.3" />
+    <way distance="2330.9" destination="//@teams.11" />
+    <way distance="3938.5" destination="//@teams.12" />
+    <way distance="1395.4" destination="//@teams.13" />
+    <way distance="4641.7" destination="//@teams.14" />
+    <way distance="3318.8" destination="//@teams.15" />
+    <way distance="2506.4" destination="//@teams.16" />
+    <way distance="3897.7" destination="//@teams.17" />
+  </teams>
+  <teams name="12" eatingHabit="vegetarian" foodAllergies="Gluten" group="//@groups.1" hosts="//@Course.11" isGuestAt="//@Course.13 //@Course.8" hasCriticalAllergiesAtHome="//@criticalAllergies.0" speaks="//@Languages.0">
+    <way destination="//@teams.0" distance="4097.0" />
+    <way destination="//@teams.1" distance="2471.4" />
+    <way destination="//@teams.2" distance="2586.7" />
+    <way destination="//@teams.3" distance="2368.8" />
+    <way destination="//@teams.4" distance="2406.2" />
+    <way destination="//@teams.5" distance="3235.6" />
+    <way destination="//@teams.6" distance="2081.4" />
+    <way destination="//@teams.7" distance="1134.2" />
+    <way destination="//@teams.8" distance="602.8" />
+    <way destination="//@teams.9" distance="3990.6" />
+    <way destination="//@teams.10" distance="2330.9" />
+    <way distance="2659.0" destination="//@teams.12" />
+    <way distance="2391.9" destination="//@teams.13" />
+    <way distance="4820.4" destination="//@teams.14" />
+    <way distance="2848.4" destination="//@teams.15" />
+    <way distance="3860.6" destination="//@teams.16" />
+    <way distance="1678.4" destination="//@teams.17" />
+  </teams>
+  <teams name="13" eatingHabit="vegan" foodAllergies="Soja" group="//@groups.1" hosts="//@Course.12" isGuestAt="//@Course.14 //@Course.6" speaks="//@Languages.1">
+    <way destination="//@teams.0" distance="3390.5" />
+    <way destination="//@teams.1" distance="2004.3" />
+    <way destination="//@teams.2" distance="1691.5" />
+    <way destination="//@teams.3" distance="2197.4" />
+    <way destination="//@teams.4" distance="1570.6" />
+    <way destination="//@teams.5" distance="2086.8" />
+    <way destination="//@teams.6" distance="891.9" />
+    <way destination="//@teams.7" distance="1701.5" />
+    <way destination="//@teams.8" distance="2748.9" />
+    <way destination="//@teams.9" distance="1703.5" />
+    <way destination="//@teams.10" distance="3938.5" />
+    <way destination="//@teams.11" distance="2659.0" />
+    <way distance="4244.2" destination="//@teams.13" />
+    <way distance="2567.8" destination="//@teams.14" />
+    <way distance="5276.5" destination="//@teams.15" />
+    <way distance="2711.7" destination="//@teams.16" />
+    <way distance="2839.3" destination="//@teams.17" />
+  </teams>
+  <teams name="14" eatingHabit="vegetarian" foodAllergies="Erdnuesse" group="//@groups.0" hosts="//@Course.13" isGuestAt="//@Course.3 //@Course.15" speaks="//@Languages.0">
+    <way destination="//@teams.0" distance="3250.5" />
+    <way destination="//@teams.1" distance="2604.8" />
+    <way destination="//@teams.2" distance="2836.2" />
+    <way destination="//@teams.3" distance="2349.0" />
+    <way destination="//@teams.4" distance="2848.4" />
+    <way destination="//@teams.5" distance="3298.0" />
+    <way destination="//@teams.6" distance="3666.1" />
+    <way destination="//@teams.7" distance="3115.1" />
+    <way destination="//@teams.8" distance="2526.9" />
+    <way destination="//@teams.9" distance="4553.1" />
+    <way destination="//@teams.10" distance="1395.4" />
+    <way destination="//@teams.11" distance="2391.9" />
+    <way destination="//@teams.12" distance="4244.2" />
+    <way distance="5268.8" destination="//@teams.14" />
+    <way distance="1955.0" destination="//@teams.15" />
+    <way distance="3745.4" destination="//@teams.16" />
+    <way distance="3990.1" destination="//@teams.17" />
+  </teams>
+  <teams name="15" eatingHabit="vegan" foodAllergies="Fisch" group="//@groups.0" isGuestAt="//@Course.5 //@Course.9" hosts="//@Course.14" isAllergicToCriticalAllergie="//@criticalAllergies.0" hasCriticalAllergiesAtHome="//@criticalAllergies.1" speaks="//@Languages.1 //@Languages.0">
+    <way destination="//@teams.0" distance="3775.4" />
+    <way destination="//@teams.1" distance="2767.8" />
+    <way destination="//@teams.2" distance="2533.2" />
+    <way destination="//@teams.3" distance="2949.5" />
+    <way destination="//@teams.4" distance="2537.1" />
+    <way destination="//@teams.5" distance="2363.1" />
+    <way destination="//@teams.6" distance="2950.3" />
+    <way destination="//@teams.7" distance="3897.8" />
+    <way destination="//@teams.8" distance="4380.8" />
+    <way destination="//@teams.9" distance="864.2" />
+    <way destination="//@teams.10" distance="4641.7" />
+    <way destination="//@teams.11" distance="4820.4" />
+    <way destination="//@teams.12" distance="2567.8" />
+    <way destination="//@teams.13" distance="5268.8" />
+    <way distance="6804.0" destination="//@teams.15" />
+    <way distance="2606.4" destination="//@teams.16" />
+    <way distance="5175.2" destination="//@teams.17" />
+  </teams>
+  <teams name="16" eatingHabit="vegetarian" foodAllergies="Sellerie" group="//@groups.0" isGuestAt="//@Course.10 //@Course.2" hosts="//@Course.15" speaks="//@Languages.0">
+    <way destination="//@teams.0" distance="5174.0" />
+    <way destination="//@teams.1" distance="4209.6" />
+    <way destination="//@teams.2" distance="4324.8" />
+    <way destination="//@teams.3" distance="4022.9" />
+    <way destination="//@teams.4" distance="4267.0" />
+    <way destination="//@teams.5" distance="4988.7" />
+    <way destination="//@teams.6" distance="4628.7" />
+    <way destination="//@teams.7" distance="3890.2" />
+    <way destination="//@teams.8" distance="2988.2" />
+    <way destination="//@teams.9" distance="6004.4" />
+    <way destination="//@teams.10" distance="3318.8" />
+    <way destination="//@teams.11" distance="2848.4" />
+    <way destination="//@teams.12" distance="5276.5" />
+    <way destination="//@teams.13" distance="1955.0" />
+    <way destination="//@teams.14" distance="6804.0" />
+    <way distance="5613.7" destination="//@teams.16" />
+    <way distance="4227.9" destination="//@teams.17" />
+  </teams>
+  <teams name="17" eatingHabit="vegan" foodAllergies="Ei" group="//@groups.1" isGuestAt="//@Course.7 //@Course.9" hosts="//@Course.16" speaks="//@Languages.1">
+    <way destination="//@teams.0" distance="1236.8" />
+    <way destination="//@teams.1" distance="1458.3" />
+    <way destination="//@teams.2" distance="1330.3" />
+    <way destination="//@teams.3" distance="1603.7" />
+    <way destination="//@teams.4" distance="1497.6" />
+    <way destination="//@teams.5" distance="625.0" />
+    <way destination="//@teams.6" distance="2563.5" />
+    <way destination="//@teams.7" distance="2938.0" />
+    <way destination="//@teams.8" distance="3367.8" />
+    <way destination="//@teams.9" distance="1928.0" />
+    <way destination="//@teams.10" distance="2506.4" />
+    <way destination="//@teams.11" distance="3860.6" />
+    <way destination="//@teams.12" distance="2711.7" />
+    <way destination="//@teams.13" distance="3745.4" />
+    <way destination="//@teams.14" distance="2606.4" />
+    <way destination="//@teams.15" distance="5613.7" />
+    <way distance="4537.3" destination="//@teams.17" />
+  </teams>
+  <teams name="18" eatingHabit="vegetarian" foodAllergies="Senf" group="//@groups.0" isGuestAt="//@Course.11 //@Course.15" hosts="//@Course.17" speaks="//@Languages.0">
+    <way destination="//@teams.0" distance="4842.8" />
+    <way destination="//@teams.1" distance="3186.4" />
+    <way destination="//@teams.2" distance="3314.0" />
+    <way destination="//@teams.3" distance="3183.3" />
+    <way destination="//@teams.4" distance="3082.9" />
+    <way destination="//@teams.5" distance="3912.3" />
+    <way destination="//@teams.6" distance="2402.2" />
+    <way destination="//@teams.7" distance="1649.7" />
+    <way destination="//@teams.8" distance="2066.8" />
+    <way destination="//@teams.9" distance="4310.9" />
+    <way destination="//@teams.10" distance="3897.7" />
+    <way destination="//@teams.11" distance="1678.4" />
+    <way destination="//@teams.12" distance="2839.3" />
+    <way destination="//@teams.13" distance="3990.1" />
+    <way destination="//@teams.14" distance="5175.2" />
+    <way destination="//@teams.15" distance="4227.9" />
+    <way destination="//@teams.16" distance="4537.3" />
+  </teams>
+  <groups name="group9_1" size="9" />
+  <groups name="group9_2" size="9" />
+  <Course meal="Main" name="1" />
+  <Course meal="Main" name="2" />
+  <Course meal="Dessert" name="3" />
+  <Course meal="Starter" name="4" />
+  <Course meal="Starter" name="5" />
+  <Course meal="Dessert" name="6" />
+  <Course meal="Main" name="7" />
+  <Course meal="Starter" name="8" />
+  <Course meal="Main" name="9" />
+  <Course meal="Main" name="10" />
+  <Course meal="Starter" name="11" />
+  <Course meal="Starter" name="12" />
+  <Course meal="Dessert" name="13" />
+  <Course meal="Dessert" name="14" />
+  <Course meal="Starter" name="15" />
+  <Course meal="Main" name="16" />
+  <Course meal="Dessert" name="17" />
+  <Course meal="Dessert" name="18" />
+  <criticalAllergies Name="Hunde" />
+  <criticalAllergies Name="Katze" />
+  <Languages Name="german" />
+  <Languages Name="english" />
+</runningdinnermetamodel:Root>

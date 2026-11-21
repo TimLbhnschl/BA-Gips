@@ -218,11 +218,13 @@ public class CsvToModel {
 	}
 
 	public static void main(String[] args) throws IOException {
+		String folder = args[0];
+		System.out.println(folder);
 		CsvToModel converter = new CsvToModel();
-		converter.convertCsvToModel(
-				"./resources/testTeams.csv",
-				"./resources/matrix.csv");
-		converter.save(
-				"./resources/model-in.xmi");
+		String inputTeams = "./resources/" + folder + "/inputCsvTeams.csv";
+		String inputWays = "./resources/" + folder + "/inputCsvWayMatrix.csv";
+		String output = "./resources/" + folder + "/model-in.xmi";
+		converter.convertCsvToModel(inputTeams, inputWays);
+		converter.save(output);
 	}
 }
