@@ -64,6 +64,10 @@ public class CsvToModel {
 				// String name = get(team, mapping, "Name");
 				t.setName(i);
 
+				int age = Integer.parseInt(get(team, mapping, "Age"));
+				t.setAge(age);
+
+				
 				String language = get(team, mapping, "Language");
 				String[] allLanguages = language.split(",");
 				for(String singleLanguage: allLanguages) {					

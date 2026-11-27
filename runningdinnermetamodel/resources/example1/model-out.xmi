@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <runningdinnermetamodel:Root xmlns:runningdinnermetamodel="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0">
-  <teams name="1" eatingHabit="vegan" foodAllergies="Nuesse" hosts="//@Course.0" isAllergicToCriticalAllergie="//@criticalAllergies.0" hasCriticalAllergiesAtHome="//@criticalAllergies.0 //@criticalAllergies.1" speaks="//@Languages.0">
+  <teams name="1" eatingHabit="vegan" foodAllergies="Nuesse" age="25" group="//@groups.0" hosts="//@Course.0" isGuestAt="//@Course.1 //@Course.3" speaks="//@Languages.0">
     <way distance="1656.4" destination="//@teams.1" />
     <way distance="1768.9" destination="//@teams.2" />
     <way distance="1791.7" destination="//@teams.3" />
@@ -10,7 +10,7 @@
     <way distance="3314.4" destination="//@teams.7" />
     <way distance="3610.2" destination="//@teams.8" />
   </teams>
-  <teams name="2" eatingHabit="vegetarian" foodAllergies="Laktose" hosts="//@Course.1" hasCriticalAllergiesAtHome="//@criticalAllergies.0" isAllergicToCriticalAllergie="//@criticalAllergies.0" speaks="//@Languages.1">
+  <teams name="2" eatingHabit="vegetarian" foodAllergies="Laktose" age="25" group="//@groups.0" hosts="//@Course.1" isGuestAt="//@Course.8 //@Course.6" speaks="//@Languages.0">
     <way destination="//@teams.0" distance="1656.4" />
     <way distance="312.7" destination="//@teams.2" />
     <way distance="285.5" destination="//@teams.3" />
@@ -20,7 +20,7 @@
     <way distance="1658.0" destination="//@teams.7" />
     <way distance="1965.0" destination="//@teams.8" />
   </teams>
-  <teams name="3" eatingHabit="vegan" foodAllergies="Gluten" hosts="//@Course.2" hasCriticalAllergiesAtHome="//@criticalAllergies.0" isAllergicToCriticalAllergie="//@criticalAllergies.0" speaks="//@Languages.1">
+  <teams name="3" eatingHabit="vegan" foodAllergies="Gluten" age="25" group="//@groups.0" hosts="//@Course.2" isGuestAt="//@Course.7 //@Course.0" speaks="//@Languages.0">
     <way destination="//@teams.0" distance="1768.9" />
     <way destination="//@teams.1" distance="312.7" />
     <way distance="517.7" destination="//@teams.3" />
@@ -30,7 +30,7 @@
     <way distance="1714.7" destination="//@teams.7" />
     <way distance="2080.2" destination="//@teams.8" />
   </teams>
-  <teams name="4" eatingHabit="vegetarian" foodAllergies="Soja" hosts="//@Course.3" isAllergicToCriticalAllergie="//@criticalAllergies.0" speaks="//@Languages.1">
+  <teams name="4" eatingHabit="vegetarian" foodAllergies="Soja" age="25" group="//@groups.0" hosts="//@Course.3" isGuestAt="//@Course.4 //@Course.5" speaks="//@Languages.0">
     <way destination="//@teams.0" distance="1791.7" />
     <way destination="//@teams.1" distance="285.5" />
     <way destination="//@teams.2" distance="517.7" />
@@ -40,7 +40,7 @@
     <way distance="1684.6" destination="//@teams.7" />
     <way distance="1848.5" destination="//@teams.8" />
   </teams>
-  <teams name="5" eatingHabit="vegan" foodAllergies="Erdnuesse" hosts="//@Course.4" hasCriticalAllergiesAtHome="//@criticalAllergies.0" isAllergicToCriticalAllergie="//@criticalAllergies.0" speaks="//@Languages.1 //@Languages.0">
+  <teams name="5" eatingHabit="vegan" foodAllergies="Erdnuesse" age="25" group="//@groups.0" hosts="//@Course.4" isGuestAt="//@Course.8 //@Course.0" speaks="//@Languages.0">
     <way destination="//@teams.0" distance="2012.4" />
     <way destination="//@teams.1" distance="539.9" />
     <way destination="//@teams.2" distance="323.6" />
@@ -50,7 +50,7 @@
     <way distance="1483.5" destination="//@teams.7" />
     <way distance="1913.3" destination="//@teams.8" />
   </teams>
-  <teams name="6" eatingHabit="vegetarian" foodAllergies="Fisch" hosts="//@Course.5" hasCriticalAllergiesAtHome="//@criticalAllergies.0" isAllergicToCriticalAllergie="//@criticalAllergies.0 //@criticalAllergies.1" speaks="//@Languages.1">
+  <teams name="6" eatingHabit="vegetarian" foodAllergies="Fisch" age="25" group="//@groups.0" isGuestAt="//@Course.1 //@Course.2" hosts="//@Course.5" speaks="//@Languages.0">
     <way destination="//@teams.0" distance="1610.8" />
     <way destination="//@teams.1" distance="833.3" />
     <way destination="//@teams.2" distance="705.3" />
@@ -60,7 +60,7 @@
     <way distance="2313.0" destination="//@teams.7" />
     <way distance="2742.8" destination="//@teams.8" />
   </teams>
-  <teams name="7" eatingHabit="vegan" foodAllergies="Sellerie" hosts="//@Course.6" hasCriticalAllergiesAtHome="//@criticalAllergies.0" isAllergicToCriticalAllergie="//@criticalAllergies.0 //@criticalAllergies.1" speaks="//@Languages.1">
+  <teams name="7" eatingHabit="vegan" foodAllergies="Sellerie" age="25" group="//@groups.0" isGuestAt="//@Course.4 //@Course.2" hosts="//@Course.6" speaks="//@Languages.0">
     <way destination="//@teams.0" distance="3055.0" />
     <way destination="//@teams.1" distance="1551.7" />
     <way destination="//@teams.2" distance="1366.2" />
@@ -70,7 +70,7 @@
     <way distance="1123.9" destination="//@teams.7" />
     <way distance="2043.2" destination="//@teams.8" />
   </teams>
-  <teams name="8" eatingHabit="vegetarian" foodAllergies="Ei" hosts="//@Course.7" hasCriticalAllergiesAtHome="//@criticalAllergies.0" isAllergicToCriticalAllergie="//@criticalAllergies.0" speaks="//@Languages.1 //@Languages.0">
+  <teams name="8" eatingHabit="vegetarian" foodAllergies="Ei" age="25" group="//@groups.0" isGuestAt="//@Course.3 //@Course.6" hosts="//@Course.7" speaks="//@Languages.0 //@Languages.1">
     <way destination="//@teams.0" distance="3314.4" />
     <way destination="//@teams.1" distance="1658.0" />
     <way destination="//@teams.2" distance="1714.7" />
@@ -80,7 +80,7 @@
     <way destination="//@teams.6" distance="1123.9" />
     <way distance="1330.6" destination="//@teams.8" />
   </teams>
-  <teams name="9" eatingHabit="vegan" foodAllergies="Senf" hosts="//@Course.8" hasCriticalAllergiesAtHome="//@criticalAllergies.0" isAllergicToCriticalAllergie="//@criticalAllergies.0" speaks="//@Languages.1">
+  <teams name="9" eatingHabit="vegan" foodAllergies="Senf" age="25" group="//@groups.0" isGuestAt="//@Course.7 //@Course.5" hosts="//@Course.8" speaks="//@Languages.0">
     <way destination="//@teams.0" distance="3610.2" />
     <way destination="//@teams.1" distance="1965.0" />
     <way destination="//@teams.2" distance="2080.2" />
@@ -91,17 +91,15 @@
     <way destination="//@teams.7" distance="1330.6" />
   </teams>
   <groups name="group9_1" size="9" />
-  <Course name="1" />
-  <Course name="2" />
-  <Course name="3" />
-  <Course name="4" />
-  <Course name="5" />
-  <Course name="6" />
-  <Course name="7" />
-  <Course name="8" />
-  <Course name="9" />
-  <criticalAllergies Name="Hunde" />
-  <criticalAllergies Name="Katze" />
-  <Languages Name="english" />
+  <Course meal="Dessert" name="1" />
+  <Course meal="Starter" name="2" />
+  <Course meal="Main" name="3" />
+  <Course meal="Main" name="4" />
+  <Course meal="Starter" name="5" />
+  <Course meal="Dessert" name="6" />
+  <Course meal="Dessert" name="7" />
+  <Course meal="Starter" name="8" />
+  <Course meal="Main" name="9" />
   <Languages Name="german" />
+  <Languages Name="english" />
 </runningdinnermetamodel:Root>

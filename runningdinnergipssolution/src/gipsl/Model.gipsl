@@ -3,27 +3,33 @@ import "platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.e
 
 config {  
 	solver := GUROBI;
-	timeLimit := true [value := 300.0];
+	timeLimit := true [value := 3000.0];
 	randomSeed := true [value := 0];
 	presolve := auto;
 	debugOutput := true;
 	lpOutput := true [path := "./gurobi.lp"];
 }
 
-rule assignTeamToGroup {
-	t : Team {
-		++ -group -> p
-	}
-	
-	p : Group
-}
+//rule assignTeamToGroup {
+//	t : Team {
+//		++ -group -> p
+//	}
+//	
+//	p : Group
+//}
+//
+//mapping teamToGroupAssignment to assignTeamToGroup;
+//
+////Every Team is in exactly one group
+//constraint with Team {
+//	mappings.teamToGroupAssignment->filter(element.nodes.t == context)->sum(element.value) == 1
+//}
 
-mapping teamToGroupAssignment to assignTeamToGroup;
 
-//Every Team is in exactly one group
-constraint with Team {
-	mappings.teamToGroupAssignment->filter(element.nodes.t == context)->sum(element.value) == 1
-}
+
+
+
+
 
 rule courseIsStarter {
 	c : Course {
@@ -52,14 +58,20 @@ constraint with Course {
 	+ mappings.courseDessertAssignment->filter(element.nodes.c == context)->sum(element.value)
 	== 1
 }
-//number of starter == number of Main == Number of Dessert
-constraint {
-	mappings.courseStarterAssignment->sum(element.value) ==
-	mappings.courseMainAssignment->sum(element.value)
-	&
-	mappings.courseStarterAssignment->sum(element.value) ==
-	mappings.courseDessertAssignment->sum(element.value)
-}
+
+
+
+
+
+//Die Annahme ist das das durch andere Constraints impliziert wird
+////number of starter == number of Main == Number of Dessert
+//constraint {
+//	mappings.courseStarterAssignment->sum(element.value) ==
+//	mappings.courseMainAssignment->sum(element.value)
+//	&
+//	mappings.courseStarterAssignment->sum(element.value) ==
+//	mappings.courseDessertAssignment->sum(element.value)
+//}
 
 
 pattern environmentConflict { 
@@ -73,21 +85,37 @@ pattern environmentConflict {
 	ca:CriticalAllergie
 }
 
+pattern collectiveLanguage {
+	t1:Team{
+		-speaks -> l
+	}
+	t2:Team
+		-speaks -> l
+	}
+	t3:Team
+		-speaks -> l
+	}
+	l : Language
+	
+}
+
 condition noEnvironmentConflict = forbid environmentConflict 
 
-
+//group sachen optional
 rule teamIsGuestAtStarter {
 	t : Team {
 		++ -isGuestAt -> c
 		-way -> w
+		//-group -> g
 	}
 	
 	h : Team {
 		-hosts -> c
+		//-group -> g
 	}
 	
 	c : Course 
-	
+	//g : Group
 	w : Way {
 		-destination -> h
 	}
@@ -135,7 +163,20 @@ mapping guestAtDessert to teamIsGuestAtDessert;
 
 
 
-pattern collectiveLanguage {
+
+
+
+
+
+
+
+
+
+
+
+
+//Start Language Constraint
+pattern collectiveLanguage2 {
 	t1:Team{
 		-speaks -> l
 	}
@@ -149,22 +190,18 @@ pattern collectiveLanguage {
 	l:Language
 	c:Course
 }
-
 mapping validLanguageGroup to collectiveLanguage;
+
+
 //Constraint: Wenn t1 und t2 Gäste bei c sind, muss validLanguageGroup = 1 sein
 constraint with teamPairAtCourse { 
 	mappings.guestAtStarter->filter(element.nodes.t == context.nodes.t1 & element.nodes.c == context.nodes.c)->sum(element.value) + 
-	mappings.guestAtStarter->filter(element.nodes.t == context.nodes.t2 & element.nodes.c == context.nodes.c)->sum(element.value) 
-	<= 1 + mappings.validLanguageGroup->filter(
-		element.nodes.t1 == context.nodes.t1 & 
-		element.nodes.t2 == context.nodes.t2 & 
-		element.nodes.c == context.nodes.c
-	)->sum(element.value)
-}
-
-constraint with teamPairAtCourse { 
+	mappings.guestAtStarter->filter(element.nodes.t == context.nodes.t2 & element.nodes.c == context.nodes.c)->sum(element.value) +
 	mappings.guestAtMain->filter(element.nodes.t == context.nodes.t1 & element.nodes.c == context.nodes.c)->sum(element.value) + 
-	mappings.guestAtMain->filter(element.nodes.t == context.nodes.t2 & element.nodes.c == context.nodes.c)->sum(element.value) 
+	mappings.guestAtMain->filter(element.nodes.t == context.nodes.t2 & element.nodes.c == context.nodes.c)->sum(element.value) +
+	mappings.guestAtDessert->filter(element.nodes.t == context.nodes.t1 & element.nodes.c == context.nodes.c)->sum(element.value) + 
+	mappings.guestAtDessert->filter(element.nodes.t == context.nodes.t2 & element.nodes.c == context.nodes.c)->sum(element.value)
+	
 	<= 1 + mappings.validLanguageGroup->filter(
 		element.nodes.t1 == context.nodes.t1 & 
 		element.nodes.t2 == context.nodes.t2 & 
@@ -172,15 +209,54 @@ constraint with teamPairAtCourse {
 	)->sum(element.value)
 }
 
-constraint with teamPairAtCourse { 
-	mappings.guestAtDessert->filter(element.nodes.t == context.nodes.t1 & element.nodes.c == context.nodes.c)->sum(element.value) + 
-	mappings.guestAtDessert->filter(element.nodes.t == context.nodes.t2 & element.nodes.c == context.nodes.c)->sum(element.value) 
-	<= 1 + mappings.validLanguageGroup->filter(
-		element.nodes.t1 == context.nodes.t1 & 
-		element.nodes.t2 == context.nodes.t2 & 
-		element.nodes.c == context.nodes.c
-	)->sum(element.value)
-}
+
+
+//
+//
+////Constraint: Wenn t1 und t2 Gäste bei c sind, muss validLanguageGroup = 1 sein
+//constraint with teamPairAtCourse { 
+//	mappings.guestAtStarter->filter(element.nodes.t == context.nodes.t1 & element.nodes.c == context.nodes.c)->sum(element.value) + 
+//	mappings.guestAtStarter->filter(element.nodes.t == context.nodes.t2 & element.nodes.c == context.nodes.c)->sum(element.value) 
+//	<= 1 + mappings.validLanguageGroup->filter(
+//		element.nodes.t1 == context.nodes.t1 & 
+//		element.nodes.t2 == context.nodes.t2 & 
+//		element.nodes.c == context.nodes.c
+//	)->sum(element.value)
+//}
+//
+//constraint with teamPairAtCourse { 
+//	mappings.guestAtMain->filter(element.nodes.t == context.nodes.t1 & element.nodes.c == context.nodes.c)->sum(element.value) + 
+//	mappings.guestAtMain->filter(element.nodes.t == context.nodes.t2 & element.nodes.c == context.nodes.c)->sum(element.value) 
+//	<= 1 + mappings.validLanguageGroup->filter(
+//		element.nodes.t1 == context.nodes.t1 & 
+//		element.nodes.t2 == context.nodes.t2 & 
+//		element.nodes.c == context.nodes.c
+//	)->sum(element.value)
+//}
+//
+//constraint with teamPairAtCourse { 
+//	mappings.guestAtDessert->filter(element.nodes.t == context.nodes.t1 & element.nodes.c == context.nodes.c)->sum(element.value) + 
+//	mappings.guestAtDessert->filter(element.nodes.t == context.nodes.t2 & element.nodes.c == context.nodes.c)->sum(element.value) 
+//	<= 1 + mappings.validLanguageGroup->filter(
+//		element.nodes.t1 == context.nodes.t1 & 
+//		element.nodes.t2 == context.nodes.t2 & 
+//		element.nodes.c == context.nodes.c
+//	)->sum(element.value)
+//}
+//End Language Constraint
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 //Why this works and why we need 3 different isGuestAt:
 //The first three enforce 2 guestAtX zuweisungen per courseXAssignment
@@ -221,6 +297,17 @@ constraint with Team {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
 // 1. Alle eindeutigen Team-Paare definieren (ohne Symmetrie/Selbsttreffen)
 
 pattern teamPair {
@@ -243,56 +330,42 @@ pattern teamPairAtCourse {
 
 
 // Mappings für die drei Gänge zur Erkennung von Guest-Guest-Treffen
+mapping guestMeeting to teamPairAtCourse;
 
-mapping guestMeetingStarter to teamPairAtCourse;
-mapping guestMeetingMain to teamPairAtCourse;
-mapping guestMeetingDessert to teamPairAtCourse;
 
 
 // 3. Lineare Kopplung: Wann treffen sich t1 und t2 als Gäste am selben Kurs?
 // (Wenn t1 UND t2 Gast an Kurs c sind: 1 + 1 <= 1 + y => y MUSS 1 werden)
-
 constraint with teamPairAtCourse {
     mappings.guestAtStarter
         ->filter(element.nodes.t == context.nodes.t1 & element.nodes.c == context.nodes.c)
         ->sum(element.value)
     +
-    mappings.guestAtStarter
-        ->filter(element.nodes.t == context.nodes.t2 & element.nodes.c == context.nodes.c)
-        ->sum(element.value)
-    <= 1 +
-    mappings.guestMeetingStarter
-        ->filter(element.nodes.t1 == context.nodes.t1 & element.nodes.t2 == context.nodes.t2 & element.nodes.c == context.nodes.c)
-        ->sum(element.value)
-}
-
-constraint with teamPairAtCourse {
     mappings.guestAtMain
         ->filter(element.nodes.t == context.nodes.t1 & element.nodes.c == context.nodes.c)
         ->sum(element.value)
     +
-    mappings.guestAtMain
-        ->filter(element.nodes.t == context.nodes.t2 & element.nodes.c == context.nodes.c)
-        ->sum(element.value)
-    <= 1 +
-    mappings.guestMeetingMain
-        ->filter(element.nodes.t1 == context.nodes.t1 & element.nodes.t2 == context.nodes.t2 & element.nodes.c == context.nodes.c)
-        ->sum(element.value)
-}
-
-constraint with teamPairAtCourse {
     mappings.guestAtDessert
         ->filter(element.nodes.t == context.nodes.t1 & element.nodes.c == context.nodes.c)
+        ->sum(element.value)
+    +
+    mappings.guestAtStarter
+        ->filter(element.nodes.t == context.nodes.t2 & element.nodes.c == context.nodes.c)
+        ->sum(element.value)
+    +
+    mappings.guestAtMain
+        ->filter(element.nodes.t == context.nodes.t2 & element.nodes.c == context.nodes.c)
         ->sum(element.value)
     +
     mappings.guestAtDessert
         ->filter(element.nodes.t == context.nodes.t2 & element.nodes.c == context.nodes.c)
         ->sum(element.value)
     <= 1 +
-    mappings.guestMeetingDessert
+    mappings.guestMeeting
         ->filter(element.nodes.t1 == context.nodes.t1 & element.nodes.t2 == context.nodes.t2 & element.nodes.c == context.nodes.c)
-        ->sum(element.value)
+        ->sum(element.value)    
 }
+
 
 // 4. Das globale Haupt-Constraint: Summe ALLER Begegnungen über alle 3 Gänge <= 1
 constraint with teamPair {
@@ -310,29 +383,333 @@ constraint with teamPair {
         element.nodes.t == context.nodes.t1 & element.nodes.h == context.nodes.t2 |
         element.nodes.t == context.nodes.t2 & element.nodes.h == context.nodes.t1)->sum(element.value) +
 
-    // B) Guest-Guest Begegnungen (Vorspeise, Hauptspeise, Dessert)
-    mappings.guestMeetingStarter->filter(
-    		element.nodes.t1 == context.nodes.t1 & element.nodes.t2 == context.nodes.t2)->sum(element.value) +
-    
-    mappings.guestMeetingMain->filter(
-    		element.nodes.t1 == context.nodes.t1 & element.nodes.t2 == context.nodes.t2)->sum(element.value) +
-    
-    mappings.guestMeetingDessert->filter(
+    // B) Guest-Guest Begegnungen 
+    mappings.guestMeeting->filter(
     		element.nodes.t1 == context.nodes.t1 & element.nodes.t2 == context.nodes.t2)->sum(element.value)
     <= 1
 }
+
+//
+//mapping guestMeetingStarter to teamPairAtCourse;
+//mapping guestMeetingMain to teamPairAtCourse;
+//mapping guestMeetingDessert to teamPairAtCourse;
+//
+//
+//constraint with teamPairAtCourse {
+//    mappings.guestAtStarter
+//        ->filter(element.nodes.t == context.nodes.t1 & element.nodes.c == context.nodes.c)
+//        ->sum(element.value)
+//    +
+//    mappings.guestAtStarter
+//        ->filter(element.nodes.t == context.nodes.t2 & element.nodes.c == context.nodes.c)
+//        ->sum(element.value)
+//    <= 1 +
+//    mappings.guestMeetingStarter
+//        ->filter(element.nodes.t1 == context.nodes.t1 & element.nodes.t2 == context.nodes.t2 & element.nodes.c == context.nodes.c)
+//        ->sum(element.value)
+//}
+//
+//constraint with teamPairAtCourse {
+//    mappings.guestAtMain
+//        ->filter(element.nodes.t == context.nodes.t1 & element.nodes.c == context.nodes.c)
+//        ->sum(element.value)
+//    +
+//    mappings.guestAtMain
+//        ->filter(element.nodes.t == context.nodes.t2 & element.nodes.c == context.nodes.c)
+//        ->sum(element.value)
+//    <= 1 +
+//    mappings.guestMeetingMain
+//        ->filter(element.nodes.t1 == context.nodes.t1 & element.nodes.t2 == context.nodes.t2 & element.nodes.c == context.nodes.c)
+//        ->sum(element.value)
+//}
+//
+//constraint with teamPairAtCourse {
+//    mappings.guestAtDessert
+//        ->filter(element.nodes.t == context.nodes.t1 & element.nodes.c == context.nodes.c)
+//        ->sum(element.value)
+//    +
+//    mappings.guestAtDessert
+//        ->filter(element.nodes.t == context.nodes.t2 & element.nodes.c == context.nodes.c)
+//        ->sum(element.value)
+//    <= 1 +
+//    mappings.guestMeetingDessert
+//        ->filter(element.nodes.t1 == context.nodes.t1 & element.nodes.t2 == context.nodes.t2 & element.nodes.c == context.nodes.c)
+//        ->sum(element.value)
+//}
+//
+//// 4. Das globale Haupt-Constraint: Summe ALLER Begegnungen über alle 3 Gänge <= 1
+//constraint with teamPair {
+//    // A) Host-Guest Begegnungen (Vorspeise, Hauptspeise, Dessert)
+//
+//    mappings.guestAtStarter->filter(
+//    		element.nodes.t == context.nodes.t1 & element.nodes.h == context.nodes.t2 |
+//        element.nodes.t == context.nodes.t2 & element.nodes.h == context.nodes.t1)->sum(element.value) +
+//    
+//    mappings.guestAtMain->filter(
+//        element.nodes.t == context.nodes.t1 & element.nodes.h == context.nodes.t2 |
+//        element.nodes.t == context.nodes.t2 & element.nodes.h == context.nodes.t1)->sum(element.value) +
+//    
+//    mappings.guestAtDessert->filter(
+//        element.nodes.t == context.nodes.t1 & element.nodes.h == context.nodes.t2 |
+//        element.nodes.t == context.nodes.t2 & element.nodes.h == context.nodes.t1)->sum(element.value) +
+//
+//    // B) Guest-Guest Begegnungen (Vorspeise, Hauptspeise, Dessert)
+//    mappings.guestMeetingStarter->filter(
+//    		element.nodes.t1 == context.nodes.t1 & element.nodes.t2 == context.nodes.t2)->sum(element.value) +
+//    
+//    mappings.guestMeetingMain->filter(
+//    		element.nodes.t1 == context.nodes.t1 & element.nodes.t2 == context.nodes.t2)->sum(element.value) +
+//    
+//    mappings.guestMeetingDessert->filter(
+//    		element.nodes.t1 == context.nodes.t1 & element.nodes.t2 == context.nodes.t2)->sum(element.value)
+//    <= 1
+//}
+
+
+
+
+
+
+
+
+
+
+
+
+
+//
+//Neue Weg Funktion
+//
+// : Gast bei h1 -> Gast bei h2 (Reise von Host h1 zu Host h2)
+pattern trans_GuestGuest {
+    t : Team
+    h1 : Team{
+    		-way -> w
+    }
+    h2 : Team
+    w : Way {
+        -destination -> h2
+    }
+}
+
+mapping trans_SM_GG to trans_GuestGuest;
+mapping trans_MD_GG to trans_GuestGuest;
+mapping trans_DP_GG to trans_GuestGuest;
+
+// : Host bei Starter (t) -> Gast bei h2 (Reise von eigener Küche t zu Host h2)
+pattern trans_HostGuest {
+    t : Team{
+    		-hosts -> c
+    		-way -> w
+    }
+    h2 : Team
+    w : Way {
+        -destination -> h2
+    }
+    c : Course
+}
+
+mapping trans_SM_HG to trans_HostGuest;
+mapping trans_MD_HG to trans_HostGuest;
+mapping trans_DP_HG to trans_HostGuest;
+
+// : Gast bei h1 -> Host bei Main (t) (Reise von Host h1 nach Hause t)
+pattern trans_GuestHost {
+    t : Team{
+    	-hosts -> c
+    }
+    h1 : Team{
+    		-way -> w
+    }
+    w : Way {
+        -destination -> t
+    }
+    c : Course
+}
+//kein DP_GH weil keiner die Party hostet
+mapping trans_SM_GH to trans_GuestHost;
+mapping trans_MD_GH to trans_GuestHost;
+
+
+//STARTER -> MAIN
+
+
+//(Gast -> Gast): t ist Gast bei h1 UND Gast bei h2
+constraint with trans_GuestGuest {
+    mappings.guestAtStarter
+        ->filter(element.nodes.t == context.nodes.t & element.nodes.h == context.nodes.h1)
+        ->sum(element.value)
+    +
+    mappings.guestAtMain
+        ->filter(element.nodes.t == context.nodes.t & element.nodes.h == context.nodes.h2)
+        ->sum(element.value)
+    <=
+    1 + mappings.trans_SM_GG->filter(element.nodes.t == context.nodes.t & element.nodes.h1 == context.nodes.h1 & element.nodes.h2 == context.nodes.h2)
+        ->sum(element.value)
+}
+
+
+//(Host -> Gast): t kocht Starter UND ist Gast bei h2
+constraint with trans_HostGuest {
+    mappings.guestAtMain
+        ->filter(element.nodes.t == context.nodes.t & element.nodes.h == context.nodes.h2 & element.nodes.c == context.nodes.c)
+        ->sum(element.value)
+    <=
+    mappings.trans_SM_HG
+        ->filter(element.nodes.t == context.nodes.t & element.nodes.h2 == context.nodes.h2 & element.nodes.c == context.nodes.c)
+        ->sum(element.value)
+}
+
+
+//  (Gast -> Host): t ist Gast bei h1 UND kocht Main selbst
+constraint with trans_GuestHost {
+    mappings.guestAtStarter
+        ->filter(element.nodes.t == context.nodes.t & element.nodes.h == context.nodes.h1 & element.nodes.c == context.nodes.c)
+        ->sum(element.value)
+    <=
+    mappings.trans_SM_GH->filter(element.nodes.t == context.nodes.t & element.nodes.h1 == context.nodes.h1)
+        ->sum(element.value)
+}
+
+//MAIN -> DESSERT
+
+//  (Gast -> Gast): t ist Gast bei h1 UND Gast bei h2
+constraint with trans_GuestGuest {
+    mappings.guestAtStarter
+        ->filter(element.nodes.t == context.nodes.t & element.nodes.h == context.nodes.h1)
+        ->sum(element.value)
+    +
+    mappings.guestAtMain
+        ->filter(element.nodes.t == context.nodes.t & element.nodes.h == context.nodes.h2)
+        ->sum(element.value)
+    <=
+    1 + mappings.trans_MD_GG->filter(element.nodes.t == context.nodes.t & element.nodes.h1 == context.nodes.h1 & element.nodes.h2 == context.nodes.h2)
+        ->sum(element.value)
+}
+
+
+//  (Host -> Gast): t kocht Starter UND ist Gast bei h2
+constraint with trans_HostGuest {
+    mappings.guestAtMain
+        ->filter(element.nodes.t == context.nodes.t & element.nodes.h == context.nodes.h2 & element.nodes.c == context.nodes.c)
+        ->sum(element.value)
+    <=
+    mappings.trans_MD_HG
+        ->filter(element.nodes.t == context.nodes.t & element.nodes.h2 == context.nodes.h2 & element.nodes.c == context.nodes.c)
+        ->sum(element.value)
+}
+
+
+//  (Gast -> Host): t ist Gast bei h1 UND kocht Main selbst
+constraint with trans_GuestHost {
+    mappings.guestAtStarter
+        ->filter(element.nodes.t == context.nodes.t & element.nodes.h == context.nodes.h1 & element.nodes.c == context.nodes.c)
+        ->sum(element.value)
+    <=
+    mappings.trans_MD_GH->filter(element.nodes.t == context.nodes.t & element.nodes.h1 == context.nodes.h1)
+        ->sum(element.value)
+}
+
+
+//DESSERT -> Party
+
+//  (Gast -> Gast): t ist Gast bei h1 UND Gast bei h2
+constraint with trans_GuestGuest {
+    mappings.guestAtStarter
+        ->filter(element.nodes.t == context.nodes.t & element.nodes.h == context.nodes.h1)
+        ->sum(element.value)
+    +
+    mappings.guestAtMain
+        ->filter(element.nodes.t == context.nodes.t & element.nodes.h == context.nodes.h2)
+        ->sum(element.value)
+    <=
+    1 + mappings.trans_DP_GG->filter(element.nodes.t == context.nodes.t & element.nodes.h1 == context.nodes.h1 & element.nodes.h2 == context.nodes.h2)
+        ->sum(element.value)
+}
+
+
+//  (Host -> Gast): t kocht Starter UND ist Gast bei h2
+constraint with trans_HostGuest {
+    mappings.guestAtMain
+        ->filter(element.nodes.t == context.nodes.t & element.nodes.h == context.nodes.h2 & element.nodes.c == context.nodes.c)
+        ->sum(element.value)
+    <=
+    mappings.trans_DP_HG
+        ->filter(element.nodes.t == context.nodes.t & element.nodes.h2 == context.nodes.h2 & element.nodes.c == context.nodes.c)
+        ->sum(element.value)
+}
+
+
+function totalDistance with Team {
+    //Anreise von zuhause zum Starter-Host (0 km falls selbst Host)
+    //TODO Abklären ob der weg auch mit einberechnet werden soll?
+    mappings.guestAtStarter->filter(element.nodes.t == context)->sum(element.value * element.nodes.w.distance)
+    +
+    //Zwischenstrecke Starter -> Main (exakt einer der 3 Fälle trifft zu)
+    mappings.trans_SM_GG->filter(element.nodes.t == context)->sum(element.value * element.nodes.w.distance)
+    +
+    mappings.trans_SM_HG->filter(element.nodes.t == context)->sum(element.value * element.nodes.w.distance)
+    +
+    mappings.trans_SM_GH->filter(element.nodes.t == context)->sum(element.value * element.nodes.w.distance)
+    +
+    //Zwischenstrecke Main -> Desser 
+    mappings.trans_MD_GG->filter(element.nodes.t == context)->sum(element.value * element.nodes.w.distance)
+    +
+    mappings.trans_MD_HG->filter(element.nodes.t == context)->sum(element.value * element.nodes.w.distance)
+    +
+    mappings.trans_MD_GH->filter(element.nodes.t == context)->sum(element.value * element.nodes.w.distance)
+//    +
+    //Zwischenstrecke Dessert -> Party
+//    mappings.trans_DP_GG->filter(element.nodes.t == context)->sum(element.value * element.nodes.w.distance)
+//    +
+//    mappings.trans_DP_HG->filter(element.nodes.t == context)->sum(element.value * element.nodes.w.distance)
+}
+
+//
+//Neue Weg Funktion
+//
+
+
+
+
+
+
+
+
+
+
+//Alters Funktion
+function ageDifference with Team {
+	mappings.guestAtStarter->filter(element.nodes.t == context)->sum(element.value * 
+	(abs(context.age - element.nodes.h.age) / ((context.age + element.nodes.h.age) / 2)) *
+	(abs(context.age - element.nodes.h.age) / ((context.age + element.nodes.h.age) / 2)))
+	+
+	mappings.guestAtMain->filter(element.nodes.t == context)->sum(element.value * 
+	(abs(context.age - element.nodes.h.age) / ((context.age + element.nodes.h.age) / 2)) *
+	(abs(context.age - element.nodes.h.age) / ((context.age + element.nodes.h.age) / 2)))
+	+
+	mappings.guestAtDessert->filter(element.nodes.t == context)->sum(element.value * 
+	(abs(context.age - element.nodes.h.age) / ((context.age + element.nodes.h.age) / 2)) *
+	(abs(context.age - element.nodes.h.age) / ((context.age + element.nodes.h.age) / 2)))
+}
+//Altersfunktion
+
+
+
+
 
 
 
 
 //function to sum up every distances
-function totalDistance with Team {
+function totalDistancefalse with Team {
 	mappings.guestAtStarter->filter(element.nodes.t == context)->sum(element.value * element.nodes.w.distance ) +
 	mappings.guestAtMain->filter(element.nodes.t == context)->sum(element.value * element.nodes.w.distance ) +
 	mappings.guestAtDessert->filter(element.nodes.t == context)->sum(element.value * element.nodes.w.distance )
 }
 
-
 objective : min {
-	functions.totalDistance
+	functions.ageDifference
+	+ functions.totalDistance 
+	//functions.totalDistancefalse
 }
