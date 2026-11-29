@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<xsd:schema xmlns:runningdinnermetamodel="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsd="http://www.w3.org/2001/XMLSchema" targetNamespace="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore">
+  <xsd:annotation>
+    <xsd:documentation>TODO: Add documentation for runningdinnermetamodel. Hint: You may copy this element in the Ecore editor to add documentation to EClasses, EOperations, ...</xsd:documentation>
+  </xsd:annotation>
+  <xsd:import namespace="http://www.omg.org/XMI" schemaLocation="platform:/plugin/org.eclipse.emf.ecore/model/XMI.xsd"/>
+  <xsd:simpleType name="Meal">
+    <xsd:restriction base="xsd:NCName">
+      <xsd:enumeration value="NotSet"/>
+      <xsd:enumeration value="Starter"/>
+      <xsd:enumeration value="Main"/>
+      <xsd:enumeration value="Dessert"/>
+    </xsd:restriction>
+  </xsd:simpleType>
+  <xsd:simpleType name="EatingHabit">
+    <xsd:restriction base="xsd:NCName">
+      <xsd:enumeration value="vegan"/>
+      <xsd:enumeration value="vegetarian"/>
+      <xsd:enumeration value="omnivore"/>
+    </xsd:restriction>
+  </xsd:simpleType>
+  <xsd:complexType name="Root">
+    <xsd:choice maxOccurs="unbounded" minOccurs="0">
+      <xsd:element name="teams" type="runningdinnermetamodel:Team"/>
+      <xsd:element name="groups" type="runningdinnermetamodel:Group"/>
+      <xsd:element name="Course" type="runningdinnermetamodel:Course"/>
+      <xsd:element name="criticalAllergies" type="runningdinnermetamodel:CriticalAllergie"/>
+      <xsd:element name="Languages" type="runningdinnermetamodel:Language"/>
+      <xsd:element ref="xmi:Extension"/>
+    </xsd:choice>
+    <xsd:attribute ref="xmi:id"/>
+    <xsd:attributeGroup ref="xmi:ObjectAttribs"/>
+    <xsd:attribute name="criticalAllergies" type="xsd:string"/>
+    <xsd:attribute name="Languages" type="xsd:string"/>
+  </xsd:complexType>
+  <xsd:element name="Root" type="runningdinnermetamodel:Root"/>
+  <xsd:complexType name="Team">
+    <xsd:choice maxOccurs="unbounded" minOccurs="0">
+      <xsd:element name="foodAllergies" nillable="true" type="xsd:string"/>
+      <xsd:element name="hosts" type="runningdinnermetamodel:Course"/>
+      <xsd:element name="isGuestAt" type="runningdinnermetamodel:Course"/>
+      <xsd:element name="group" type="runningdinnermetamodel:Group"/>
+      <xsd:element name="way" type="runningdinnermetamodel:Way"/>
+      <xsd:element name="hasCriticalAllergiesAtHome" type="runningdinnermetamodel:CriticalAllergie"/>
+      <xsd:element name="isAllergicToCriticalAllergie" type="runningdinnermetamodel:CriticalAllergie"/>
+      <xsd:element name="speaks" type="runningdinnermetamodel:Language"/>
+      <xsd:element ref="xmi:Extension"/>
+    </xsd:choice>
+    <xsd:attribute ref="xmi:id"/>
+    <xsd:attributeGroup ref="xmi:ObjectAttribs"/>
+    <xsd:attribute name="name" type="xsd:int"/>
+    <xsd:attribute name="eatingHabit" type="runningdinnermetamodel:EatingHabit" use="required"/>
+    <xsd:attribute name="hosts" type="xsd:string"/>
+    <xsd:attribute name="isGuestAt" type="xsd:string"/>
+    <xsd:attribute name="group" type="xsd:string"/>
+    <xsd:attribute name="hasCriticalAllergiesAtHome" type="xsd:string"/>
+    <xsd:attribute name="isAllergicToCriticalAllergie" type="xsd:string"/>
+    <xsd:attribute name="speaks" type="xsd:string"/>
+  </xsd:complexType>
+  <xsd:element name="Team" type="runningdinnermetamodel:Team"/>
+  <xsd:complexType name="Course">
+    <xsd:choice maxOccurs="unbounded" minOccurs="0">
+      <xsd:element ref="xmi:Extension"/>
+    </xsd:choice>
+    <xsd:attribute ref="xmi:id"/>
+    <xsd:attributeGroup ref="xmi:ObjectAttribs"/>
+    <xsd:attribute name="meal" type="xsd:string" use="required"/>
+    <xsd:attribute name="name" type="xsd:int" use="required"/>
+  </xsd:complexType>
+  <xsd:element name="Course" type="runningdinnermetamodel:Course"/>
+  <xsd:complexType name="Group">
+    <xsd:choice maxOccurs="unbounded" minOccurs="0">
+      <xsd:element name="teams" type="runningdinnermetamodel:Team"/>
+      <xsd:element ref="xmi:Extension"/>
+    </xsd:choice>
+    <xsd:attribute ref="xmi:id"/>
+    <xsd:attributeGroup ref="xmi:ObjectAttribs"/>
+    <xsd:attribute name="name" type="xsd:string" use="required"/>
+    <xsd:attribute name="size" type="xsd:int"/>
+    <xsd:attribute name="teams" type="xsd:string"/>
+  </xsd:complexType>
+  <xsd:element name="Group" type="runningdinnermetamodel:Group"/>
+  <xsd:complexType name="Way">
+    <xsd:choice maxOccurs="unbounded" minOccurs="0">
+      <xsd:element name="destination" type="runningdinnermetamodel:Team"/>
+      <xsd:element ref="xmi:Extension"/>
+    </xsd:choice>
+    <xsd:attribute ref="xmi:id"/>
+    <xsd:attributeGroup ref="xmi:ObjectAttribs"/>
+    <xsd:attribute name="distance" type="xsd:double" use="required"/>
+    <xsd:attribute name="destination" type="xsd:string"/>
+  </xsd:complexType>
+  <xsd:element name="Way" type="runningdinnermetamodel:Way"/>
+  <xsd:complexType name="CriticalAllergie">
+    <xsd:choice maxOccurs="unbounded" minOccurs="0">
+      <xsd:element ref="xmi:Extension"/>
+    </xsd:choice>
+    <xsd:attribute ref="xmi:id"/>
+    <xsd:attributeGroup ref="xmi:ObjectAttribs"/>
+    <xsd:attribute name="Name" type="xsd:string"/>
+  </xsd:complexType>
+  <xsd:element name="CriticalAllergie" type="runningdinnermetamodel:CriticalAllergie"/>
+  <xsd:complexType name="Language">
+    <xsd:choice maxOccurs="unbounded" minOccurs="0">
+      <xsd:element ref="xmi:Extension"/>
+    </xsd:choice>
+    <xsd:attribute ref="xmi:id"/>
+    <xsd:attributeGroup ref="xmi:ObjectAttribs"/>
+    <xsd:attribute name="Name" type="xsd:string"/>
+  </xsd:complexType>
+  <xsd:element name="Language" type="runningdinnermetamodel:Language"/>
+</xsd:schema>

@@ -1,0 +1,2122 @@
+
+Gurobi 13.0.2 (win64, Java) logging started Mon Oct 12 10:31:24 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Mon Oct 12 10:31:25 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Mon Oct 12 10:33:01 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Mon Oct 12 10:33:02 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Mon Oct 12 10:34:35 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Mon Oct 12 10:34:36 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Mon Oct 12 10:35:08 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: AMD Ryzen 9 5900HX with Radeon Graphics, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  300
+Threads  16
+
+Optimize a model with 0 rows, 0 columns and 0 nonzeros (Min)
+Model fingerprint: 0xf9715da1
+Model has 0 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [0e+00, 0e+00]
+  Objective range  [0e+00, 0e+00]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [0e+00, 0e+00]
+
+Presolve time: 0.01s
+Presolve: All rows and columns removed
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    0.0000000e+00   0.000000e+00   0.000000e+00      0s
+
+Solved in 0 iterations and 0.01 seconds (0.00 work units)
+Optimal objective  0.000000000e+00
+
+Gurobi 13.0.2 (win64, Java) logging started Mon Oct 12 10:35:09 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Mon Oct 12 10:39:12 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Mon Oct 12 10:39:13 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Mon Oct 12 10:44:07 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Mon Oct 12 10:44:08 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Mon Oct 12 10:44:45 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Mon Oct 12 10:44:45 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Mon Oct 12 10:45:14 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: AMD Ryzen 9 5900HX with Radeon Graphics, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  300
+Threads  16
+
+Optimize a model with 0 rows, 0 columns and 0 nonzeros (Min)
+Model fingerprint: 0xf9715da1
+Model has 0 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [0e+00, 0e+00]
+  Objective range  [0e+00, 0e+00]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [0e+00, 0e+00]
+
+Presolve time: 0.00s
+Presolve: All rows and columns removed
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    0.0000000e+00   0.000000e+00   0.000000e+00      0s
+
+Solved in 0 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  0.000000000e+00
+
+Gurobi 13.0.2 (win64, Java) logging started Mon Oct 12 10:45:15 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Mon Oct 12 10:55:37 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: AMD Ryzen 9 5900HX with Radeon Graphics, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  300
+Threads  16
+
+Optimize a model with 9 rows, 9 columns and 9 nonzeros (Min)
+Model fingerprint: 0x68ebe102
+Model has 0 linear objective coefficients
+Variable types: 0 continuous, 9 integer (9 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [0e+00, 0e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+
+Found heuristic solution: objective 0.0000000
+
+Explored 0 nodes (0 simplex iterations) in 0.00 seconds (0.00 work units)
+Thread count was 1 (of 16 available processors)
+
+Solution count 1: 0 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 0.000000000000e+00, best bound 0.000000000000e+00, gap 0.0000%
+
+Gurobi 13.0.2 (win64, Java) logging started Mon Oct 12 10:55:37 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Mon Oct 12 10:56:09 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: AMD Ryzen 9 5900HX with Radeon Graphics, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  300
+Threads  16
+
+Optimize a model with 9 rows, 9 columns and 9 nonzeros (Min)
+Model fingerprint: 0x6138b420
+Model has 9 linear objective coefficients
+Variable types: 0 continuous, 9 integer (9 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [5e+00, 5e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+
+Found heuristic solution: objective 45.0000000
+Presolve removed 9 rows and 9 columns
+Presolve time: 0.02s
+Presolve: All rows and columns removed
+
+Explored 0 nodes (0 simplex iterations) in 0.02 seconds (0.00 work units)
+Thread count was 1 (of 16 available processors)
+
+Solution count 1: 45 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.500000000000e+01, best bound 4.500000000000e+01, gap 0.0000%
+
+Gurobi 13.0.2 (win64, Java) logging started Mon Oct 12 10:56:10 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Mon Oct 12 11:02:25 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: AMD Ryzen 9 5900HX with Radeon Graphics, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  300
+Threads  16
+
+Optimize a model with 9 rows, 9 columns and 9 nonzeros (Min)
+Model fingerprint: 0xbe3d1aac
+Model has 9 linear objective coefficients
+Variable types: 0 continuous, 9 integer (9 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [5e+00, 5e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+
+Found heuristic solution: objective 45.0000000
+Presolve removed 9 rows and 9 columns
+Presolve time: 0.00s
+Presolve: All rows and columns removed
+
+Explored 0 nodes (0 simplex iterations) in 0.00 seconds (0.00 work units)
+Thread count was 1 (of 16 available processors)
+
+Solution count 1: 45 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.500000000000e+01, best bound 4.500000000000e+01, gap 0.0000%
+
+Gurobi 13.0.2 (win64, Java) logging started Mon Oct 12 11:02:26 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Mon Oct 12 13:12:22 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: AMD Ryzen 9 5900HX with Radeon Graphics, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  300
+Threads  16
+
+Optimize a model with 18 rows, 90 columns and 90 nonzeros (Min)
+Model fingerprint: 0x2e203c51
+Model has 9 linear objective coefficients
+Variable types: 0 continuous, 90 integer (90 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [5e+00, 5e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 2e+00]
+
+Found heuristic solution: objective 45.0000000
+Presolve removed 18 rows and 90 columns
+Presolve time: 0.01s
+Presolve: All rows and columns removed
+
+Explored 0 nodes (0 simplex iterations) in 0.01 seconds (0.00 work units)
+Thread count was 1 (of 16 available processors)
+
+Solution count 1: 45 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.500000000000e+01, best bound 4.500000000000e+01, gap 0.0000%
+
+Gurobi 13.0.2 (win64, Java) logging started Mon Oct 12 13:12:24 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Mon Oct 12 13:29:17 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: AMD Ryzen 9 5900HX with Radeon Graphics, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  300
+Threads  16
+
+Optimize a model with 18 rows, 81 columns and 81 nonzeros (Min)
+Model fingerprint: 0x9bfe7309
+Model has 9 linear objective coefficients
+Variable types: 0 continuous, 81 integer (81 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [5e+00, 5e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 2e+00]
+
+Found heuristic solution: objective 45.0000000
+Presolve removed 18 rows and 81 columns
+Presolve time: 0.00s
+Presolve: All rows and columns removed
+
+Explored 0 nodes (0 simplex iterations) in 0.00 seconds (0.00 work units)
+Thread count was 1 (of 16 available processors)
+
+Solution count 1: 45 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.500000000000e+01, best bound 4.500000000000e+01, gap 0.0000%
+
+Gurobi 13.0.2 (win64, Java) logging started Mon Oct 12 13:29:18 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Wed Oct 14 15:09:32 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: AMD Ryzen 9 5900HX with Radeon Graphics, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  300
+Threads  16
+
+Optimize a model with 27 rows, 81 columns and 153 nonzeros (Min)
+Model fingerprint: 0x1bd08f46
+Model has 9 linear objective coefficients
+Variable types: 0 continuous, 81 integer (81 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [5e+00, 5e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 2e+00]
+
+Found heuristic solution: objective 45.0000000
+Presolve removed 9 rows and 9 columns
+Presolve time: 0.02s
+Presolved: 18 rows, 72 columns, 144 nonzeros
+Variable types: 0 continuous, 72 integer (72 binary)
+
+Explored 0 nodes (0 simplex iterations) in 0.03 seconds (0.00 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 1: 45 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.500000000000e+01, best bound 4.500000000000e+01, gap 0.0000%
+
+Gurobi 13.0.2 (win64, Java) logging started Wed Oct 14 15:09:33 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Wed Oct 14 15:51:50 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: AMD Ryzen 9 5900HX with Radeon Graphics, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  300
+Threads  16
+
+Optimize a model with 36 rows, 108 columns and 180 nonzeros (Min)
+Model fingerprint: 0x8d67ca2f
+Model has 9 linear objective coefficients
+Variable types: 0 continuous, 108 integer (108 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [5e+00, 5e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 2e+00]
+
+Found heuristic solution: objective 45.0000000
+Presolve removed 18 rows and 36 columns
+Presolve time: 0.02s
+Presolved: 18 rows, 72 columns, 144 nonzeros
+Variable types: 0 continuous, 72 integer (72 binary)
+
+Explored 0 nodes (0 simplex iterations) in 0.04 seconds (0.00 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 1: 45 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.500000000000e+01, best bound 4.500000000000e+01, gap 0.0000%
+
+Gurobi 13.0.2 (win64, Java) logging started Wed Oct 14 15:51:52 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Wed Oct 14 17:36:01 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: AMD Ryzen 9 5900HX with Radeon Graphics, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  300
+Threads  16
+
+Optimize a model with 38 rows, 108 columns and 216 nonzeros (Min)
+Model fingerprint: 0x085c4a72
+Model has 9 linear objective coefficients
+Variable types: 0 continuous, 108 integer (108 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [5e+00, 5e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 2e+00]
+
+Found heuristic solution: objective 45.0000000
+Presolve removed 20 rows and 36 columns
+Presolve time: 0.03s
+Presolved: 18 rows, 72 columns, 144 nonzeros
+Variable types: 0 continuous, 72 integer (72 binary)
+
+Explored 0 nodes (0 simplex iterations) in 0.03 seconds (0.00 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 1: 45 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.500000000000e+01, best bound 4.500000000000e+01, gap 0.0000%
+
+Gurobi 13.0.2 (win64, Java) logging started Wed Oct 14 17:36:44 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Thu Oct 15 14:24:40 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: AMD Ryzen 9 5900HX with Radeon Graphics, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  300
+Threads  16
+
+Optimize a model with 38 rows, 108 columns and 216 nonzeros (Min)
+Model fingerprint: 0xd759ece0
+Model has 9 linear objective coefficients
+Variable types: 0 continuous, 108 integer (108 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [5e+00, 5e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 2e+00]
+
+Found heuristic solution: objective 45.0000000
+Presolve removed 20 rows and 36 columns
+Presolve time: 0.03s
+Presolved: 18 rows, 72 columns, 144 nonzeros
+Variable types: 0 continuous, 72 integer (72 binary)
+
+Explored 0 nodes (0 simplex iterations) in 0.03 seconds (0.00 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 1: 45 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.500000000000e+01, best bound 4.500000000000e+01, gap 0.0000%
+
+Gurobi 13.0.2 (win64, Java) logging started Thu Oct 15 14:25:23 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Thu Oct 15 14:29:40 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: AMD Ryzen 9 5900HX with Radeon Graphics, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  300
+Threads  16
+
+Optimize a model with 38 rows, 108 columns and 216 nonzeros (Min)
+Model fingerprint: 0x6fb547d0
+Model has 9 linear objective coefficients
+Variable types: 0 continuous, 108 integer (108 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [5e+00, 5e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 2e+00]
+
+Found heuristic solution: objective 45.0000000
+Presolve removed 20 rows and 36 columns
+Presolve time: 0.00s
+Presolved: 18 rows, 72 columns, 144 nonzeros
+Variable types: 0 continuous, 72 integer (72 binary)
+
+Explored 0 nodes (0 simplex iterations) in 0.00 seconds (0.00 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 1: 45 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.500000000000e+01, best bound 4.500000000000e+01, gap 0.0000%
+
+Gurobi 13.0.2 (win64, Java) logging started Thu Oct 15 14:30:23 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Thu Oct 15 14:43:03 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: AMD Ryzen 9 5900HX with Radeon Graphics, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  300
+Threads  16
+
+Optimize a model with 54 rows, 108 columns and 180 nonzeros (Min)
+Model fingerprint: 0x0ebcd024
+Model has 9 linear objective coefficients
+Variable types: 0 continuous, 108 integer (108 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [5e+00, 5e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 2e+00]
+
+Found heuristic solution: objective 45.0000000
+Presolve removed 36 rows and 36 columns
+Presolve time: 0.00s
+Presolved: 18 rows, 72 columns, 144 nonzeros
+Variable types: 0 continuous, 72 integer (72 binary)
+
+Explored 0 nodes (0 simplex iterations) in 0.00 seconds (0.00 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 1: 45 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.500000000000e+01, best bound 4.500000000000e+01, gap 0.0000%
+
+Gurobi 13.0.2 (win64, Java) logging started Thu Oct 15 14:43:46 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Fri Oct 16 15:32:12 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: AMD Ryzen 9 5900HX with Radeon Graphics, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  300
+Threads  16
+
+Optimize a model with 54 rows, 108 columns and 180 nonzeros (Min)
+Model fingerprint: 0x525ade5e
+Model has 0 linear objective coefficients
+Variable types: 0 continuous, 108 integer (108 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [0e+00, 0e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 2e+00]
+
+Found heuristic solution: objective 0.0000000
+
+Explored 0 nodes (0 simplex iterations) in 0.01 seconds (0.00 work units)
+Thread count was 1 (of 16 available processors)
+
+Solution count 1: 0 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 0.000000000000e+00, best bound 0.000000000000e+00, gap 0.0000%
+
+Gurobi 13.0.2 (win64, Java) logging started Fri Oct 16 15:32:12 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Fri Oct 16 15:38:18 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: AMD Ryzen 9 5900HX with Radeon Graphics, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  300
+Threads  16
+
+Optimize a model with 54 rows, 108 columns and 180 nonzeros (Min)
+Model fingerprint: 0x57f0cd12
+Model has 0 linear objective coefficients
+Variable types: 0 continuous, 108 integer (108 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [0e+00, 0e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 2e+00]
+
+Found heuristic solution: objective 0.0000000
+
+Explored 0 nodes (0 simplex iterations) in 0.00 seconds (0.00 work units)
+Thread count was 1 (of 16 available processors)
+
+Solution count 1: 0 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 0.000000000000e+00, best bound 0.000000000000e+00, gap 0.0000%
+
+Gurobi 13.0.2 (win64, Java) logging started Fri Oct 16 15:38:18 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Fri Oct 16 15:41:15 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: AMD Ryzen 9 5900HX with Radeon Graphics, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  300
+Threads  16
+
+Optimize a model with 54 rows, 108 columns and 180 nonzeros (Max)
+Model fingerprint: 0xf08ee3b4
+Model has 0 linear objective coefficients
+Variable types: 0 continuous, 108 integer (108 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [0e+00, 0e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 2e+00]
+
+Found heuristic solution: objective -0.0000000
+
+Explored 0 nodes (0 simplex iterations) in 0.00 seconds (0.00 work units)
+Thread count was 1 (of 16 available processors)
+
+Solution count 1: -0 
+No other solutions better than -0
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective -0.000000000000e+00, best bound -0.000000000000e+00, gap 0.0000%
+
+Gurobi 13.0.2 (win64, Java) logging started Fri Oct 16 15:41:15 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Fri Oct 16 16:46:40 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: AMD Ryzen 9 5900HX with Radeon Graphics, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  300
+Threads  16
+
+Optimize a model with 92 rows, 324 columns and 702 nonzeros (Max)
+Model fingerprint: 0x70aede37
+Model has 216 linear objective coefficients
+Variable types: 0 continuous, 324 integer (324 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+00]
+  Objective range  [3e+02, 4e+03]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 2e+00]
+
+Found heuristic solution: objective 29319.900000
+Presolve removed 36 rows and 90 columns
+Presolve time: 0.03s
+Presolved: 56 rows, 234 columns, 522 nonzeros
+Variable types: 0 continuous, 234 integer (234 binary)
+
+Root relaxation: objective 3.384780e+04, 149 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 33847.8000    0   33 29319.9000 33847.8000  15.4%     -    0s
+H    0     0                    31889.200000 33847.8000  6.14%     -    0s
+H    0     0                    33141.100000 33847.8000  2.13%     -    0s
+H    0     0                    33278.400000 33847.8000  1.71%     -    0s
+H    0     0                    33719.200000 33847.8000  0.38%     -    0s
+     0     0     cutoff    0      33719.2000 33719.2000  0.00%     -    0s
+
+Cutting planes:
+  Gomory: 3
+  Cover: 36
+  Clique: 19
+  MIR: 1
+  RLT: 11
+  Relax-and-lift: 2
+
+Explored 1 nodes (190 simplex iterations) in 0.06 seconds (0.01 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 5: 33719.2 33278.4 33141.1 ... 29319.9
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 3.371920000000e+04, best bound 3.371920000000e+04, gap 0.0000%
+
+Gurobi 13.0.2 (win64, Java) logging started Fri Oct 16 16:46:41 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Fri Oct 16 16:47:17 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: AMD Ryzen 9 5900HX with Radeon Graphics, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  300
+Threads  16
+
+Optimize a model with 92 rows, 324 columns and 702 nonzeros (Min)
+Model fingerprint: 0x4c355f03
+Model has 216 linear objective coefficients
+Variable types: 0 continuous, 324 integer (324 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+00]
+  Objective range  [3e+02, 4e+03]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 2e+00]
+
+Found heuristic solution: objective 29944.000000
+Presolve removed 36 rows and 90 columns
+Presolve time: 0.00s
+Presolved: 56 rows, 234 columns, 522 nonzeros
+Variable types: 0 continuous, 234 integer (234 binary)
+
+Root relaxation: objective 1.787500e+04, 93 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 17875.0000    0   30 29944.0000 17875.0000  40.3%     -    0s
+H    0     0                    23704.700000 17875.0000  24.6%     -    0s
+H    0     0                    20179.900000 17875.0000  11.4%     -    0s
+H    0     0                    20110.200000 17875.0000  11.1%     -    0s
+H    0     0                    19389.200000 19266.4000  0.63%     -    0s
+     0     0 19266.4000    0   53 19389.2000 19266.4000  0.63%     -    0s
+     0     0 19338.8000    0   48 19389.2000 19338.8000  0.26%     -    0s
+     0     0 19375.0000    0   30 19389.2000 19375.0000  0.07%     -    0s
+     0     0     cutoff    0      19389.2000 19389.2000  0.00%     -    0s
+
+Explored 1 nodes (195 simplex iterations) in 0.03 seconds (0.01 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 8: 19389.2 19389.2 19389.2 ... 29944
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.938920000000e+04, best bound 1.938920000000e+04, gap 0.0000%
+
+Gurobi 13.0.2 (win64, Java) logging started Fri Oct 16 16:47:18 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Fri Oct 16 16:54:21 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: AMD Ryzen 9 5900HX with Radeon Graphics, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  300
+Threads  16
+
+Optimize a model with 74 rows, 252 columns and 558 nonzeros (Min)
+Model fingerprint: 0x49507c0f
+Model has 216 linear objective coefficients
+Variable types: 0 continuous, 252 integer (252 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+00]
+  Objective range  [3e+02, 4e+03]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+
+Found heuristic solution: objective 28379.700000
+Presolve removed 18 rows and 18 columns
+Presolve time: 0.00s
+Presolved: 56 rows, 234 columns, 522 nonzeros
+Variable types: 0 continuous, 234 integer (234 binary)
+
+Root relaxation: objective 1.787500e+04, 82 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 17875.0000    0   30 28379.7000 17875.0000  37.0%     -    0s
+H    0     0                    23804.600000 17875.0000  24.9%     -    0s
+H    0     0                    21938.500000 17875.0000  18.5%     -    0s
+H    0     0                    21698.000000 17875.0000  17.6%     -    0s
+H    0     0                    19829.300000 17875.0000  9.86%     -    0s
+H    0     0                    19389.200000 19266.4000  0.63%     -    0s
+     0     0 19266.4000    0   52 19389.2000 19266.4000  0.63%     -    0s
+     0     0 19338.8000    0   41 19389.2000 19338.8000  0.26%     -    0s
+     0     0 19375.0000    0   30 19389.2000 19375.0000  0.07%     -    0s
+
+Cutting planes:
+  Gomory: 9
+  Cover: 33
+  Clique: 10
+  Zero half: 2
+  RLT: 4
+  Relax-and-lift: 1
+
+Explored 1 nodes (166 simplex iterations) in 0.03 seconds (0.01 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 6: 19389.2 19829.3 21698 ... 28379.7
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.938920000000e+04, best bound 1.938920000000e+04, gap 0.0000%
+
+Gurobi 13.0.2 (win64, Java) logging started Fri Oct 16 16:54:21 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Fri Oct 16 18:36:10 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: AMD Ryzen 9 5900HX with Radeon Graphics, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  300
+Threads  16
+
+Optimize a model with 110 rows, 252 columns and 774 nonzeros (Min)
+Model fingerprint: 0x8743e3c0
+Model has 216 linear objective coefficients
+Variable types: 0 continuous, 252 integer (252 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+00]
+  Objective range  [3e+02, 4e+03]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+
+Found heuristic solution: objective 25392.200000
+Presolve removed 18 rows and 18 columns
+Presolve time: 0.00s
+Presolved: 92 rows, 234 columns, 738 nonzeros
+Variable types: 0 continuous, 234 integer (234 binary)
+
+Root relaxation: objective 2.376400e+04, 255 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 23764.0000    0   39 25392.2000 23764.0000  6.41%     -    0s
+H    0     0                    25063.200000 23764.0000  5.18%     -    0s
+H    0     0                    24837.900000 23764.0000  4.32%     -    0s
+H    0     0                    24158.100000 23764.0000  1.63%     -    0s
+     0     0 23764.0000    0   40 24158.1000 23764.0000  1.63%     -    0s
+H    0     0                    24127.200000 23764.0000  1.51%     -    0s
+     0     0 23764.0000    0   57 24127.2000 23764.0000  1.51%     -    0s
+     0     0 23764.0000    0   33 24127.2000 23764.0000  1.51%     -    0s
+     0     0 23764.0000    0   61 24127.2000 23764.0000  1.51%     -    0s
+     0     0 23764.0000    0   16 24127.2000 23764.0000  1.51%     -    0s
+H    0     0                    24001.100000 23764.0000  0.99%     -    0s
+     0     0 23764.0000    0   19 24001.1000 23764.0000  0.99%     -    0s
+H    0     0                    23949.400000 23764.0000  0.77%     -    0s
+     0     0 23764.0000    0   26 23949.4000 23764.0000  0.77%     -    0s
+     0     0 23764.0000    0   26 23949.4000 23764.0000  0.77%     -    0s
+     0     0 23764.0000    0   26 23949.4000 23764.0000  0.77%     -    0s
+     0     0 23764.0000    0   26 23949.4000 23764.0000  0.77%     -    0s
+     0     0 23764.0000    0   14 23949.4000 23764.0000  0.77%     -    0s
+H    0     0                    23826.600000 23764.0000  0.26%     -    0s
+     0     0 23764.0000    0   16 23826.6000 23764.0000  0.26%     -    0s
+     0     0 23764.0000    0   55 23826.6000 23764.0000  0.26%     -    0s
+     0     0 23764.0000    0   60 23826.6000 23764.0000  0.26%     -    0s
+     0     0 23764.0000    0   70 23826.6000 23764.0000  0.26%     -    0s
+     0     0 23764.0000    0   16 23826.6000 23764.0000  0.26%     -    0s
+     0     0 23764.0000    0   69 23826.6000 23764.0000  0.26%     -    0s
+     0     0 23764.0000    0   14 23826.6000 23764.0000  0.26%     -    0s
+     0     0 23764.0000    0   61 23826.6000 23764.0000  0.26%     -    0s
+     0     0 23764.0000    0   64 23826.6000 23764.0000  0.26%     -    0s
+     0     0 23764.0000    0   14 23826.6000 23764.0000  0.26%     -    0s
+     0     0 23764.0000    0   14 23826.6000 23764.0000  0.26%     -    0s
+     0     0 23764.0000    0   14 23826.6000 23764.0000  0.26%     -    0s
+     0     2 23764.0000    0   14 23826.6000 23764.0000  0.26%     -    0s
+
+Cutting planes:
+  Cover: 76
+  Clique: 36
+  MIR: 5
+  StrongCG: 1
+  Zero half: 8
+  RLT: 3
+  Relax-and-lift: 11
+
+Explored 206 nodes (4909 simplex iterations) in 0.16 seconds (0.08 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 8: 23826.6 23949.4 24001.1 ... 25392.2
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.382660000000e+04, best bound 2.382660000000e+04, gap 0.0000%
+
+Gurobi 13.0.2 (win64, Java) logging started Fri Oct 16 18:36:11 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Fri Oct 16 18:38:50 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: AMD Ryzen 9 5900HX with Radeon Graphics, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  300
+Threads  16
+
+Optimize a model with 110 rows, 252 columns and 774 nonzeros (Min)
+Model fingerprint: 0x06851e51
+Model has 216 linear objective coefficients
+Variable types: 0 continuous, 252 integer (252 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+00]
+  Objective range  [3e+03, 4e+04]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+
+Found heuristic solution: objective 275203.00000
+Presolve removed 18 rows and 18 columns
+Presolve time: 0.00s
+Presolved: 92 rows, 234 columns, 738 nonzeros
+Variable types: 0 continuous, 234 integer (234 binary)
+
+Root relaxation: objective 2.376400e+05, 207 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 237640.000    0   51 275203.000 237640.000  13.6%     -    0s
+H    0     0                    255566.00000 237640.000  7.01%     -    0s
+H    0     0                    249150.00000 237640.000  4.62%     -    0s
+H    0     0                    247625.00000 237640.000  4.03%     -    0s
+H    0     0                    243234.00000 237640.000  2.30%     -    0s
+H    0     0                    239494.00000 237640.000  0.77%     -    0s
+     0     0 237640.000    0   58 239494.000 237640.000  0.77%     -    0s
+H    0     0                    238266.00000 237640.000  0.26%     -    0s
+     0     0 237640.000    0   58 238266.000 237640.000  0.26%     -    0s
+     0     0 237640.000    0   71 238266.000 237640.000  0.26%     -    0s
+     0     0 237640.000    0   14 238266.000 237640.000  0.26%     -    0s
+     0     0 237640.000    0   53 238266.000 237640.000  0.26%     -    0s
+     0     0 237640.000    0   57 238266.000 237640.000  0.26%     -    0s
+     0     0 237640.000    0   63 238266.000 237640.000  0.26%     -    0s
+     0     0 237640.000    0   43 238266.000 237640.000  0.26%     -    0s
+     0     0 237640.000    0   53 238266.000 237640.000  0.26%     -    0s
+     0     0 237640.000    0   50 238266.000 237640.000  0.26%     -    0s
+     0     0 237640.000    0   41 238266.000 237640.000  0.26%     -    0s
+     0     0 237640.000    0   53 238266.000 237640.000  0.26%     -    0s
+     0     0 237640.000    0   52 238266.000 237640.000  0.26%     -    0s
+     0     0 237640.000    0   52 238266.000 237640.000  0.26%     -    0s
+     0     0 237640.000    0   52 238266.000 237640.000  0.26%     -    0s
+     0     0 237640.000    0   52 238266.000 237640.000  0.26%     -    0s
+     0     0 237640.000    0   26 238266.000 237640.000  0.26%     -    0s
+     0     2 237640.000    0   26 238266.000 237640.000  0.26%     -    0s
+
+Cutting planes:
+  Gomory: 1
+  Cover: 61
+  Clique: 34
+  MIR: 3
+  Inf proof: 1
+  Zero half: 7
+  RLT: 1
+  Relax-and-lift: 14
+
+Explored 149 nodes (3998 simplex iterations) in 0.12 seconds (0.05 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 7: 238266 239494 243234 ... 275203
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.382660000000e+05, best bound 2.382660000000e+05, gap 0.0000%
+
+Gurobi 13.0.2 (win64, Java) logging started Fri Oct 16 18:38:51 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Wed Nov 11 16:26:29 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: AMD Ryzen 9 5900HX with Radeon Graphics, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  300
+Threads  16
+
+Optimize a model with 1082 rows, 1224 columns and 4446 nonzeros (Min)
+Model fingerprint: 0x76f0e70e
+Model has 216 linear objective coefficients
+Variable types: 0 continuous, 1224 integer (1224 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+00]
+  Objective range  [3e+02, 4e+03]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+
+Found heuristic solution: objective 29054.800000
+Presolve removed 234 rows and 234 columns
+Presolve time: 0.02s
+Presolved: 848 rows, 990 columns, 3762 nonzeros
+Variable types: 0 continuous, 990 integer (990 binary)
+
+Root relaxation: objective 2.376400e+04, 230 iterations, 0.01 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 23764.0000    0   36 29054.8000 23764.0000  18.2%     -    0s
+H    0     0                    27262.700000 23764.0000  12.8%     -    0s
+H    0     0                    26167.200000 23764.0000  9.18%     -    0s
+     0     0 23764.0000    0   93 26167.2000 23764.0000  9.18%     -    0s
+     0     0 23764.0000    0   84 26167.2000 23764.0000  9.18%     -    0s
+H    0     0                    25865.000000 23764.0000  8.12%     -    0s
+     0     0 23764.0000    0  125 25865.0000 23764.0000  8.12%     -    0s
+     0     0 23764.0000    0   84 25865.0000 23764.0000  8.12%     -    0s
+H    0     0                    25799.900000 23764.0000  7.89%     -    0s
+     0     0 23764.0000    0   91 25799.9000 23764.0000  7.89%     -    0s
+H    0     0                    25709.600000 23764.0000  7.57%     -    0s
+H    0     0                    25374.800000 23764.0000  6.35%     -    0s
+H    0     0                    25318.300000 23764.0000  6.14%     -    0s
+     0     0 23764.0000    0  135 25318.3000 23764.0000  6.14%     -    0s
+     0     0 23764.0000    0  111 25318.3000 23764.0000  6.14%     -    0s
+H    0     0                    25030.900000 23764.0000  5.06%     -    0s
+H    0     0                    25021.000000 23764.0000  5.02%     -    0s
+H    0     0                    25013.300000 23764.0000  4.99%     -    0s
+     0     0 23764.0000    0  111 25013.3000 23764.0000  4.99%     -    0s
+     0     0 23764.0000    0   96 25013.3000 23764.0000  4.99%     -    0s
+     0     2 23764.0000    0   85 25013.3000 23764.0000  4.99%     -    0s
+H   10    16                    24896.200000 23764.0000  4.55%  97.3    0s
+*  187   148              13    24864.900000 23792.0333  4.31%  61.7    0s
+
+Cutting planes:
+  Cover: 107
+  Clique: 17
+  MIR: 4
+  Inf proof: 4
+  Zero half: 8
+  RLT: 80
+  Relax-and-lift: 28
+  BQP: 21
+
+Explored 9238 nodes (258633 simplex iterations) in 1.93 seconds (1.51 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 10: 24864.9 24896.2 25013.3 ... 25865
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.486490000000e+04, best bound 2.486490000000e+04, gap 0.0000%
+
+Gurobi 13.0.2 (win64, Java) logging started Wed Nov 11 16:26:32 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Mon Nov 16 10:25:33 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: AMD Ryzen 9 5900HX with Radeon Graphics, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  300
+Threads  16
+
+Optimize a model with 1082 rows, 1224 columns and 4446 nonzeros (Min)
+Model fingerprint: 0x38bf5707
+Model has 216 linear objective coefficients
+Variable types: 0 continuous, 1224 integer (1224 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+00]
+  Objective range  [3e+02, 4e+03]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+
+Found heuristic solution: objective 26917.600000
+Presolve removed 234 rows and 234 columns
+Presolve time: 0.04s
+Presolved: 848 rows, 990 columns, 3762 nonzeros
+Variable types: 0 continuous, 990 integer (990 binary)
+
+Root relaxation: objective 2.376400e+04, 213 iterations, 0.02 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 23764.0000    0   54 26917.6000 23764.0000  11.7%     -    0s
+H    0     0                    25727.600000 23764.0000  7.63%     -    0s
+     0     0 23764.0000    0  107 25727.6000 23764.0000  7.63%     -    0s
+     0     0 23764.0000    0   99 25727.6000 23764.0000  7.63%     -    0s
+H    0     0                    25016.300000 23764.0000  5.01%     -    0s
+     0     0 23764.0000    0  131 25016.3000 23764.0000  5.01%     -    0s
+     0     0 23764.0000    0   86 25016.3000 23764.0000  5.01%     -    0s
+     0     0 23764.0000    0   92 25016.3000 23764.0000  5.01%     -    0s
+     0     0 23764.0000    0  131 25016.3000 23764.0000  5.01%     -    0s
+     0     0 23764.0000    0  123 25016.3000 23764.0000  5.01%     -    0s
+     0     0 23764.0000    0  123 25016.3000 23764.0000  5.01%     -    0s
+     0     0 23764.0000    0   97 25016.3000 23764.0000  5.01%     -    0s
+     0     2 23764.0000    0   80 25016.3000 23764.0000  5.01%     -    0s
+*  264   144              16    25008.000000 23797.1058  4.84%  58.8    1s
+*  568   237              17    24981.800000 23819.9270  4.65%  45.3    1s
+H  726   262                    24974.400000 23819.9270  4.62%  42.3    1s
+*  776   277              15    24864.900000 23860.7250  4.04%  41.6    1s
+
+Cutting planes:
+  Lift-and-project: 1
+  Cover: 138
+  Clique: 30
+  MIR: 20
+  GUB cover: 1
+  Inf proof: 1
+  Zero half: 9
+  RLT: 98
+  Relax-and-lift: 17
+  BQP: 20
+
+Explored 8401 nodes (240392 simplex iterations) in 4.53 seconds (2.40 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 7: 24864.9 24974.4 24981.8 ... 26917.6
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.486490000000e+04, best bound 2.486490000000e+04, gap 0.0000%
+
+Gurobi 13.0.2 (win64, Java) logging started Mon Nov 16 10:25:39 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Tue Nov 17 16:43:05 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: AMD Ryzen 9 5900HX with Radeon Graphics, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  300
+Threads  16
+
+Optimize a model with 1082 rows, 1224 columns and 4446 nonzeros (Min)
+Model fingerprint: 0x256755e8
+Model has 216 linear objective coefficients
+Variable types: 0 continuous, 1224 integer (1224 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+00]
+  Objective range  [3e+02, 4e+03]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+
+Presolve removed 234 rows and 234 columns
+Presolve time: 0.02s
+Presolved: 848 rows, 990 columns, 3762 nonzeros
+Variable types: 0 continuous, 990 integer (990 binary)
+Found heuristic solution: objective 30610.400000
+Found heuristic solution: objective 29501.900000
+
+Root relaxation: objective 2.376400e+04, 245 iterations, 0.01 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 23764.0000    0   64 29501.9000 23764.0000  19.4%     -    0s
+H    0     0                    25979.900000 23764.0000  8.53%     -    0s
+H    0     0                    25921.200000 23764.0000  8.32%     -    0s
+H    0     0                    25667.400000 23764.0000  7.42%     -    0s
+H    0     0                    25249.400000 23764.0000  5.88%     -    0s
+     0     0 23764.0000    0   98 25249.4000 23764.0000  5.88%     -    0s
+     0     0 23764.0000    0   94 25249.4000 23764.0000  5.88%     -    0s
+     0     0 23764.0000    0  125 25249.4000 23764.0000  5.88%     -    0s
+     0     0 23764.0000    0   88 25249.4000 23764.0000  5.88%     -    0s
+     0     0 23764.0000    0  108 25249.4000 23764.0000  5.88%     -    0s
+     0     0 23764.0000    0  153 25249.4000 23764.0000  5.88%     -    0s
+     0     0 23764.0000    0   60 25249.4000 23764.0000  5.88%     -    0s
+     0     0 23764.0000    0   60 25249.4000 23764.0000  5.88%     -    0s
+     0     0 23764.0000    0   60 25249.4000 23764.0000  5.88%     -    0s
+H    0     0                    24896.200000 23764.0000  4.55%     -    0s
+     0     2 23764.0000    0   52 24896.2000 23764.0000  4.55%     -    0s
+*  158   150              12    24864.900000 23810.2500  4.24%  67.2    0s
+
+Cutting planes:
+  Cover: 153
+  Clique: 23
+  MIR: 27
+  GUB cover: 1
+  Zero half: 14
+  RLT: 94
+  Relax-and-lift: 13
+  BQP: 17
+
+Explored 8585 nodes (276175 simplex iterations) in 2.11 seconds (2.22 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 8: 24864.9 24896.2 25249.4 ... 30610.4
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.486490000000e+04, best bound 2.486490000000e+04, gap 0.0000%
+
+Gurobi 13.0.2 (win64, Java) logging started Tue Nov 17 16:43:07 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Thu Nov 19 16:10:52 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: AMD Ryzen 9 5900HX with Radeon Graphics, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  300
+Threads  16
+
+Optimize a model with 1334 rows, 1734 columns and 5205 nonzeros (Min)
+Model fingerprint: 0x426bc9b5
+Model has 216 linear objective coefficients
+Variable types: 0 continuous, 1734 integer (1734 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+00]
+  Objective range  [3e+02, 4e+03]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+
+Presolve removed 486 rows and 744 columns
+Presolve time: 0.04s
+Presolved: 848 rows, 990 columns, 3762 nonzeros
+Variable types: 0 continuous, 990 integer (990 binary)
+Found heuristic solution: objective 26234.500000
+
+Root relaxation: objective 2.376400e+04, 229 iterations, 0.02 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 23764.0000    0   66 26234.5000 23764.0000  9.42%     -    0s
+     0     0 23764.0000    0  114 26234.5000 23764.0000  9.42%     -    0s
+H    0     0                    26195.200000 23764.0000  9.28%     -    0s
+H    0     0                    25674.500000 23764.0000  7.44%     -    0s
+     0     0 23764.0000    0  101 25674.5000 23764.0000  7.44%     -    0s
+     0     0 23764.0000    0  118 25674.5000 23764.0000  7.44%     -    0s
+     0     0 23764.0000    0   94 25674.5000 23764.0000  7.44%     -    0s
+     0     0 23764.0000    0   95 25674.5000 23764.0000  7.44%     -    0s
+H    0     0                    25524.700000 23764.0000  6.90%     -    0s
+     0     0 23764.0000    0  113 25524.7000 23764.0000  6.90%     -    0s
+     0     0 23764.0000    0  109 25524.7000 23764.0000  6.90%     -    0s
+     0     0 23764.0000    0  109 25524.7000 23764.0000  6.90%     -    0s
+     0     0 23764.0000    0   98 25524.7000 23764.0000  6.90%     -    0s
+     0     2 23764.0000    0   97 25524.7000 23764.0000  6.90%     -    0s
+H    7    16                    25414.500000 23764.0000  6.49%  68.4    0s
+H   14    16                    25328.500000 23764.0000  6.18%   102    0s
+H   31    48                    25227.400000 23784.6333  5.72%   163    0s
+H   69   102                    25090.500000 23784.6333  5.20%   120    0s
+*  397   352              22    25074.200000 23815.4000  5.02%  63.9    1s
+*  443   352              18    25068.100000 23815.4000  5.00%  63.1    1s
+H  583   411                    24896.200000 23815.4000  4.34%  57.6    1s
+* 1078   558              14    24864.900000 23885.4833  3.94%  50.8    1s
+
+Cutting planes:
+  Cover: 158
+  Clique: 24
+  MIR: 8
+  Inf proof: 4
+  Zero half: 13
+  RLT: 82
+  Relax-and-lift: 11
+  BQP: 26
+
+Explored 6986 nodes (249927 simplex iterations) in 3.40 seconds (1.58 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 10: 24864.9 24896.2 25068.1 ... 25674.5
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.486490000000e+04, best bound 2.486490000000e+04, gap 0.0000%
+
+Gurobi 13.0.2 (win64, Java) logging started Thu Nov 19 16:10:57 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Thu Nov 19 16:11:49 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: AMD Ryzen 9 5900HX with Radeon Graphics, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  300
+Threads  16
+
+Optimize a model with 1334 rows, 1566 columns and 5121 nonzeros (Min)
+Model fingerprint: 0xb8ae8cbf
+Model has 216 linear objective coefficients
+Variable types: 0 continuous, 1566 integer (1566 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+00]
+  Objective range  [3e+02, 4e+03]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+
+Presolve removed 758 rows and 936 columns
+Presolve time: 0.04s
+Presolved: 576 rows, 630 columns, 2484 nonzeros
+Variable types: 0 continuous, 630 integer (630 binary)
+Found heuristic solution: objective 25425.100000
+
+Root relaxation: objective 2.411315e+04, 308 iterations, 0.01 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 24113.1500    0   54 25425.1000 24113.1500  5.16%     -    0s
+     0     0 24113.1500    0   62 25425.1000 24113.1500  5.16%     -    0s
+     0     0 24144.4500    0   65 25425.1000 24144.4500  5.04%     -    0s
+     0     0 24163.9000    0   66 25425.1000 24163.9000  4.96%     -    0s
+     0     0 24204.8000    0   58 25425.1000 24204.8000  4.80%     -    0s
+     0     0 24355.0000    0   44 25425.1000 24355.0000  4.21%     -    0s
+H    0     0                    24973.000000 24510.3625  1.85%     -    0s
+     0     0 24510.3625    0   62 24973.0000 24510.3625  1.85%     -    0s
+     0     0 24510.9250    0  104 24973.0000 24510.9250  1.85%     -    0s
+     0     0 24510.9250    0   66 24973.0000 24510.9250  1.85%     -    0s
+     0     0 24510.9250    0   66 24973.0000 24510.9250  1.85%     -    0s
+     0     0 24565.9250    0   94 24973.0000 24565.9250  1.63%     -    0s
+     0     0 24576.2500    0   93 24973.0000 24576.2500  1.59%     -    0s
+     0     0 24590.2500    0  104 24973.0000 24590.2500  1.53%     -    0s
+     0     0 24590.2500    0  104 24973.0000 24590.2500  1.53%     -    0s
+     0     0 24590.2500    0  104 24973.0000 24590.2500  1.53%     -    0s
+     0     0 24590.2500    0   91 24973.0000 24590.2500  1.53%     -    0s
+     0     0 24590.2500    0   27 24973.0000 24590.2500  1.53%     -    0s
+     0     0 24590.2500    0   50 24973.0000 24590.2500  1.53%     -    0s
+     0     0 24590.2500    0   45 24973.0000 24590.2500  1.53%     -    0s
+     0     0 24590.2500    0   88 24973.0000 24590.2500  1.53%     -    0s
+     0     0 24590.2500    0   88 24973.0000 24590.2500  1.53%     -    0s
+     0     0 24738.7000    0   35 24973.0000 24738.7000  0.94%     -    0s
+     0     0 24742.9000    0   37 24973.0000 24742.9000  0.92%     -    0s
+     0     0 24800.4000    0   86 24973.0000 24800.4000  0.69%     -    0s
+     0     0 24809.5400    0  101 24973.0000 24809.5400  0.65%     -    0s
+     0     0 24809.5400    0   97 24973.0000 24809.5400  0.65%     -    0s
+     0     0 24890.6000    0   50 24973.0000 24890.6000  0.33%     -    0s
+     0     0 24893.2000    0   50 24973.0000 24893.2000  0.32%     -    0s
+     0     0 24893.2000    0   44 24973.0000 24893.2000  0.32%     -    0s
+     0     2 24893.2000    0   44 24973.0000 24893.2000  0.32%     -    0s
+
+Cutting planes:
+  Gomory: 2
+  Cover: 20
+  Clique: 3
+  MIR: 4
+  Zero half: 14
+  RLT: 28
+  Relax-and-lift: 2
+  BQP: 2
+
+Explored 89 nodes (3062 simplex iterations) in 0.64 seconds (0.18 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 4: 24973 24973 25425.1 25425.1 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.497300000000e+04, best bound 2.497300000000e+04, gap 0.0000%
+
+Gurobi 13.0.2 (win64, Java) logging started Thu Nov 19 16:11:51 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Thu Nov 19 16:17:40 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: AMD Ryzen 9 5900HX with Radeon Graphics, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  300
+Threads  16
+
+Optimize a model with 1838 rows, 1566 columns and 6471 nonzeros (Min)
+Model fingerprint: 0xc91f829e
+Model has 216 linear objective coefficients
+Variable types: 0 continuous, 1566 integer (1566 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+00]
+  Objective range  [3e+02, 4e+03]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+
+Presolve removed 1065 rows and 847 columns
+Presolve time: 0.02s
+
+Explored 0 nodes (0 simplex iterations) in 0.02 seconds (0.01 work units)
+Thread count was 1 (of 16 available processors)
+
+Solution count 0
+
+Model is infeasible
+Best objective -, best bound -, gap -
+
+Gurobi 13.0.2 (win64, Java) logging started Thu Nov 19 16:17:41 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Thu Nov 19 18:40:40 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: AMD Ryzen 9 5900HX with Radeon Graphics, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  300
+Threads  16
+
+Optimize a model with 1838 rows, 1728 columns and 6714 nonzeros (Min)
+Model fingerprint: 0x63edc909
+Model has 216 linear objective coefficients
+Variable types: 0 continuous, 1728 integer (1728 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+00]
+  Objective range  [3e+02, 4e+03]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+
+Found heuristic solution: objective 29347.000000
+Presolve removed 990 rows and 738 columns
+Presolve time: 0.01s
+Presolved: 848 rows, 990 columns, 3762 nonzeros
+Variable types: 0 continuous, 990 integer (990 binary)
+
+Root relaxation: objective 2.376400e+04, 202 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 23764.0000    0   52 29347.0000 23764.0000  19.0%     -    0s
+H    0     0                    28100.600000 23764.0000  15.4%     -    0s
+H    0     0                    26175.800000 23764.0000  9.21%     -    0s
+H    0     0                    25912.900000 23764.0000  8.29%     -    0s
+H    0     0                    25764.500000 23764.0000  7.76%     -    0s
+     0     0 23764.0000    0  101 25764.5000 23764.0000  7.76%     -    0s
+H    0     0                    25590.600000 23764.0000  7.14%     -    0s
+     0     0 23764.0000    0   91 25590.6000 23764.0000  7.14%     -    0s
+     0     0 23764.0000    0  141 25590.6000 23764.0000  7.14%     -    0s
+     0     0 23764.0000    0   80 25590.6000 23764.0000  7.14%     -    0s
+H    0     0                    24955.200000 23764.0000  4.77%     -    0s
+     0     0 23764.0000    0   98 24955.2000 23764.0000  4.77%     -    0s
+H    0     0                    24953.200000 23764.0000  4.77%     -    0s
+     0     0 23764.0000    0  145 24953.2000 23764.0000  4.77%     -    0s
+     0     0 23764.0000    0   54 24953.2000 23764.0000  4.77%     -    0s
+     0     0 23832.1600    0   54 24953.2000 23832.1600  4.49%     -    0s
+     0     0 23832.1600    0   54 24953.2000 23832.1600  4.49%     -    0s
+     0     2 23832.1600    0   46 24953.2000 23832.1600  4.49%     -    0s
+H    7    16                    24929.200000 23832.1600  4.40%   123    0s
+*  488   307              26    24888.900000 23832.1600  4.25%  57.1    0s
+*  561   331              24    24864.900000 23832.1600  4.15%  55.1    0s
+
+Cutting planes:
+  Gomory: 3
+  Cover: 138
+  Clique: 22
+  MIR: 10
+  StrongCG: 1
+  GUB cover: 1
+  Zero half: 28
+  RLT: 78
+  Relax-and-lift: 10
+  BQP: 22
+
+Explored 3717 nodes (134589 simplex iterations) in 1.65 seconds (1.80 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 10: 24864.9 24888.9 24929.2 ... 28100.6
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.486490000000e+04, best bound 2.486490000000e+04, gap 0.0000%
+
+Gurobi 13.0.2 (win64, Java) logging started Thu Nov 19 18:40:42 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 300
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 300
+Set parameter Seed to value 0
+Set parameter Threads to value 16

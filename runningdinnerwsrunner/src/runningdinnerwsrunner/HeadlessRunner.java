@@ -1,0 +1,71 @@
+package runningdinnerwsrunner;
+
+import java.io.IOException;
+import java.nio.file.Path;
+import java.util.logging.Logger;
+
+import org.emoflon.gips.core.milp.SolverOutput;
+
+import runningdinnergipssolution.api.gips.RunningdinnergipssolutionGipsAPI;
+import runningdinnermetamodel.CsvToModel;
+import runningdinnerwsrunner.utils.FileUtils;
+import runningdinnerwsrunner.utils.LoggerUtils;
+import runningdinnerwsrunner.utils.XmiSetupUtil;
+
+public class HeadlessRunner {
+
+	private static final Logger logger = Logger.getLogger(HeadlessRunner.class.getName());
+
+	public static void main(String[] args) {
+		if (args.length != 1) {
+			throw new IllegalArgumentException("Expected one argument: the dataset folder or its path.");
+		}
+
+		LoggerUtils.configureLogging(logger);
+		final Path datasetDirectory;
+		try {
+			datasetDirectory = FileUtils.resolveDatasetDirectory(args[0]);
+		} catch (final IOException e) {
+			throw new IllegalArgumentException("Could not locate the dataset directory.", e);
+		}
+
+		final Path inputModel = datasetDirectory.resolve("model-in.xmi");
+		final Path outputModel = datasetDirectory.resolve("model-out.xmi");
+		final CsvToModel converter = new CsvToModel();
+		try {
+			converter.convertCsvToModel(
+					datasetDirectory.resolve("inputCsvTeams.csv").toString(),
+					datasetDirectory.resolve("inputCsvWayMatrix.csv").toString(),
+					datasetDirectory.resolve("distanceToParty.csv").toString());
+			converter.save(inputModel.toString());
+		} catch (final IOException e) {
+			throw new IllegalStateException("Could not create the input model.", e);
+		}
+
+		final RunningdinnergipssolutionGipsAPI gipsApi = new RunningdinnergipssolutionGipsAPI();
+		boolean initialized = false;
+		try {
+			XmiSetupUtil.initialize(gipsApi, inputModel);
+			initialized = true;
+
+			gipsApi.buildProblem(true);
+			try (final SolverOutput output = gipsApi.solveProblem()) {
+				logger.info("Solver status: " + output.status());
+				if (output.solutionCount() == 0) {
+					throw new IllegalStateException("GIPS did not find a solution.");
+				}
+				logger.info("Objective value: " + output.objectiveValue());
+			}
+
+			gipsApi.applyAllNonZeroMappings();
+			gipsApi.saveResult(outputModel.toString());
+			logger.info("Optimized model saved to " + outputModel.toAbsolutePath());
+		} catch (final IOException e) {
+			throw new IllegalStateException("Could not save the optimized model.", e);
+		} finally {
+			if (initialized) {
+				gipsApi.terminate();
+			}
+		}
+	}
+}

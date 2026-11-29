@@ -1,0 +1,19 @@
+Manifest-Version: 1.0
+Automatic-Module-Name: runningdinnergipssolution
+Bundle-ManifestVersion: 2
+Bundle-Name: runningdinnergipssolution
+Bundle-Vendor: My Company
+Bundle-Version: 1.0.0.qualifier
+Bundle-SymbolicName: runningdinnergipssolution; singleton:=true
+Bundle-ActivationPolicy: lazy
+Bundle-RequiredExecutionEnvironment: JavaSE-21
+Require-Bundle: org.emoflon.ibex.common,
+ org.emoflon.ibex.gt,
+ org.emoflon.gips.core,
+ org.emoflon.ibex.gt.democles,
+ org.emoflon.ibex.gt.hipe,
+ runningdinnermetamodel;bundle-version="0.0.1"
+Export-Package: runningdinnergipssolution.api,
+ runningdinnergipssolution.api.gips,
+ runningdinnergipssolution.api.gips.mapper,
+ runningdinnergipssolution.api.gips.objective

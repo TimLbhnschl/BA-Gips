@@ -20,17 +20,23 @@ public class CsvToModel {
 	HashMap<String, CriticalAllergie> CriticalAllergies;
 	HashMap<String, Language> Languages;
 
-	public void convertCsvToModel(final String pathTeams, final String pathDistanceMatrix) {
+	public void convertCsvToModel(final String pathTeams, final String pathDistanceMatrix, final String pathDistanzeToParty) {
 		try {
 
 			this.model = RunningdinnermetamodelFactory.eINSTANCE.createRoot();
 			this.CriticalAllergies = new HashMap<String, CriticalAllergie>();
 			this.Languages = new HashMap<String, Language>();
-			// reading csv
+			// reading csv Teams
 			final List<String> lines = new ArrayList<>();
 			for (String l : Files.readAllLines(Paths.get(pathTeams), StandardCharsets.UTF_8)) {
 				if (!l.isBlank())
 					lines.add(l);
+			}
+			//reading csv distanceToParty
+			final List<String> distanceToParty = new ArrayList<>();
+			for (String l : Files.readAllLines(Paths.get(pathDistanzeToParty), StandardCharsets.UTF_8)) {
+				if (!l.isBlank())
+					distanceToParty.add(l.trim());
 			}
 
 			final String[] header = lines.get(0).split(";", -1);
@@ -104,9 +110,7 @@ public class CsvToModel {
 					// t.getFoodAllergies().add(foodAllergies);
 				}
 
-				// t.setGroup(null);
-				// t.setIsGuestAt(null);
-
+				t.setDistanceToParty(Double.parseDouble(distanceToParty.get(i-1)));
 				t.setHosts(c);
 				model.getTeams().add(t);
 				model.getCourse().add(c);
@@ -227,8 +231,9 @@ public class CsvToModel {
 		CsvToModel converter = new CsvToModel();
 		String inputTeams = "./resources/" + folder + "/inputCsvTeams.csv";
 		String inputWays = "./resources/" + folder + "/inputCsvWayMatrix.csv";
+		String pathDistanzeToParty = "./resources/" + folder + "/distanceToParty.csv";
 		String output = "./resources/" + folder + "/model-in.xmi";
-		converter.convertCsvToModel(inputTeams, inputWays);
+		converter.convertCsvToModel(inputTeams, inputWays, pathDistanzeToParty);
 		converter.save(output);
 	}
 }

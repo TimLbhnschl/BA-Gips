@@ -1,0 +1,13 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: Runningdinnerwsrunner
+Bundle-SymbolicName: runningdinnerwsrunner
+Bundle-Version: 1.0.0.qualifier
+Require-Bundle: org.eclipse.swt,
+ org.eclipse.jface,
+ org.emoflon.gips.core;bundle-version="1.5.0",
+ runningdinnergipssolution;bundle-version="1.0.0",
+ runningdinnermetamodel;bundle-version="0.0.1"
+Import-Package: hipe.engine.config
+Automatic-Module-Name: runningdinnerwsrunner
+Bundle-RequiredExecutionEnvironment: JavaSE-21
