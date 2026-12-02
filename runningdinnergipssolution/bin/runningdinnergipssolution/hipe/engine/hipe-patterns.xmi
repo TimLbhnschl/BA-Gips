@@ -1,413 +1,475 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <HiPEPattern:HiPEContainer xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:HiPEPattern="platform:/resource/hipe.pattern/model/HiPEPattern" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xsi:schemaLocation="platform:/resource/hipe.pattern/model/HiPEPattern java://hipe.pattern.HiPEPatternPackage http://www.eclipse.org/emf/2002/Ecore java://org.eclipse.emf.ecore.EcorePackage">
-  <patterns xmi:type="HiPEPattern:HiPEPattern" name="collectiveLanguagePair" partialPatterns="//@patterns.17" nodes="//@nodes.0 //@nodes.1 //@nodes.2" edges="//@edges.0 //@edges.1" children="//@patterns.17 //@patterns.18 //@patterns.19 //@patterns.20 //@patterns.21 //@patterns.22"/>
-  <patterns xmi:type="HiPEPattern:HiPEPattern" name="collectiveLanguagePairGuests" partialPatterns="//@patterns.23" nodes="//@nodes.3 //@nodes.4 //@nodes.5" edges="//@edges.2 //@edges.3" children="//@patterns.23 //@patterns.24 //@patterns.25 //@patterns.26 //@patterns.27 //@patterns.28"/>
-  <patterns xmi:type="HiPEPattern:HiPEPattern" name="collectiveLanguagePairGuests_CONDITION_t1_t2" partialPatterns="//@patterns.29" nodes="//@nodes.6 //@nodes.7 //@nodes.8" edges="//@edges.4 //@edges.5" invokedBy="//@patterns.8/@patternInvocations.0" children="//@patterns.29 //@patterns.30 //@patterns.31 //@patterns.32 //@patterns.33 //@patterns.34"/>
-  <patterns xmi:type="HiPEPattern:HiPEPattern" name="courseIsDessert" partialPatterns="//@patterns.35" nodes="//@nodes.9" children="//@patterns.35"/>
-  <patterns xmi:type="HiPEPattern:HiPEPattern" name="courseIsMain" partialPatterns="//@patterns.36" nodes="//@nodes.10" children="//@patterns.36"/>
-  <patterns xmi:type="HiPEPattern:HiPEPattern" name="courseIsStarter" partialPatterns="//@patterns.37" nodes="//@nodes.11" children="//@patterns.37"/>
-  <patterns xmi:type="HiPEPattern:HiPEPattern" name="environmentConflict" partialPatterns="//@patterns.38" nodes="//@nodes.12 //@nodes.13 //@nodes.14" edges="//@edges.6 //@edges.7" children="//@patterns.38 //@patterns.39 //@patterns.40 //@patterns.41 //@patterns.42 //@patterns.43"/>
-  <patterns xmi:type="HiPEPattern:HiPEPattern" name="environmentConflict_CONDITION_t_h" partialPatterns="//@patterns.44" nodes="//@nodes.15 //@nodes.16 //@nodes.17" edges="//@edges.8 //@edges.9" invokedBy="//@patterns.9/@patternInvocations.0 //@patterns.10/@patternInvocations.0 //@patterns.11/@patternInvocations.0" children="//@patterns.44 //@patterns.45 //@patterns.46 //@patterns.47 //@patterns.48 //@patterns.49"/>
-  <patterns xmi:type="HiPEPattern:HiPEPattern" name="languageClash" partialPatterns="//@patterns.50" attributes="//@attributes.0 //@attributes.1" nodes="//@nodes.20 //@nodes.19 //@nodes.18" children="//@patterns.50 //@patterns.51 //@patterns.52 //@patterns.53 //@patterns.54 //@patterns.55">
-    <patternInvocations xmi:type="HiPEPattern:HiPEPatternInvocation" invokedPattern="//@patterns.2" positive="false">
-      <invocationNodeMap xmi:type="HiPEPattern:HiPENodeToHiPENodeMap" key="//@nodes.18" value="//@nodes.7"/>
-      <invocationNodeMap xmi:type="HiPEPattern:HiPENodeToHiPENodeMap" key="//@nodes.19" value="//@nodes.6"/>
+  <patterns xmi:type="HiPEPattern:HiPEPattern" name="collectiveLanguagePairGuests" partialPatterns="//@patterns.19" nodes="//@nodes.0 //@nodes.1 //@nodes.2" edges="//@edges.0 //@edges.1" children="//@patterns.19 //@patterns.20 //@patterns.21 //@patterns.22 //@patterns.23 //@patterns.24"/>
+  <patterns xmi:type="HiPEPattern:HiPEPattern" name="collectiveLanguagePairGuests_CONDITION_t1_t2" partialPatterns="//@patterns.25" nodes="//@nodes.3 //@nodes.4 //@nodes.5" edges="//@edges.2 //@edges.3" invokedBy="//@patterns.9/@patternInvocations.0" children="//@patterns.25 //@patterns.26 //@patterns.27 //@patterns.28 //@patterns.29 //@patterns.30"/>
+  <patterns xmi:type="HiPEPattern:HiPEPattern" name="collectiveLanguageth" partialPatterns="//@patterns.31" nodes="//@nodes.6 //@nodes.7 //@nodes.8" edges="//@edges.4 //@edges.5" children="//@patterns.31 //@patterns.32 //@patterns.33 //@patterns.34 //@patterns.35 //@patterns.36"/>
+  <patterns xmi:type="HiPEPattern:HiPEPattern" name="collectiveLanguageth_CONDITION_t_h" partialPatterns="//@patterns.37" nodes="//@nodes.9 //@nodes.10 //@nodes.11" edges="//@edges.6 //@edges.7" invokedBy="//@patterns.10/@patternInvocations.0" children="//@patterns.37 //@patterns.38 //@patterns.39 //@patterns.40 //@patterns.41 //@patterns.42"/>
+  <patterns xmi:type="HiPEPattern:HiPEPattern" name="courseIsDessert" partialPatterns="//@patterns.43" nodes="//@nodes.12" children="//@patterns.43"/>
+  <patterns xmi:type="HiPEPattern:HiPEPattern" name="courseIsMain" partialPatterns="//@patterns.44" nodes="//@nodes.13" children="//@patterns.44"/>
+  <patterns xmi:type="HiPEPattern:HiPEPattern" name="courseIsStarter" partialPatterns="//@patterns.45" nodes="//@nodes.14" children="//@patterns.45"/>
+  <patterns xmi:type="HiPEPattern:HiPEPattern" name="environmentConflict" partialPatterns="//@patterns.46" nodes="//@nodes.15 //@nodes.16 //@nodes.17" edges="//@edges.8 //@edges.9" children="//@patterns.46 //@patterns.47 //@patterns.48 //@patterns.49 //@patterns.50 //@patterns.51"/>
+  <patterns xmi:type="HiPEPattern:HiPEPattern" name="environmentConflict_CONDITION_t_h" partialPatterns="//@patterns.52" nodes="//@nodes.18 //@nodes.19 //@nodes.20" edges="//@edges.10 //@edges.11" invokedBy="//@patterns.11/@patternInvocations.0 //@patterns.12/@patternInvocations.0 //@patterns.13/@patternInvocations.0" children="//@patterns.52 //@patterns.53 //@patterns.54 //@patterns.55 //@patterns.56 //@patterns.57"/>
+  <patterns xmi:type="HiPEPattern:HiPEPattern" name="languageClash" partialPatterns="//@patterns.58" attributes="//@attributes.0 //@attributes.1" nodes="//@nodes.23 //@nodes.21 //@nodes.22" children="//@patterns.58 //@patterns.59 //@patterns.60 //@patterns.61 //@patterns.62 //@patterns.63">
+    <patternInvocations xmi:type="HiPEPattern:HiPEPatternInvocation" invokedPattern="//@patterns.1" positive="false">
+      <invocationNodeMap xmi:type="HiPEPattern:HiPENodeToHiPENodeMap" key="//@nodes.21" value="//@nodes.3"/>
+      <invocationNodeMap xmi:type="HiPEPattern:HiPENodeToHiPENodeMap" key="//@nodes.22" value="//@nodes.4"/>
     </patternInvocations>
   </patterns>
-  <patterns xmi:type="HiPEPattern:HiPEPattern" name="teamIsGuestAtDessert" partialPatterns="//@patterns.56" nodes="//@nodes.23 //@nodes.21 //@nodes.22 //@nodes.24" edges="//@edges.10 //@edges.11 //@edges.12" children="//@patterns.56 //@patterns.57 //@patterns.58 //@patterns.59 //@patterns.60 //@patterns.61 //@patterns.62 //@patterns.63 //@patterns.64 //@patterns.65">
-    <patternInvocations xmi:type="HiPEPattern:HiPEPatternInvocation" invokedPattern="//@patterns.7" positive="false">
-      <invocationNodeMap xmi:type="HiPEPattern:HiPENodeToHiPENodeMap" key="//@nodes.21" value="//@nodes.15"/>
-      <invocationNodeMap xmi:type="HiPEPattern:HiPENodeToHiPENodeMap" key="//@nodes.22" value="//@nodes.16"/>
+  <patterns xmi:type="HiPEPattern:HiPEPattern" name="languageClash2" partialPatterns="//@patterns.64" attributes="//@attributes.2 //@attributes.3" nodes="//@nodes.25 //@nodes.24" invokedBy="//@patterns.11/@patternInvocations.1 //@patterns.12/@patternInvocations.1 //@patterns.13/@patternInvocations.1" children="//@patterns.64 //@patterns.65 //@patterns.66 //@patterns.67">
+    <patternInvocations xmi:type="HiPEPattern:HiPEPatternInvocation" invokedPattern="//@patterns.3" positive="false">
+      <invocationNodeMap xmi:type="HiPEPattern:HiPENodeToHiPENodeMap" key="//@nodes.24" value="//@nodes.10"/>
+      <invocationNodeMap xmi:type="HiPEPattern:HiPENodeToHiPENodeMap" key="//@nodes.25" value="//@nodes.9"/>
     </patternInvocations>
   </patterns>
-  <patterns xmi:type="HiPEPattern:HiPEPattern" name="teamIsGuestAtMain" partialPatterns="//@patterns.66" nodes="//@nodes.27 //@nodes.26 //@nodes.25 //@nodes.28" edges="//@edges.13 //@edges.14 //@edges.15" children="//@patterns.66 //@patterns.67 //@patterns.68 //@patterns.69 //@patterns.70 //@patterns.71 //@patterns.72 //@patterns.73 //@patterns.74 //@patterns.75">
-    <patternInvocations xmi:type="HiPEPattern:HiPEPatternInvocation" invokedPattern="//@patterns.7" positive="false">
-      <invocationNodeMap xmi:type="HiPEPattern:HiPENodeToHiPENodeMap" key="//@nodes.25" value="//@nodes.16"/>
-      <invocationNodeMap xmi:type="HiPEPattern:HiPENodeToHiPENodeMap" key="//@nodes.26" value="//@nodes.15"/>
+  <patterns xmi:type="HiPEPattern:HiPEPattern" name="teamIsGuestAtDessert" partialPatterns="//@patterns.68" nodes="//@nodes.28 //@nodes.27 //@nodes.26 //@nodes.29" edges="//@edges.12 //@edges.13 //@edges.14" children="//@patterns.68 //@patterns.69 //@patterns.70 //@patterns.71 //@patterns.72 //@patterns.73 //@patterns.74 //@patterns.75 //@patterns.76 //@patterns.77 //@patterns.78">
+    <patternInvocations xmi:type="HiPEPattern:HiPEPatternInvocation" invokedPattern="//@patterns.8" positive="false">
+      <invocationNodeMap xmi:type="HiPEPattern:HiPENodeToHiPENodeMap" key="//@nodes.26" value="//@nodes.19"/>
+      <invocationNodeMap xmi:type="HiPEPattern:HiPENodeToHiPENodeMap" key="//@nodes.27" value="//@nodes.18"/>
+    </patternInvocations>
+    <patternInvocations xmi:type="HiPEPattern:HiPEPatternInvocation" invokedPattern="//@patterns.10" positive="false">
+      <invocationNodeMap xmi:type="HiPEPattern:HiPENodeToHiPENodeMap" key="//@nodes.26" value="//@nodes.24"/>
+      <invocationNodeMap xmi:type="HiPEPattern:HiPENodeToHiPENodeMap" key="//@nodes.27" value="//@nodes.25"/>
     </patternInvocations>
   </patterns>
-  <patterns xmi:type="HiPEPattern:HiPEPattern" name="teamIsGuestAtStarter" partialPatterns="//@patterns.76" nodes="//@nodes.31 //@nodes.29 //@nodes.30 //@nodes.32" edges="//@edges.16 //@edges.17 //@edges.18" children="//@patterns.76 //@patterns.77 //@patterns.78 //@patterns.79 //@patterns.80 //@patterns.81 //@patterns.82 //@patterns.83 //@patterns.84 //@patterns.85">
-    <patternInvocations xmi:type="HiPEPattern:HiPEPatternInvocation" invokedPattern="//@patterns.7" positive="false">
-      <invocationNodeMap xmi:type="HiPEPattern:HiPENodeToHiPENodeMap" key="//@nodes.29" value="//@nodes.15"/>
-      <invocationNodeMap xmi:type="HiPEPattern:HiPENodeToHiPENodeMap" key="//@nodes.30" value="//@nodes.16"/>
+  <patterns xmi:type="HiPEPattern:HiPEPattern" name="teamIsGuestAtMain" partialPatterns="//@patterns.79" nodes="//@nodes.32 //@nodes.31 //@nodes.30 //@nodes.33" edges="//@edges.15 //@edges.16 //@edges.17" children="//@patterns.79 //@patterns.80 //@patterns.81 //@patterns.82 //@patterns.83 //@patterns.84 //@patterns.85 //@patterns.86 //@patterns.87 //@patterns.88 //@patterns.89">
+    <patternInvocations xmi:type="HiPEPattern:HiPEPatternInvocation" invokedPattern="//@patterns.8" positive="false">
+      <invocationNodeMap xmi:type="HiPEPattern:HiPENodeToHiPENodeMap" key="//@nodes.30" value="//@nodes.19"/>
+      <invocationNodeMap xmi:type="HiPEPattern:HiPENodeToHiPENodeMap" key="//@nodes.31" value="//@nodes.18"/>
+    </patternInvocations>
+    <patternInvocations xmi:type="HiPEPattern:HiPEPatternInvocation" invokedPattern="//@patterns.10" positive="false">
+      <invocationNodeMap xmi:type="HiPEPattern:HiPENodeToHiPENodeMap" key="//@nodes.30" value="//@nodes.24"/>
+      <invocationNodeMap xmi:type="HiPEPattern:HiPENodeToHiPENodeMap" key="//@nodes.31" value="//@nodes.25"/>
     </patternInvocations>
   </patterns>
-  <patterns xmi:type="HiPEPattern:HiPEPattern" name="teamPair" partialPatterns="//@patterns.86" attributes="//@attributes.2 //@attributes.3" nodes="//@nodes.33 //@nodes.34" children="//@patterns.86 //@patterns.87 //@patterns.88"/>
-  <patterns xmi:type="HiPEPattern:HiPEPattern" name="teamPairAtCourse" partialPatterns="//@patterns.89" attributes="//@attributes.4 //@attributes.5" nodes="//@nodes.35 //@nodes.36 //@nodes.37" children="//@patterns.89 //@patterns.90 //@patterns.91 //@patterns.92 //@patterns.93"/>
-  <patterns xmi:type="HiPEPattern:HiPEPattern" name="trans_GuestGuest" partialPatterns="//@patterns.94" nodes="//@nodes.38 //@nodes.39 //@nodes.40 //@nodes.41" edges="//@edges.19 //@edges.20" children="//@patterns.94 //@patterns.95 //@patterns.96 //@patterns.97 //@patterns.98 //@patterns.99 //@patterns.100 //@patterns.101"/>
-  <patterns xmi:type="HiPEPattern:HiPEPattern" name="trans_GuestHost" partialPatterns="//@patterns.102" nodes="//@nodes.42 //@nodes.43 //@nodes.44 //@nodes.45" edges="//@edges.21 //@edges.22 //@edges.23" children="//@patterns.102 //@patterns.103 //@patterns.104 //@patterns.105 //@patterns.106 //@patterns.107 //@patterns.108 //@patterns.109 //@patterns.110"/>
-  <patterns xmi:type="HiPEPattern:HiPEPattern" name="trans_HostGuest" partialPatterns="//@patterns.111" nodes="//@nodes.46 //@nodes.47 //@nodes.48 //@nodes.49" edges="//@edges.24 //@edges.25 //@edges.26" children="//@patterns.111 //@patterns.112 //@patterns.113 //@patterns.114 //@patterns.115 //@patterns.116 //@patterns.117 //@patterns.118 //@patterns.119"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePair_1" partialPatterns="//@patterns.18 //@patterns.19" nodeConstraints="//@nodeConstraints.0" nodes="//@nodes.2 //@nodes.1 //@nodes.0" edges="//@edges.0 //@edges.1" parentPattern="//@patterns.0" invokedNodes="//@nodes.2 //@nodes.1 //@nodes.0" rootPattern="//@patterns.0"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePair_2" partialPatterns="//@patterns.20 //@patterns.21" nodes="//@nodes.2 //@nodes.1" edges="//@edges.0" parentPattern="//@patterns.17" invokedNodes="//@nodes.2 //@nodes.1" patternType="EDGE" rootPattern="//@patterns.0"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePair_3" partialPatterns="//@patterns.22 //@patterns.21" nodes="//@nodes.0 //@nodes.1" edges="//@edges.1" parentPattern="//@patterns.17" invokedNodes="//@nodes.0 //@nodes.1" patternType="EDGE" rootPattern="//@patterns.0"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePair_4" nodes="//@nodes.2" parentPattern="//@patterns.18" invokedNodes="//@nodes.2" patternType="NODE" rootPattern="//@patterns.0"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePair_5" nodes="//@nodes.1" parentPattern="//@patterns.18 //@patterns.19" invokedNodes="//@nodes.1" patternType="NODE" rootPattern="//@patterns.0"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePair_6" nodes="//@nodes.0" parentPattern="//@patterns.19" invokedNodes="//@nodes.0" patternType="NODE" rootPattern="//@patterns.0"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePairGuests_7" partialPatterns="//@patterns.24 //@patterns.25" nodeConstraints="//@nodeConstraints.1" nodes="//@nodes.4 //@nodes.3 //@nodes.5" edges="//@edges.2 //@edges.3" parentPattern="//@patterns.1" invokedNodes="//@nodes.4 //@nodes.3 //@nodes.5" rootPattern="//@patterns.1"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePairGuests_8" partialPatterns="//@patterns.26 //@patterns.27" nodes="//@nodes.4 //@nodes.3" edges="//@edges.2" parentPattern="//@patterns.23" invokedNodes="//@nodes.4 //@nodes.3" patternType="EDGE" rootPattern="//@patterns.1"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePairGuests_9" partialPatterns="//@patterns.28 //@patterns.27" nodes="//@nodes.5 //@nodes.3" edges="//@edges.3" parentPattern="//@patterns.23" invokedNodes="//@nodes.5 //@nodes.3" patternType="EDGE" rootPattern="//@patterns.1"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePairGuests_10" nodes="//@nodes.4" parentPattern="//@patterns.24" invokedNodes="//@nodes.4" patternType="NODE" rootPattern="//@patterns.1"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePairGuests_11" nodes="//@nodes.3" parentPattern="//@patterns.24 //@patterns.25" invokedNodes="//@nodes.3" patternType="NODE" rootPattern="//@patterns.1"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePairGuests_12" nodes="//@nodes.5" parentPattern="//@patterns.25" invokedNodes="//@nodes.5" patternType="NODE" rootPattern="//@patterns.1"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePairGuests_CONDITION_t1_t2_13" partialPatterns="//@patterns.30 //@patterns.31" nodeConstraints="//@nodeConstraints.2" nodes="//@nodes.6 //@nodes.8 //@nodes.7" edges="//@edges.4 //@edges.5" parentPattern="//@patterns.2 //@patterns.52" invokedNodes="//@nodes.6 //@nodes.8 //@nodes.7" rootPattern="//@patterns.2"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePairGuests_CONDITION_t1_t2_14" partialPatterns="//@patterns.32 //@patterns.33" nodes="//@nodes.6 //@nodes.8" edges="//@edges.4" parentPattern="//@patterns.29" invokedNodes="//@nodes.6 //@nodes.8" patternType="EDGE" rootPattern="//@patterns.2"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePairGuests_CONDITION_t1_t2_15" partialPatterns="//@patterns.34 //@patterns.33" nodes="//@nodes.7 //@nodes.8" edges="//@edges.5" parentPattern="//@patterns.29" invokedNodes="//@nodes.7 //@nodes.8" patternType="EDGE" rootPattern="//@patterns.2"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePairGuests_CONDITION_t1_t2_16" nodes="//@nodes.6" parentPattern="//@patterns.30" invokedNodes="//@nodes.6" patternType="NODE" rootPattern="//@patterns.2"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePairGuests_CONDITION_t1_t2_17" nodes="//@nodes.8" parentPattern="//@patterns.30 //@patterns.31" invokedNodes="//@nodes.8" patternType="NODE" rootPattern="//@patterns.2"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePairGuests_CONDITION_t1_t2_18" nodes="//@nodes.7" parentPattern="//@patterns.31" invokedNodes="//@nodes.7" patternType="NODE" rootPattern="//@patterns.2"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="courseIsDessert_19" nodes="//@nodes.9" parentPattern="//@patterns.3" invokedNodes="//@nodes.9" patternType="NODE" rootPattern="//@patterns.3"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="courseIsMain_20" nodes="//@nodes.10" parentPattern="//@patterns.4" invokedNodes="//@nodes.10" patternType="NODE" rootPattern="//@patterns.4"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="courseIsStarter_21" nodes="//@nodes.11" parentPattern="//@patterns.5" invokedNodes="//@nodes.11" patternType="NODE" rootPattern="//@patterns.5"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="environmentConflict_22" partialPatterns="//@patterns.39 //@patterns.40" nodeConstraints="//@nodeConstraints.3" nodes="//@nodes.13 //@nodes.12 //@nodes.14" edges="//@edges.6 //@edges.7" parentPattern="//@patterns.6" invokedNodes="//@nodes.13 //@nodes.12 //@nodes.14" rootPattern="//@patterns.6"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="environmentConflict_23" partialPatterns="//@patterns.41 //@patterns.42" nodes="//@nodes.13 //@nodes.12" edges="//@edges.6" parentPattern="//@patterns.38" invokedNodes="//@nodes.13 //@nodes.12" patternType="EDGE" rootPattern="//@patterns.6"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="environmentConflict_24" partialPatterns="//@patterns.43 //@patterns.42" nodes="//@nodes.14 //@nodes.12" edges="//@edges.7" parentPattern="//@patterns.38" invokedNodes="//@nodes.14 //@nodes.12" patternType="EDGE" rootPattern="//@patterns.6"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="environmentConflict_25" nodes="//@nodes.13" parentPattern="//@patterns.39" invokedNodes="//@nodes.13" patternType="NODE" rootPattern="//@patterns.6"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="environmentConflict_26" nodes="//@nodes.12" parentPattern="//@patterns.39 //@patterns.40" invokedNodes="//@nodes.12" patternType="NODE" rootPattern="//@patterns.6"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="environmentConflict_27" nodes="//@nodes.14" parentPattern="//@patterns.40" invokedNodes="//@nodes.14" patternType="NODE" rootPattern="//@patterns.6"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="environmentConflict_CONDITION_t_h_28" partialPatterns="//@patterns.45 //@patterns.46" nodeConstraints="//@nodeConstraints.4" nodes="//@nodes.15 //@nodes.17 //@nodes.16" edges="//@edges.8 //@edges.9" parentPattern="//@patterns.7 //@patterns.56 //@patterns.66 //@patterns.76" invokedNodes="//@nodes.15 //@nodes.17 //@nodes.16" rootPattern="//@patterns.7"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="environmentConflict_CONDITION_t_h_29" partialPatterns="//@patterns.47 //@patterns.48" nodes="//@nodes.15 //@nodes.17" edges="//@edges.8" parentPattern="//@patterns.44" invokedNodes="//@nodes.15 //@nodes.17" patternType="EDGE" rootPattern="//@patterns.7"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="environmentConflict_CONDITION_t_h_30" partialPatterns="//@patterns.49 //@patterns.48" nodes="//@nodes.16 //@nodes.17" edges="//@edges.9" parentPattern="//@patterns.44" invokedNodes="//@nodes.16 //@nodes.17" patternType="EDGE" rootPattern="//@patterns.7"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="environmentConflict_CONDITION_t_h_31" nodes="//@nodes.15" parentPattern="//@patterns.45" invokedNodes="//@nodes.15" patternType="NODE" rootPattern="//@patterns.7"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="environmentConflict_CONDITION_t_h_32" nodes="//@nodes.17" parentPattern="//@patterns.45 //@patterns.46" invokedNodes="//@nodes.17" patternType="NODE" rootPattern="//@patterns.7"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="environmentConflict_CONDITION_t_h_33" nodes="//@nodes.16" parentPattern="//@patterns.46" invokedNodes="//@nodes.16" patternType="NODE" rootPattern="//@patterns.7"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="languageClash_34" partialPatterns="//@patterns.51 //@patterns.52" nodeConstraints="//@nodeConstraints.5 //@nodeConstraints.6" nodes="//@nodes.20 //@nodes.19 //@nodes.18" parentPattern="//@patterns.8" invokedNodes="//@nodes.20 //@nodes.19 //@nodes.18" rootPattern="//@patterns.8"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="languageClash_35" nodes="//@nodes.20" parentPattern="//@patterns.50" invokedNodes="//@nodes.20" patternType="NODE" rootPattern="//@patterns.8"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="languageClash_36" partialPatterns="//@patterns.53 //@patterns.29" nodes="//@nodes.19 //@nodes.18" parentPattern="//@patterns.50" positive="false" invokedNodes="//@nodes.19 //@nodes.18" invocation="//@patterns.8/@patternInvocations.0" rootPattern="//@patterns.8"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="languageClash_37" partialPatterns="//@patterns.54 //@patterns.55" nodeConstraints="//@nodeConstraints.7" attributeConstraints="//@attributeConstraints.0" attributes="//@attributes.0 //@attributes.1" nodes="//@nodes.19 //@nodes.18" parentPattern="//@patterns.52" invokedNodes="//@nodes.19 //@nodes.18" rootPattern="//@patterns.8"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="languageClash_38" nodes="//@nodes.19" parentPattern="//@patterns.53" invokedNodes="//@nodes.19" patternType="NODE" rootPattern="//@patterns.8"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="languageClash_39" nodes="//@nodes.18" parentPattern="//@patterns.53" invokedNodes="//@nodes.18" patternType="NODE" rootPattern="//@patterns.8"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtDessert_40" partialPatterns="//@patterns.57 //@patterns.44" nodes="//@nodes.22 //@nodes.24 //@nodes.21 //@nodes.23" edges="//@edges.12 //@edges.10 //@edges.11" parentPattern="//@patterns.9" positive="false" invokedNodes="//@nodes.22 //@nodes.24 //@nodes.21 //@nodes.23" invocation="//@patterns.9/@patternInvocations.0" rootPattern="//@patterns.9"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtDessert_41" partialPatterns="//@patterns.58 //@patterns.59" nodeConstraints="//@nodeConstraints.8" nodes="//@nodes.22 //@nodes.24 //@nodes.21 //@nodes.23" edges="//@edges.12 //@edges.10 //@edges.11" parentPattern="//@patterns.56" invokedNodes="//@nodes.22 //@nodes.24 //@nodes.21 //@nodes.23" rootPattern="//@patterns.9"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtDessert_42" partialPatterns="//@patterns.60 //@patterns.61" nodes="//@nodes.22 //@nodes.24" edges="//@edges.12" parentPattern="//@patterns.57" invokedNodes="//@nodes.22 //@nodes.24" patternType="EDGE" rootPattern="//@patterns.9"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtDessert_43" partialPatterns="//@patterns.62 //@patterns.63" nodes="//@nodes.24 //@nodes.21 //@nodes.23" edges="//@edges.10 //@edges.11" parentPattern="//@patterns.57" invokedNodes="//@nodes.24 //@nodes.21 //@nodes.23" rootPattern="//@patterns.9"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtDessert_44" nodes="//@nodes.22" parentPattern="//@patterns.58" invokedNodes="//@nodes.22" patternType="NODE" rootPattern="//@patterns.9"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtDessert_45" nodes="//@nodes.24" parentPattern="//@patterns.58 //@patterns.62" invokedNodes="//@nodes.24" patternType="NODE" rootPattern="//@patterns.9"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtDessert_46" partialPatterns="//@patterns.61 //@patterns.64" nodes="//@nodes.24 //@nodes.21" edges="//@edges.10" parentPattern="//@patterns.59" invokedNodes="//@nodes.24 //@nodes.21" patternType="EDGE" rootPattern="//@patterns.9"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtDessert_47" partialPatterns="//@patterns.64 //@patterns.65" nodes="//@nodes.21 //@nodes.23" edges="//@edges.11" parentPattern="//@patterns.59" invokedNodes="//@nodes.21 //@nodes.23" patternType="EDGE" rootPattern="//@patterns.9"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtDessert_48" nodes="//@nodes.21" parentPattern="//@patterns.62 //@patterns.63" invokedNodes="//@nodes.21" patternType="NODE" rootPattern="//@patterns.9"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtDessert_49" nodes="//@nodes.23" parentPattern="//@patterns.63" invokedNodes="//@nodes.23" patternType="NODE" rootPattern="//@patterns.9"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtMain_50" partialPatterns="//@patterns.67 //@patterns.44" nodes="//@nodes.25 //@nodes.28 //@nodes.26 //@nodes.27" edges="//@edges.15 //@edges.13 //@edges.14" parentPattern="//@patterns.10" positive="false" invokedNodes="//@nodes.25 //@nodes.28 //@nodes.26 //@nodes.27" invocation="//@patterns.10/@patternInvocations.0" rootPattern="//@patterns.10"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtMain_51" partialPatterns="//@patterns.68 //@patterns.69" nodeConstraints="//@nodeConstraints.9" nodes="//@nodes.25 //@nodes.28 //@nodes.26 //@nodes.27" edges="//@edges.15 //@edges.13 //@edges.14" parentPattern="//@patterns.66" invokedNodes="//@nodes.25 //@nodes.28 //@nodes.26 //@nodes.27" rootPattern="//@patterns.10"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtMain_52" partialPatterns="//@patterns.70 //@patterns.71" nodes="//@nodes.25 //@nodes.28" edges="//@edges.15" parentPattern="//@patterns.67" invokedNodes="//@nodes.25 //@nodes.28" patternType="EDGE" rootPattern="//@patterns.10"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtMain_53" partialPatterns="//@patterns.72 //@patterns.73" nodes="//@nodes.28 //@nodes.26 //@nodes.27" edges="//@edges.13 //@edges.14" parentPattern="//@patterns.67" invokedNodes="//@nodes.28 //@nodes.26 //@nodes.27" rootPattern="//@patterns.10"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtMain_54" nodes="//@nodes.25" parentPattern="//@patterns.68" invokedNodes="//@nodes.25" patternType="NODE" rootPattern="//@patterns.10"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtMain_55" nodes="//@nodes.28" parentPattern="//@patterns.68 //@patterns.72" invokedNodes="//@nodes.28" patternType="NODE" rootPattern="//@patterns.10"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtMain_56" partialPatterns="//@patterns.71 //@patterns.74" nodes="//@nodes.28 //@nodes.26" edges="//@edges.13" parentPattern="//@patterns.69" invokedNodes="//@nodes.28 //@nodes.26" patternType="EDGE" rootPattern="//@patterns.10"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtMain_57" partialPatterns="//@patterns.74 //@patterns.75" nodes="//@nodes.26 //@nodes.27" edges="//@edges.14" parentPattern="//@patterns.69" invokedNodes="//@nodes.26 //@nodes.27" patternType="EDGE" rootPattern="//@patterns.10"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtMain_58" nodes="//@nodes.26" parentPattern="//@patterns.72 //@patterns.73" invokedNodes="//@nodes.26" patternType="NODE" rootPattern="//@patterns.10"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtMain_59" nodes="//@nodes.27" parentPattern="//@patterns.73" invokedNodes="//@nodes.27" patternType="NODE" rootPattern="//@patterns.10"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtStarter_60" partialPatterns="//@patterns.77 //@patterns.44" nodes="//@nodes.30 //@nodes.32 //@nodes.29 //@nodes.31" edges="//@edges.18 //@edges.16 //@edges.17" parentPattern="//@patterns.11" positive="false" invokedNodes="//@nodes.30 //@nodes.32 //@nodes.29 //@nodes.31" invocation="//@patterns.11/@patternInvocations.0" rootPattern="//@patterns.11"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtStarter_61" partialPatterns="//@patterns.78 //@patterns.79" nodeConstraints="//@nodeConstraints.10" nodes="//@nodes.30 //@nodes.32 //@nodes.29 //@nodes.31" edges="//@edges.18 //@edges.16 //@edges.17" parentPattern="//@patterns.76" invokedNodes="//@nodes.30 //@nodes.32 //@nodes.29 //@nodes.31" rootPattern="//@patterns.11"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtStarter_62" partialPatterns="//@patterns.80 //@patterns.81" nodes="//@nodes.30 //@nodes.32" edges="//@edges.18" parentPattern="//@patterns.77" invokedNodes="//@nodes.30 //@nodes.32" patternType="EDGE" rootPattern="//@patterns.11"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtStarter_63" partialPatterns="//@patterns.82 //@patterns.83" nodes="//@nodes.32 //@nodes.29 //@nodes.31" edges="//@edges.16 //@edges.17" parentPattern="//@patterns.77" invokedNodes="//@nodes.32 //@nodes.29 //@nodes.31" rootPattern="//@patterns.11"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtStarter_64" nodes="//@nodes.30" parentPattern="//@patterns.78" invokedNodes="//@nodes.30" patternType="NODE" rootPattern="//@patterns.11"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtStarter_65" nodes="//@nodes.32" parentPattern="//@patterns.78 //@patterns.82" invokedNodes="//@nodes.32" patternType="NODE" rootPattern="//@patterns.11"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtStarter_66" partialPatterns="//@patterns.81 //@patterns.84" nodes="//@nodes.32 //@nodes.29" edges="//@edges.16" parentPattern="//@patterns.79" invokedNodes="//@nodes.32 //@nodes.29" patternType="EDGE" rootPattern="//@patterns.11"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtStarter_67" partialPatterns="//@patterns.84 //@patterns.85" nodes="//@nodes.29 //@nodes.31" edges="//@edges.17" parentPattern="//@patterns.79" invokedNodes="//@nodes.29 //@nodes.31" patternType="EDGE" rootPattern="//@patterns.11"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtStarter_68" nodes="//@nodes.29" parentPattern="//@patterns.82 //@patterns.83" invokedNodes="//@nodes.29" patternType="NODE" rootPattern="//@patterns.11"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtStarter_69" nodes="//@nodes.31" parentPattern="//@patterns.83" invokedNodes="//@nodes.31" patternType="NODE" rootPattern="//@patterns.11"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamPair_70" partialPatterns="//@patterns.87 //@patterns.88" nodeConstraints="//@nodeConstraints.11" attributeConstraints="//@attributeConstraints.1" attributes="//@attributes.2 //@attributes.3" nodes="//@nodes.34 //@nodes.33" parentPattern="//@patterns.12" invokedNodes="//@nodes.34 //@nodes.33" rootPattern="//@patterns.12"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamPair_71" nodes="//@nodes.34" parentPattern="//@patterns.86" invokedNodes="//@nodes.34" patternType="NODE" rootPattern="//@patterns.12"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamPair_72" nodes="//@nodes.33" parentPattern="//@patterns.86" invokedNodes="//@nodes.33" patternType="NODE" rootPattern="//@patterns.12"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamPairAtCourse_73" partialPatterns="//@patterns.90 //@patterns.91" nodeConstraints="//@nodeConstraints.12" attributeConstraints="//@attributeConstraints.2" attributes="//@attributes.4 //@attributes.5" nodes="//@nodes.37 //@nodes.35 //@nodes.36" parentPattern="//@patterns.13" invokedNodes="//@nodes.37 //@nodes.35 //@nodes.36" rootPattern="//@patterns.13"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamPairAtCourse_74" nodes="//@nodes.37" parentPattern="//@patterns.89" invokedNodes="//@nodes.37" patternType="NODE" rootPattern="//@patterns.13"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamPairAtCourse_75" partialPatterns="//@patterns.92 //@patterns.93" nodes="//@nodes.35 //@nodes.36" parentPattern="//@patterns.89" invokedNodes="//@nodes.35 //@nodes.36" rootPattern="//@patterns.13"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamPairAtCourse_76" nodes="//@nodes.35" parentPattern="//@patterns.91" invokedNodes="//@nodes.35" patternType="NODE" rootPattern="//@patterns.13"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamPairAtCourse_77" nodes="//@nodes.36" parentPattern="//@patterns.91" invokedNodes="//@nodes.36" patternType="NODE" rootPattern="//@patterns.13"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestGuest_78" partialPatterns="//@patterns.95 //@patterns.96" nodeConstraints="//@nodeConstraints.14 //@nodeConstraints.15" nodes="//@nodes.40 //@nodes.41 //@nodes.39 //@nodes.38" edges="//@edges.19 //@edges.20" parentPattern="//@patterns.14" invokedNodes="//@nodes.40 //@nodes.41 //@nodes.39 //@nodes.38" rootPattern="//@patterns.14"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestGuest_79" nodes="//@nodes.40" parentPattern="//@patterns.94" invokedNodes="//@nodes.40" patternType="NODE" rootPattern="//@patterns.14"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestGuest_80" partialPatterns="//@patterns.97 //@patterns.98" nodeConstraints="//@nodeConstraints.13" nodes="//@nodes.41 //@nodes.39 //@nodes.38" edges="//@edges.19 //@edges.20" parentPattern="//@patterns.94" invokedNodes="//@nodes.41 //@nodes.39 //@nodes.38" rootPattern="//@patterns.14"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestGuest_81" partialPatterns="//@patterns.99 //@patterns.100" nodes="//@nodes.41 //@nodes.39" edges="//@edges.19" parentPattern="//@patterns.96" invokedNodes="//@nodes.41 //@nodes.39" patternType="EDGE" rootPattern="//@patterns.14"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestGuest_82" partialPatterns="//@patterns.101 //@patterns.99" nodes="//@nodes.38 //@nodes.41" edges="//@edges.20" parentPattern="//@patterns.96" invokedNodes="//@nodes.38 //@nodes.41" patternType="EDGE" rootPattern="//@patterns.14"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestGuest_83" nodes="//@nodes.41" parentPattern="//@patterns.97 //@patterns.98" invokedNodes="//@nodes.41" patternType="NODE" rootPattern="//@patterns.14"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestGuest_84" nodes="//@nodes.39" parentPattern="//@patterns.97" invokedNodes="//@nodes.39" patternType="NODE" rootPattern="//@patterns.14"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestGuest_85" nodes="//@nodes.38" parentPattern="//@patterns.98" invokedNodes="//@nodes.38" patternType="NODE" rootPattern="//@patterns.14"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestHost_86" partialPatterns="//@patterns.103 //@patterns.104" nodeConstraints="//@nodeConstraints.16" nodes="//@nodes.43 //@nodes.45 //@nodes.44 //@nodes.42" edges="//@edges.23 //@edges.21 //@edges.22" parentPattern="//@patterns.15" invokedNodes="//@nodes.43 //@nodes.45 //@nodes.44 //@nodes.42" rootPattern="//@patterns.15"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestHost_87" partialPatterns="//@patterns.105 //@patterns.106" nodes="//@nodes.43 //@nodes.45" edges="//@edges.23" parentPattern="//@patterns.102" invokedNodes="//@nodes.43 //@nodes.45" patternType="EDGE" rootPattern="//@patterns.15"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestHost_88" partialPatterns="//@patterns.107 //@patterns.108" nodes="//@nodes.45 //@nodes.44 //@nodes.42" edges="//@edges.21 //@edges.22" parentPattern="//@patterns.102" invokedNodes="//@nodes.45 //@nodes.44 //@nodes.42" rootPattern="//@patterns.15"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestHost_89" nodes="//@nodes.43" parentPattern="//@patterns.103" invokedNodes="//@nodes.43" patternType="NODE" rootPattern="//@patterns.15"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestHost_90" nodes="//@nodes.45" parentPattern="//@patterns.103 //@patterns.107" invokedNodes="//@nodes.45" patternType="NODE" rootPattern="//@patterns.15"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestHost_91" partialPatterns="//@patterns.106 //@patterns.109" nodes="//@nodes.45 //@nodes.44" edges="//@edges.21" parentPattern="//@patterns.104" invokedNodes="//@nodes.45 //@nodes.44" patternType="EDGE" rootPattern="//@patterns.15"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestHost_92" partialPatterns="//@patterns.109 //@patterns.110" nodes="//@nodes.44 //@nodes.42" edges="//@edges.22" parentPattern="//@patterns.104" invokedNodes="//@nodes.44 //@nodes.42" patternType="EDGE" rootPattern="//@patterns.15"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestHost_93" nodes="//@nodes.44" parentPattern="//@patterns.107 //@patterns.108" invokedNodes="//@nodes.44" patternType="NODE" rootPattern="//@patterns.15"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestHost_94" nodes="//@nodes.42" parentPattern="//@patterns.108" invokedNodes="//@nodes.42" patternType="NODE" rootPattern="//@patterns.15"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_HostGuest_95" partialPatterns="//@patterns.112 //@patterns.113" nodes="//@nodes.48 //@nodes.46 //@nodes.49 //@nodes.47" edges="//@edges.25 //@edges.24 //@edges.26" parentPattern="//@patterns.16" invokedNodes="//@nodes.48 //@nodes.46 //@nodes.49 //@nodes.47" rootPattern="//@patterns.16"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_HostGuest_96" partialPatterns="//@patterns.114 //@patterns.115" nodes="//@nodes.48 //@nodes.46" edges="//@edges.25" parentPattern="//@patterns.111" invokedNodes="//@nodes.48 //@nodes.46" patternType="EDGE" rootPattern="//@patterns.16"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_HostGuest_97" partialPatterns="//@patterns.116 //@patterns.117" nodeConstraints="//@nodeConstraints.17" nodes="//@nodes.49 //@nodes.47 //@nodes.48" edges="//@edges.24 //@edges.26" parentPattern="//@patterns.111" invokedNodes="//@nodes.49 //@nodes.47 //@nodes.48" rootPattern="//@patterns.16"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_HostGuest_98" nodes="//@nodes.48" parentPattern="//@patterns.112 //@patterns.117" invokedNodes="//@nodes.48" patternType="NODE" rootPattern="//@patterns.16"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_HostGuest_99" nodes="//@nodes.46" parentPattern="//@patterns.112" invokedNodes="//@nodes.46" patternType="NODE" rootPattern="//@patterns.16"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_HostGuest_100" partialPatterns="//@patterns.118 //@patterns.119" nodes="//@nodes.49 //@nodes.47" edges="//@edges.24" parentPattern="//@patterns.113" invokedNodes="//@nodes.49 //@nodes.47" patternType="EDGE" rootPattern="//@patterns.16"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_HostGuest_101" partialPatterns="//@patterns.114 //@patterns.118" nodes="//@nodes.48 //@nodes.49" edges="//@edges.26" parentPattern="//@patterns.113" invokedNodes="//@nodes.48 //@nodes.49" patternType="EDGE" rootPattern="//@patterns.16"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_HostGuest_102" nodes="//@nodes.49" parentPattern="//@patterns.116 //@patterns.117" invokedNodes="//@nodes.49" patternType="NODE" rootPattern="//@patterns.16"/>
-  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_HostGuest_103" nodes="//@nodes.47" parentPattern="//@patterns.116" invokedNodes="//@nodes.47" patternType="NODE" rootPattern="//@patterns.16"/>
-  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.0" rightNode="//@nodes.2" abstractPatterns="//@patterns.17" targetPatterns="//@patterns.0"/>
-  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.4" rightNode="//@nodes.5" abstractPatterns="//@patterns.23" targetPatterns="//@patterns.1"/>
-  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.6" rightNode="//@nodes.7" abstractPatterns="//@patterns.29" targetPatterns="//@patterns.2 //@patterns.52"/>
-  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.13" rightNode="//@nodes.14" abstractPatterns="//@patterns.38" targetPatterns="//@patterns.6"/>
-  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.15" rightNode="//@nodes.16" abstractPatterns="//@patterns.44" targetPatterns="//@patterns.7 //@patterns.56 //@patterns.66 //@patterns.76"/>
-  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.20" rightNode="//@nodes.19" abstractPatterns="//@patterns.50" targetPatterns="//@patterns.8"/>
-  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.20" rightNode="//@nodes.18" abstractPatterns="//@patterns.50" targetPatterns="//@patterns.8"/>
-  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.19" rightNode="//@nodes.18" abstractPatterns="//@patterns.53" targetPatterns="//@patterns.52"/>
-  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.21" rightNode="//@nodes.22" abstractPatterns="//@patterns.57" targetPatterns="//@patterns.56"/>
-  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.26" rightNode="//@nodes.25" abstractPatterns="//@patterns.67" targetPatterns="//@patterns.66"/>
-  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.29" rightNode="//@nodes.30" abstractPatterns="//@patterns.77" targetPatterns="//@patterns.76"/>
-  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.33" rightNode="//@nodes.34" abstractPatterns="//@patterns.86" targetPatterns="//@patterns.12"/>
-  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.36" rightNode="//@nodes.37" abstractPatterns="//@patterns.89" targetPatterns="//@patterns.13"/>
-  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.38" rightNode="//@nodes.39" abstractPatterns="//@patterns.96" targetPatterns="//@patterns.94"/>
-  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.38" rightNode="//@nodes.40" abstractPatterns="//@patterns.94" targetPatterns="//@patterns.14"/>
-  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.39" rightNode="//@nodes.40" abstractPatterns="//@patterns.94" targetPatterns="//@patterns.14"/>
-  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.43" rightNode="//@nodes.44" abstractPatterns="//@patterns.102" targetPatterns="//@patterns.15"/>
-  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.47" rightNode="//@nodes.48" abstractPatterns="//@patterns.113" targetPatterns="//@patterns.111"/>
-  <attributeConstraints xmi:type="HiPEPattern:RelationalConstraint" abstractPatterns="//@patterns.53" targetPatterns="//@patterns.52" type="Less" leftAttribute="//@attributes.0" rightAttribute="//@attributes.1"/>
-  <attributeConstraints xmi:type="HiPEPattern:RelationalConstraint" abstractPatterns="//@patterns.86" targetPatterns="//@patterns.12" type="Less" leftAttribute="//@attributes.2" rightAttribute="//@attributes.3"/>
-  <attributeConstraints xmi:type="HiPEPattern:RelationalConstraint" abstractPatterns="//@patterns.89" targetPatterns="//@patterns.13" type="Less" leftAttribute="//@attributes.4" rightAttribute="//@attributes.5"/>
-  <attributes xmi:type="HiPEPattern:HiPEAttribute" node="//@nodes.19" value="org.eclipse.emf.ecore.impl.EAttributeImpl@3479e0d2 (name: name) (ordered: true, unique: true, lowerBound: 0, upperBound: 1) (changeable: true, volatile: false, transient: false, defaultValueLiteral: null, unsettable: false, derived: false) (iD: false)" abstractPatterns="//@patterns.8 //@patterns.53">
+  <patterns xmi:type="HiPEPattern:HiPEPattern" name="teamIsGuestAtStarter" partialPatterns="//@patterns.90" nodes="//@nodes.36 //@nodes.34 //@nodes.35 //@nodes.37" edges="//@edges.18 //@edges.19 //@edges.20" children="//@patterns.90 //@patterns.91 //@patterns.92 //@patterns.93 //@patterns.94 //@patterns.95 //@patterns.96 //@patterns.97 //@patterns.98 //@patterns.99 //@patterns.100">
+    <patternInvocations xmi:type="HiPEPattern:HiPEPatternInvocation" invokedPattern="//@patterns.8" positive="false">
+      <invocationNodeMap xmi:type="HiPEPattern:HiPENodeToHiPENodeMap" key="//@nodes.34" value="//@nodes.18"/>
+      <invocationNodeMap xmi:type="HiPEPattern:HiPENodeToHiPENodeMap" key="//@nodes.35" value="//@nodes.19"/>
+    </patternInvocations>
+    <patternInvocations xmi:type="HiPEPattern:HiPEPatternInvocation" invokedPattern="//@patterns.10" positive="false">
+      <invocationNodeMap xmi:type="HiPEPattern:HiPENodeToHiPENodeMap" key="//@nodes.34" value="//@nodes.25"/>
+      <invocationNodeMap xmi:type="HiPEPattern:HiPENodeToHiPENodeMap" key="//@nodes.35" value="//@nodes.24"/>
+    </patternInvocations>
+  </patterns>
+  <patterns xmi:type="HiPEPattern:HiPEPattern" name="teamPair" partialPatterns="//@patterns.101" attributes="//@attributes.4 //@attributes.5" nodes="//@nodes.38 //@nodes.39" children="//@patterns.101 //@patterns.102 //@patterns.103"/>
+  <patterns xmi:type="HiPEPattern:HiPEPattern" name="teamPairAtCourse" partialPatterns="//@patterns.104" attributes="//@attributes.6 //@attributes.7" nodes="//@nodes.40 //@nodes.41 //@nodes.42" children="//@patterns.104 //@patterns.105 //@patterns.106 //@patterns.107 //@patterns.108"/>
+  <patterns xmi:type="HiPEPattern:HiPEPattern" name="trans_GuestGuest" partialPatterns="//@patterns.109" nodes="//@nodes.43 //@nodes.44 //@nodes.45 //@nodes.46" edges="//@edges.21 //@edges.22" children="//@patterns.109 //@patterns.110 //@patterns.111 //@patterns.112 //@patterns.113 //@patterns.114 //@patterns.115 //@patterns.116"/>
+  <patterns xmi:type="HiPEPattern:HiPEPattern" name="trans_GuestHost" partialPatterns="//@patterns.117" nodes="//@nodes.47 //@nodes.48 //@nodes.49 //@nodes.50" edges="//@edges.23 //@edges.24 //@edges.25" children="//@patterns.117 //@patterns.118 //@patterns.119 //@patterns.120 //@patterns.121 //@patterns.122 //@patterns.123 //@patterns.124 //@patterns.125"/>
+  <patterns xmi:type="HiPEPattern:HiPEPattern" name="trans_HostGuest" partialPatterns="//@patterns.126" nodes="//@nodes.51 //@nodes.52 //@nodes.53 //@nodes.54" edges="//@edges.26 //@edges.27 //@edges.28" children="//@patterns.126 //@patterns.127 //@patterns.128 //@patterns.129 //@patterns.130 //@patterns.131 //@patterns.132 //@patterns.133 //@patterns.134"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePairGuests_1" partialPatterns="//@patterns.20 //@patterns.21" nodeConstraints="//@nodeConstraints.0" nodes="//@nodes.1 //@nodes.0 //@nodes.2" edges="//@edges.0 //@edges.1" parentPattern="//@patterns.0" invokedNodes="//@nodes.1 //@nodes.0 //@nodes.2" rootPattern="//@patterns.0"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePairGuests_2" partialPatterns="//@patterns.22 //@patterns.23" nodes="//@nodes.1 //@nodes.0" edges="//@edges.0" parentPattern="//@patterns.19" invokedNodes="//@nodes.1 //@nodes.0" patternType="EDGE" rootPattern="//@patterns.0"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePairGuests_3" partialPatterns="//@patterns.24 //@patterns.23" nodes="//@nodes.2 //@nodes.0" edges="//@edges.1" parentPattern="//@patterns.19" invokedNodes="//@nodes.2 //@nodes.0" patternType="EDGE" rootPattern="//@patterns.0"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePairGuests_4" nodes="//@nodes.1" parentPattern="//@patterns.20" invokedNodes="//@nodes.1" patternType="NODE" rootPattern="//@patterns.0"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePairGuests_5" nodes="//@nodes.0" parentPattern="//@patterns.20 //@patterns.21" invokedNodes="//@nodes.0" patternType="NODE" rootPattern="//@patterns.0"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePairGuests_6" nodes="//@nodes.2" parentPattern="//@patterns.21" invokedNodes="//@nodes.2" patternType="NODE" rootPattern="//@patterns.0"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePairGuests_CONDITION_t1_t2_7" partialPatterns="//@patterns.26 //@patterns.27" nodeConstraints="//@nodeConstraints.1" nodes="//@nodes.3 //@nodes.5 //@nodes.4" edges="//@edges.2 //@edges.3" parentPattern="//@patterns.1 //@patterns.58" invokedNodes="//@nodes.3 //@nodes.5 //@nodes.4" rootPattern="//@patterns.1"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePairGuests_CONDITION_t1_t2_8" partialPatterns="//@patterns.28 //@patterns.29" nodes="//@nodes.3 //@nodes.5" edges="//@edges.2" parentPattern="//@patterns.25" invokedNodes="//@nodes.3 //@nodes.5" patternType="EDGE" rootPattern="//@patterns.1"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePairGuests_CONDITION_t1_t2_9" partialPatterns="//@patterns.30 //@patterns.29" nodes="//@nodes.4 //@nodes.5" edges="//@edges.3" parentPattern="//@patterns.25" invokedNodes="//@nodes.4 //@nodes.5" patternType="EDGE" rootPattern="//@patterns.1"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePairGuests_CONDITION_t1_t2_10" nodes="//@nodes.3" parentPattern="//@patterns.26" invokedNodes="//@nodes.3" patternType="NODE" rootPattern="//@patterns.1"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePairGuests_CONDITION_t1_t2_11" nodes="//@nodes.5" parentPattern="//@patterns.26 //@patterns.27" invokedNodes="//@nodes.5" patternType="NODE" rootPattern="//@patterns.1"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguagePairGuests_CONDITION_t1_t2_12" nodes="//@nodes.4" parentPattern="//@patterns.27" invokedNodes="//@nodes.4" patternType="NODE" rootPattern="//@patterns.1"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguageth_13" partialPatterns="//@patterns.32 //@patterns.33" nodeConstraints="//@nodeConstraints.2" nodes="//@nodes.8 //@nodes.7 //@nodes.6" edges="//@edges.4 //@edges.5" parentPattern="//@patterns.2" invokedNodes="//@nodes.8 //@nodes.7 //@nodes.6" rootPattern="//@patterns.2"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguageth_14" partialPatterns="//@patterns.34 //@patterns.35" nodes="//@nodes.8 //@nodes.7" edges="//@edges.4" parentPattern="//@patterns.31" invokedNodes="//@nodes.8 //@nodes.7" patternType="EDGE" rootPattern="//@patterns.2"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguageth_15" partialPatterns="//@patterns.36 //@patterns.35" nodes="//@nodes.6 //@nodes.7" edges="//@edges.5" parentPattern="//@patterns.31" invokedNodes="//@nodes.6 //@nodes.7" patternType="EDGE" rootPattern="//@patterns.2"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguageth_16" nodes="//@nodes.8" parentPattern="//@patterns.32" invokedNodes="//@nodes.8" patternType="NODE" rootPattern="//@patterns.2"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguageth_17" nodes="//@nodes.7" parentPattern="//@patterns.32 //@patterns.33" invokedNodes="//@nodes.7" patternType="NODE" rootPattern="//@patterns.2"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguageth_18" nodes="//@nodes.6" parentPattern="//@patterns.33" invokedNodes="//@nodes.6" patternType="NODE" rootPattern="//@patterns.2"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguageth_CONDITION_t_h_19" partialPatterns="//@patterns.38 //@patterns.39" nodeConstraints="//@nodeConstraints.3" nodes="//@nodes.10 //@nodes.11 //@nodes.9" edges="//@edges.6 //@edges.7" parentPattern="//@patterns.3 //@patterns.64" invokedNodes="//@nodes.10 //@nodes.11 //@nodes.9" rootPattern="//@patterns.3"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguageth_CONDITION_t_h_20" partialPatterns="//@patterns.40 //@patterns.41" nodes="//@nodes.10 //@nodes.11" edges="//@edges.6" parentPattern="//@patterns.37" invokedNodes="//@nodes.10 //@nodes.11" patternType="EDGE" rootPattern="//@patterns.3"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguageth_CONDITION_t_h_21" partialPatterns="//@patterns.42 //@patterns.41" nodes="//@nodes.9 //@nodes.11" edges="//@edges.7" parentPattern="//@patterns.37" invokedNodes="//@nodes.9 //@nodes.11" patternType="EDGE" rootPattern="//@patterns.3"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguageth_CONDITION_t_h_22" nodes="//@nodes.10" parentPattern="//@patterns.38" invokedNodes="//@nodes.10" patternType="NODE" rootPattern="//@patterns.3"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguageth_CONDITION_t_h_23" nodes="//@nodes.11" parentPattern="//@patterns.38 //@patterns.39" invokedNodes="//@nodes.11" patternType="NODE" rootPattern="//@patterns.3"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="collectiveLanguageth_CONDITION_t_h_24" nodes="//@nodes.9" parentPattern="//@patterns.39" invokedNodes="//@nodes.9" patternType="NODE" rootPattern="//@patterns.3"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="courseIsDessert_25" nodes="//@nodes.12" parentPattern="//@patterns.4" invokedNodes="//@nodes.12" patternType="NODE" rootPattern="//@patterns.4"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="courseIsMain_26" nodes="//@nodes.13" parentPattern="//@patterns.5" invokedNodes="//@nodes.13" patternType="NODE" rootPattern="//@patterns.5"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="courseIsStarter_27" nodes="//@nodes.14" parentPattern="//@patterns.6" invokedNodes="//@nodes.14" patternType="NODE" rootPattern="//@patterns.6"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="environmentConflict_28" partialPatterns="//@patterns.47 //@patterns.48" nodeConstraints="//@nodeConstraints.4" nodes="//@nodes.16 //@nodes.15 //@nodes.17" edges="//@edges.8 //@edges.9" parentPattern="//@patterns.7" invokedNodes="//@nodes.16 //@nodes.15 //@nodes.17" rootPattern="//@patterns.7"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="environmentConflict_29" partialPatterns="//@patterns.49 //@patterns.50" nodes="//@nodes.16 //@nodes.15" edges="//@edges.8" parentPattern="//@patterns.46" invokedNodes="//@nodes.16 //@nodes.15" patternType="EDGE" rootPattern="//@patterns.7"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="environmentConflict_30" partialPatterns="//@patterns.51 //@patterns.50" nodes="//@nodes.17 //@nodes.15" edges="//@edges.9" parentPattern="//@patterns.46" invokedNodes="//@nodes.17 //@nodes.15" patternType="EDGE" rootPattern="//@patterns.7"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="environmentConflict_31" nodes="//@nodes.16" parentPattern="//@patterns.47" invokedNodes="//@nodes.16" patternType="NODE" rootPattern="//@patterns.7"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="environmentConflict_32" nodes="//@nodes.15" parentPattern="//@patterns.47 //@patterns.48" invokedNodes="//@nodes.15" patternType="NODE" rootPattern="//@patterns.7"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="environmentConflict_33" nodes="//@nodes.17" parentPattern="//@patterns.48" invokedNodes="//@nodes.17" patternType="NODE" rootPattern="//@patterns.7"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="environmentConflict_CONDITION_t_h_34" partialPatterns="//@patterns.53 //@patterns.54" nodeConstraints="//@nodeConstraints.5" nodes="//@nodes.18 //@nodes.20 //@nodes.19" edges="//@edges.10 //@edges.11" parentPattern="//@patterns.8 //@patterns.69 //@patterns.80 //@patterns.91" invokedNodes="//@nodes.18 //@nodes.20 //@nodes.19" rootPattern="//@patterns.8"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="environmentConflict_CONDITION_t_h_35" partialPatterns="//@patterns.55 //@patterns.56" nodes="//@nodes.18 //@nodes.20" edges="//@edges.10" parentPattern="//@patterns.52" invokedNodes="//@nodes.18 //@nodes.20" patternType="EDGE" rootPattern="//@patterns.8"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="environmentConflict_CONDITION_t_h_36" partialPatterns="//@patterns.57 //@patterns.56" nodes="//@nodes.19 //@nodes.20" edges="//@edges.11" parentPattern="//@patterns.52" invokedNodes="//@nodes.19 //@nodes.20" patternType="EDGE" rootPattern="//@patterns.8"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="environmentConflict_CONDITION_t_h_37" nodes="//@nodes.18" parentPattern="//@patterns.53" invokedNodes="//@nodes.18" patternType="NODE" rootPattern="//@patterns.8"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="environmentConflict_CONDITION_t_h_38" nodes="//@nodes.20" parentPattern="//@patterns.53 //@patterns.54" invokedNodes="//@nodes.20" patternType="NODE" rootPattern="//@patterns.8"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="environmentConflict_CONDITION_t_h_39" nodes="//@nodes.19" parentPattern="//@patterns.54" invokedNodes="//@nodes.19" patternType="NODE" rootPattern="//@patterns.8"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="languageClash_40" partialPatterns="//@patterns.59 //@patterns.25" nodes="//@nodes.21 //@nodes.23 //@nodes.22" parentPattern="//@patterns.9" positive="false" invokedNodes="//@nodes.21 //@nodes.23 //@nodes.22" invocation="//@patterns.9/@patternInvocations.0" rootPattern="//@patterns.9"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="languageClash_41" partialPatterns="//@patterns.60 //@patterns.61" nodeConstraints="//@nodeConstraints.6 //@nodeConstraints.8" attributeConstraints="//@attributeConstraints.0" attributes="//@attributes.0 //@attributes.1" nodes="//@nodes.21 //@nodes.23 //@nodes.22" parentPattern="//@patterns.58" invokedNodes="//@nodes.21 //@nodes.23 //@nodes.22" rootPattern="//@patterns.9"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="languageClash_42" nodes="//@nodes.21" parentPattern="//@patterns.59" invokedNodes="//@nodes.21" patternType="NODE" rootPattern="//@patterns.9"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="languageClash_43" partialPatterns="//@patterns.62 //@patterns.63" nodeConstraints="//@nodeConstraints.7" nodes="//@nodes.23 //@nodes.22" parentPattern="//@patterns.59" invokedNodes="//@nodes.23 //@nodes.22" rootPattern="//@patterns.9"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="languageClash_44" nodes="//@nodes.23" parentPattern="//@patterns.61" invokedNodes="//@nodes.23" patternType="NODE" rootPattern="//@patterns.9"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="languageClash_45" nodes="//@nodes.22" parentPattern="//@patterns.61" invokedNodes="//@nodes.22" patternType="NODE" rootPattern="//@patterns.9"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="languageClash2_46" partialPatterns="//@patterns.65 //@patterns.37" nodes="//@nodes.25 //@nodes.24" parentPattern="//@patterns.10 //@patterns.68 //@patterns.79 //@patterns.90" positive="false" invokedNodes="//@nodes.25 //@nodes.24" invocation="//@patterns.10/@patternInvocations.0" rootPattern="//@patterns.10"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="languageClash2_47" partialPatterns="//@patterns.66 //@patterns.67" nodeConstraints="//@nodeConstraints.9" attributeConstraints="//@attributeConstraints.1" attributes="//@attributes.2 //@attributes.3" nodes="//@nodes.25 //@nodes.24" parentPattern="//@patterns.64" invokedNodes="//@nodes.25 //@nodes.24" rootPattern="//@patterns.10"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="languageClash2_48" nodes="//@nodes.25" parentPattern="//@patterns.65" invokedNodes="//@nodes.25" patternType="NODE" rootPattern="//@patterns.10"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="languageClash2_49" nodes="//@nodes.24" parentPattern="//@patterns.65" invokedNodes="//@nodes.24" patternType="NODE" rootPattern="//@patterns.10"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtDessert_50" partialPatterns="//@patterns.69 //@patterns.64" nodes="//@nodes.26 //@nodes.29 //@nodes.27 //@nodes.28" edges="//@edges.14 //@edges.12 //@edges.13" parentPattern="//@patterns.11" positive="false" invokedNodes="//@nodes.26 //@nodes.29 //@nodes.27 //@nodes.28" invocation="//@patterns.11/@patternInvocations.1" rootPattern="//@patterns.11"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtDessert_51" partialPatterns="//@patterns.70 //@patterns.52" nodes="//@nodes.26 //@nodes.29 //@nodes.27 //@nodes.28" edges="//@edges.14 //@edges.12 //@edges.13" parentPattern="//@patterns.68" positive="false" invokedNodes="//@nodes.26 //@nodes.29 //@nodes.27 //@nodes.28" invocation="//@patterns.11/@patternInvocations.0" rootPattern="//@patterns.11"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtDessert_52" partialPatterns="//@patterns.71 //@patterns.72" nodeConstraints="//@nodeConstraints.10" nodes="//@nodes.26 //@nodes.29 //@nodes.27 //@nodes.28" edges="//@edges.14 //@edges.12 //@edges.13" parentPattern="//@patterns.69" invokedNodes="//@nodes.26 //@nodes.29 //@nodes.27 //@nodes.28" rootPattern="//@patterns.11"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtDessert_53" partialPatterns="//@patterns.73 //@patterns.74" nodes="//@nodes.26 //@nodes.29" edges="//@edges.14" parentPattern="//@patterns.70" invokedNodes="//@nodes.26 //@nodes.29" patternType="EDGE" rootPattern="//@patterns.11"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtDessert_54" partialPatterns="//@patterns.75 //@patterns.76" nodes="//@nodes.29 //@nodes.27 //@nodes.28" edges="//@edges.12 //@edges.13" parentPattern="//@patterns.70" invokedNodes="//@nodes.29 //@nodes.27 //@nodes.28" rootPattern="//@patterns.11"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtDessert_55" nodes="//@nodes.26" parentPattern="//@patterns.71" invokedNodes="//@nodes.26" patternType="NODE" rootPattern="//@patterns.11"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtDessert_56" nodes="//@nodes.29" parentPattern="//@patterns.71 //@patterns.75" invokedNodes="//@nodes.29" patternType="NODE" rootPattern="//@patterns.11"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtDessert_57" partialPatterns="//@patterns.74 //@patterns.77" nodes="//@nodes.29 //@nodes.27" edges="//@edges.12" parentPattern="//@patterns.72" invokedNodes="//@nodes.29 //@nodes.27" patternType="EDGE" rootPattern="//@patterns.11"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtDessert_58" partialPatterns="//@patterns.77 //@patterns.78" nodes="//@nodes.27 //@nodes.28" edges="//@edges.13" parentPattern="//@patterns.72" invokedNodes="//@nodes.27 //@nodes.28" patternType="EDGE" rootPattern="//@patterns.11"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtDessert_59" nodes="//@nodes.27" parentPattern="//@patterns.75 //@patterns.76" invokedNodes="//@nodes.27" patternType="NODE" rootPattern="//@patterns.11"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtDessert_60" nodes="//@nodes.28" parentPattern="//@patterns.76" invokedNodes="//@nodes.28" patternType="NODE" rootPattern="//@patterns.11"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtMain_61" partialPatterns="//@patterns.80 //@patterns.64" nodes="//@nodes.30 //@nodes.33 //@nodes.31 //@nodes.32" edges="//@edges.17 //@edges.15 //@edges.16" parentPattern="//@patterns.12" positive="false" invokedNodes="//@nodes.30 //@nodes.33 //@nodes.31 //@nodes.32" invocation="//@patterns.12/@patternInvocations.1" rootPattern="//@patterns.12"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtMain_62" partialPatterns="//@patterns.81 //@patterns.52" nodes="//@nodes.30 //@nodes.33 //@nodes.31 //@nodes.32" edges="//@edges.17 //@edges.15 //@edges.16" parentPattern="//@patterns.79" positive="false" invokedNodes="//@nodes.30 //@nodes.33 //@nodes.31 //@nodes.32" invocation="//@patterns.12/@patternInvocations.0" rootPattern="//@patterns.12"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtMain_63" partialPatterns="//@patterns.82 //@patterns.83" nodeConstraints="//@nodeConstraints.11" nodes="//@nodes.30 //@nodes.33 //@nodes.31 //@nodes.32" edges="//@edges.17 //@edges.15 //@edges.16" parentPattern="//@patterns.80" invokedNodes="//@nodes.30 //@nodes.33 //@nodes.31 //@nodes.32" rootPattern="//@patterns.12"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtMain_64" partialPatterns="//@patterns.84 //@patterns.85" nodes="//@nodes.30 //@nodes.33" edges="//@edges.17" parentPattern="//@patterns.81" invokedNodes="//@nodes.30 //@nodes.33" patternType="EDGE" rootPattern="//@patterns.12"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtMain_65" partialPatterns="//@patterns.86 //@patterns.87" nodes="//@nodes.33 //@nodes.31 //@nodes.32" edges="//@edges.15 //@edges.16" parentPattern="//@patterns.81" invokedNodes="//@nodes.33 //@nodes.31 //@nodes.32" rootPattern="//@patterns.12"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtMain_66" nodes="//@nodes.30" parentPattern="//@patterns.82" invokedNodes="//@nodes.30" patternType="NODE" rootPattern="//@patterns.12"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtMain_67" nodes="//@nodes.33" parentPattern="//@patterns.82 //@patterns.86" invokedNodes="//@nodes.33" patternType="NODE" rootPattern="//@patterns.12"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtMain_68" partialPatterns="//@patterns.85 //@patterns.88" nodes="//@nodes.33 //@nodes.31" edges="//@edges.15" parentPattern="//@patterns.83" invokedNodes="//@nodes.33 //@nodes.31" patternType="EDGE" rootPattern="//@patterns.12"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtMain_69" partialPatterns="//@patterns.88 //@patterns.89" nodes="//@nodes.31 //@nodes.32" edges="//@edges.16" parentPattern="//@patterns.83" invokedNodes="//@nodes.31 //@nodes.32" patternType="EDGE" rootPattern="//@patterns.12"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtMain_70" nodes="//@nodes.31" parentPattern="//@patterns.86 //@patterns.87" invokedNodes="//@nodes.31" patternType="NODE" rootPattern="//@patterns.12"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtMain_71" nodes="//@nodes.32" parentPattern="//@patterns.87" invokedNodes="//@nodes.32" patternType="NODE" rootPattern="//@patterns.12"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtStarter_72" partialPatterns="//@patterns.91 //@patterns.64" nodes="//@nodes.35 //@nodes.37 //@nodes.34 //@nodes.36" edges="//@edges.20 //@edges.18 //@edges.19" parentPattern="//@patterns.13" positive="false" invokedNodes="//@nodes.35 //@nodes.37 //@nodes.34 //@nodes.36" invocation="//@patterns.13/@patternInvocations.1" rootPattern="//@patterns.13"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtStarter_73" partialPatterns="//@patterns.92 //@patterns.52" nodes="//@nodes.35 //@nodes.37 //@nodes.34 //@nodes.36" edges="//@edges.20 //@edges.18 //@edges.19" parentPattern="//@patterns.90" positive="false" invokedNodes="//@nodes.35 //@nodes.37 //@nodes.34 //@nodes.36" invocation="//@patterns.13/@patternInvocations.0" rootPattern="//@patterns.13"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtStarter_74" partialPatterns="//@patterns.93 //@patterns.94" nodeConstraints="//@nodeConstraints.12" nodes="//@nodes.35 //@nodes.37 //@nodes.34 //@nodes.36" edges="//@edges.20 //@edges.18 //@edges.19" parentPattern="//@patterns.91" invokedNodes="//@nodes.35 //@nodes.37 //@nodes.34 //@nodes.36" rootPattern="//@patterns.13"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtStarter_75" partialPatterns="//@patterns.95 //@patterns.96" nodes="//@nodes.35 //@nodes.37" edges="//@edges.20" parentPattern="//@patterns.92" invokedNodes="//@nodes.35 //@nodes.37" patternType="EDGE" rootPattern="//@patterns.13"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtStarter_76" partialPatterns="//@patterns.97 //@patterns.98" nodes="//@nodes.37 //@nodes.34 //@nodes.36" edges="//@edges.18 //@edges.19" parentPattern="//@patterns.92" invokedNodes="//@nodes.37 //@nodes.34 //@nodes.36" rootPattern="//@patterns.13"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtStarter_77" nodes="//@nodes.35" parentPattern="//@patterns.93" invokedNodes="//@nodes.35" patternType="NODE" rootPattern="//@patterns.13"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtStarter_78" nodes="//@nodes.37" parentPattern="//@patterns.93 //@patterns.97" invokedNodes="//@nodes.37" patternType="NODE" rootPattern="//@patterns.13"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtStarter_79" partialPatterns="//@patterns.96 //@patterns.99" nodes="//@nodes.37 //@nodes.34" edges="//@edges.18" parentPattern="//@patterns.94" invokedNodes="//@nodes.37 //@nodes.34" patternType="EDGE" rootPattern="//@patterns.13"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtStarter_80" partialPatterns="//@patterns.99 //@patterns.100" nodes="//@nodes.34 //@nodes.36" edges="//@edges.19" parentPattern="//@patterns.94" invokedNodes="//@nodes.34 //@nodes.36" patternType="EDGE" rootPattern="//@patterns.13"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtStarter_81" nodes="//@nodes.34" parentPattern="//@patterns.97 //@patterns.98" invokedNodes="//@nodes.34" patternType="NODE" rootPattern="//@patterns.13"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamIsGuestAtStarter_82" nodes="//@nodes.36" parentPattern="//@patterns.98" invokedNodes="//@nodes.36" patternType="NODE" rootPattern="//@patterns.13"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamPair_83" partialPatterns="//@patterns.102 //@patterns.103" nodeConstraints="//@nodeConstraints.13" attributeConstraints="//@attributeConstraints.2" attributes="//@attributes.4 //@attributes.5" nodes="//@nodes.39 //@nodes.38" parentPattern="//@patterns.14" invokedNodes="//@nodes.39 //@nodes.38" rootPattern="//@patterns.14"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamPair_84" nodes="//@nodes.39" parentPattern="//@patterns.101" invokedNodes="//@nodes.39" patternType="NODE" rootPattern="//@patterns.14"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamPair_85" nodes="//@nodes.38" parentPattern="//@patterns.101" invokedNodes="//@nodes.38" patternType="NODE" rootPattern="//@patterns.14"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamPairAtCourse_86" partialPatterns="//@patterns.105 //@patterns.106" nodeConstraints="//@nodeConstraints.14" attributeConstraints="//@attributeConstraints.3" attributes="//@attributes.6 //@attributes.7" nodes="//@nodes.42 //@nodes.40 //@nodes.41" parentPattern="//@patterns.15" invokedNodes="//@nodes.42 //@nodes.40 //@nodes.41" rootPattern="//@patterns.15"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamPairAtCourse_87" nodes="//@nodes.42" parentPattern="//@patterns.104" invokedNodes="//@nodes.42" patternType="NODE" rootPattern="//@patterns.15"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamPairAtCourse_88" partialPatterns="//@patterns.107 //@patterns.108" nodes="//@nodes.40 //@nodes.41" parentPattern="//@patterns.104" invokedNodes="//@nodes.40 //@nodes.41" rootPattern="//@patterns.15"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamPairAtCourse_89" nodes="//@nodes.40" parentPattern="//@patterns.106" invokedNodes="//@nodes.40" patternType="NODE" rootPattern="//@patterns.15"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="teamPairAtCourse_90" nodes="//@nodes.41" parentPattern="//@patterns.106" invokedNodes="//@nodes.41" patternType="NODE" rootPattern="//@patterns.15"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestGuest_91" partialPatterns="//@patterns.110 //@patterns.111" nodeConstraints="//@nodeConstraints.16 //@nodeConstraints.17" nodes="//@nodes.45 //@nodes.46 //@nodes.44 //@nodes.43" edges="//@edges.21 //@edges.22" parentPattern="//@patterns.16" invokedNodes="//@nodes.45 //@nodes.46 //@nodes.44 //@nodes.43" rootPattern="//@patterns.16"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestGuest_92" nodes="//@nodes.45" parentPattern="//@patterns.109" invokedNodes="//@nodes.45" patternType="NODE" rootPattern="//@patterns.16"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestGuest_93" partialPatterns="//@patterns.112 //@patterns.113" nodeConstraints="//@nodeConstraints.15" nodes="//@nodes.46 //@nodes.44 //@nodes.43" edges="//@edges.21 //@edges.22" parentPattern="//@patterns.109" invokedNodes="//@nodes.46 //@nodes.44 //@nodes.43" rootPattern="//@patterns.16"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestGuest_94" partialPatterns="//@patterns.114 //@patterns.115" nodes="//@nodes.46 //@nodes.44" edges="//@edges.21" parentPattern="//@patterns.111" invokedNodes="//@nodes.46 //@nodes.44" patternType="EDGE" rootPattern="//@patterns.16"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestGuest_95" partialPatterns="//@patterns.116 //@patterns.114" nodes="//@nodes.43 //@nodes.46" edges="//@edges.22" parentPattern="//@patterns.111" invokedNodes="//@nodes.43 //@nodes.46" patternType="EDGE" rootPattern="//@patterns.16"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestGuest_96" nodes="//@nodes.46" parentPattern="//@patterns.112 //@patterns.113" invokedNodes="//@nodes.46" patternType="NODE" rootPattern="//@patterns.16"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestGuest_97" nodes="//@nodes.44" parentPattern="//@patterns.112" invokedNodes="//@nodes.44" patternType="NODE" rootPattern="//@patterns.16"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestGuest_98" nodes="//@nodes.43" parentPattern="//@patterns.113" invokedNodes="//@nodes.43" patternType="NODE" rootPattern="//@patterns.16"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestHost_99" partialPatterns="//@patterns.118 //@patterns.119" nodeConstraints="//@nodeConstraints.18" nodes="//@nodes.48 //@nodes.50 //@nodes.49 //@nodes.47" edges="//@edges.25 //@edges.23 //@edges.24" parentPattern="//@patterns.17" invokedNodes="//@nodes.48 //@nodes.50 //@nodes.49 //@nodes.47" rootPattern="//@patterns.17"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestHost_100" partialPatterns="//@patterns.120 //@patterns.121" nodes="//@nodes.48 //@nodes.50" edges="//@edges.25" parentPattern="//@patterns.117" invokedNodes="//@nodes.48 //@nodes.50" patternType="EDGE" rootPattern="//@patterns.17"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestHost_101" partialPatterns="//@patterns.122 //@patterns.123" nodes="//@nodes.50 //@nodes.49 //@nodes.47" edges="//@edges.23 //@edges.24" parentPattern="//@patterns.117" invokedNodes="//@nodes.50 //@nodes.49 //@nodes.47" rootPattern="//@patterns.17"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestHost_102" nodes="//@nodes.48" parentPattern="//@patterns.118" invokedNodes="//@nodes.48" patternType="NODE" rootPattern="//@patterns.17"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestHost_103" nodes="//@nodes.50" parentPattern="//@patterns.118 //@patterns.122" invokedNodes="//@nodes.50" patternType="NODE" rootPattern="//@patterns.17"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestHost_104" partialPatterns="//@patterns.121 //@patterns.124" nodes="//@nodes.50 //@nodes.49" edges="//@edges.23" parentPattern="//@patterns.119" invokedNodes="//@nodes.50 //@nodes.49" patternType="EDGE" rootPattern="//@patterns.17"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestHost_105" partialPatterns="//@patterns.124 //@patterns.125" nodes="//@nodes.49 //@nodes.47" edges="//@edges.24" parentPattern="//@patterns.119" invokedNodes="//@nodes.49 //@nodes.47" patternType="EDGE" rootPattern="//@patterns.17"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestHost_106" nodes="//@nodes.49" parentPattern="//@patterns.122 //@patterns.123" invokedNodes="//@nodes.49" patternType="NODE" rootPattern="//@patterns.17"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_GuestHost_107" nodes="//@nodes.47" parentPattern="//@patterns.123" invokedNodes="//@nodes.47" patternType="NODE" rootPattern="//@patterns.17"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_HostGuest_108" partialPatterns="//@patterns.127 //@patterns.128" nodes="//@nodes.53 //@nodes.51 //@nodes.54 //@nodes.52" edges="//@edges.27 //@edges.26 //@edges.28" parentPattern="//@patterns.18" invokedNodes="//@nodes.53 //@nodes.51 //@nodes.54 //@nodes.52" rootPattern="//@patterns.18"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_HostGuest_109" partialPatterns="//@patterns.129 //@patterns.130" nodes="//@nodes.53 //@nodes.51" edges="//@edges.27" parentPattern="//@patterns.126" invokedNodes="//@nodes.53 //@nodes.51" patternType="EDGE" rootPattern="//@patterns.18"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_HostGuest_110" partialPatterns="//@patterns.131 //@patterns.132" nodeConstraints="//@nodeConstraints.19" nodes="//@nodes.54 //@nodes.52 //@nodes.53" edges="//@edges.26 //@edges.28" parentPattern="//@patterns.126" invokedNodes="//@nodes.54 //@nodes.52 //@nodes.53" rootPattern="//@patterns.18"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_HostGuest_111" nodes="//@nodes.53" parentPattern="//@patterns.127 //@patterns.132" invokedNodes="//@nodes.53" patternType="NODE" rootPattern="//@patterns.18"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_HostGuest_112" nodes="//@nodes.51" parentPattern="//@patterns.127" invokedNodes="//@nodes.51" patternType="NODE" rootPattern="//@patterns.18"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_HostGuest_113" partialPatterns="//@patterns.133 //@patterns.134" nodes="//@nodes.54 //@nodes.52" edges="//@edges.26" parentPattern="//@patterns.128" invokedNodes="//@nodes.54 //@nodes.52" patternType="EDGE" rootPattern="//@patterns.18"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_HostGuest_114" partialPatterns="//@patterns.129 //@patterns.133" nodes="//@nodes.53 //@nodes.54" edges="//@edges.28" parentPattern="//@patterns.128" invokedNodes="//@nodes.53 //@nodes.54" patternType="EDGE" rootPattern="//@patterns.18"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_HostGuest_115" nodes="//@nodes.54" parentPattern="//@patterns.131 //@patterns.132" invokedNodes="//@nodes.54" patternType="NODE" rootPattern="//@patterns.18"/>
+  <patterns xmi:type="HiPEPattern:HiPEPartialPattern" name="trans_HostGuest_116" nodes="//@nodes.52" parentPattern="//@patterns.131" invokedNodes="//@nodes.52" patternType="NODE" rootPattern="//@patterns.18"/>
+  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.1" rightNode="//@nodes.2" abstractPatterns="//@patterns.19" targetPatterns="//@patterns.0"/>
+  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.3" rightNode="//@nodes.4" abstractPatterns="//@patterns.25" targetPatterns="//@patterns.1 //@patterns.58"/>
+  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.6" rightNode="//@nodes.8" abstractPatterns="//@patterns.31" targetPatterns="//@patterns.2"/>
+  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.9" rightNode="//@nodes.10" abstractPatterns="//@patterns.37" targetPatterns="//@patterns.3 //@patterns.64"/>
+  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.16" rightNode="//@nodes.17" abstractPatterns="//@patterns.46" targetPatterns="//@patterns.7"/>
+  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.18" rightNode="//@nodes.19" abstractPatterns="//@patterns.52" targetPatterns="//@patterns.8 //@patterns.69 //@patterns.80 //@patterns.91"/>
+  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.23" rightNode="//@nodes.21" abstractPatterns="//@patterns.59" targetPatterns="//@patterns.58"/>
+  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.23" rightNode="//@nodes.22" abstractPatterns="//@patterns.61" targetPatterns="//@patterns.59"/>
+  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.21" rightNode="//@nodes.22" abstractPatterns="//@patterns.59" targetPatterns="//@patterns.58"/>
+  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.25" rightNode="//@nodes.24" abstractPatterns="//@patterns.65" targetPatterns="//@patterns.64"/>
+  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.27" rightNode="//@nodes.26" abstractPatterns="//@patterns.70" targetPatterns="//@patterns.69"/>
+  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.31" rightNode="//@nodes.30" abstractPatterns="//@patterns.81" targetPatterns="//@patterns.80"/>
+  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.34" rightNode="//@nodes.35" abstractPatterns="//@patterns.92" targetPatterns="//@patterns.91"/>
+  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.38" rightNode="//@nodes.39" abstractPatterns="//@patterns.101" targetPatterns="//@patterns.14"/>
+  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.41" rightNode="//@nodes.42" abstractPatterns="//@patterns.104" targetPatterns="//@patterns.15"/>
+  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.43" rightNode="//@nodes.44" abstractPatterns="//@patterns.111" targetPatterns="//@patterns.109"/>
+  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.43" rightNode="//@nodes.45" abstractPatterns="//@patterns.109" targetPatterns="//@patterns.16"/>
+  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.44" rightNode="//@nodes.45" abstractPatterns="//@patterns.109" targetPatterns="//@patterns.16"/>
+  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.48" rightNode="//@nodes.49" abstractPatterns="//@patterns.117" targetPatterns="//@patterns.17"/>
+  <nodeConstraints xmi:type="HiPEPattern:UnequalConstraint" leftNode="//@nodes.52" rightNode="//@nodes.53" abstractPatterns="//@patterns.128" targetPatterns="//@patterns.126"/>
+  <attributeConstraints xmi:type="HiPEPattern:RelationalConstraint" abstractPatterns="//@patterns.59" targetPatterns="//@patterns.58" type="Less" leftAttribute="//@attributes.0" rightAttribute="//@attributes.1"/>
+  <attributeConstraints xmi:type="HiPEPattern:RelationalConstraint" abstractPatterns="//@patterns.65" targetPatterns="//@patterns.64" type="Less" leftAttribute="//@attributes.2" rightAttribute="//@attributes.3"/>
+  <attributeConstraints xmi:type="HiPEPattern:RelationalConstraint" abstractPatterns="//@patterns.101" targetPatterns="//@patterns.14" type="Less" leftAttribute="//@attributes.4" rightAttribute="//@attributes.5"/>
+  <attributeConstraints xmi:type="HiPEPattern:RelationalConstraint" abstractPatterns="//@patterns.104" targetPatterns="//@patterns.15" type="Less" leftAttribute="//@attributes.6" rightAttribute="//@attributes.7"/>
+  <attributes xmi:type="HiPEPattern:HiPEAttribute" node="//@nodes.21" value="org.eclipse.emf.ecore.impl.EAttributeImpl@1bc9c572 (name: name) (ordered: true, unique: true, lowerBound: 0, upperBound: 1) (changeable: true, volatile: false, transient: false, defaultValueLiteral: null, unsettable: false, derived: false) (iD: false)" abstractPatterns="//@patterns.9 //@patterns.59">
     <eAttribute xmi:type="ecore:EAttribute" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/name"/>
   </attributes>
-  <attributes xmi:type="HiPEPattern:HiPEAttribute" node="//@nodes.18" value="org.eclipse.emf.ecore.impl.EAttributeImpl@3479e0d2 (name: name) (ordered: true, unique: true, lowerBound: 0, upperBound: 1) (changeable: true, volatile: false, transient: false, defaultValueLiteral: null, unsettable: false, derived: false) (iD: false)" abstractPatterns="//@patterns.8 //@patterns.53">
+  <attributes xmi:type="HiPEPattern:HiPEAttribute" node="//@nodes.22" value="org.eclipse.emf.ecore.impl.EAttributeImpl@1bc9c572 (name: name) (ordered: true, unique: true, lowerBound: 0, upperBound: 1) (changeable: true, volatile: false, transient: false, defaultValueLiteral: null, unsettable: false, derived: false) (iD: false)" abstractPatterns="//@patterns.9 //@patterns.59">
     <eAttribute xmi:type="ecore:EAttribute" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/name"/>
   </attributes>
-  <attributes xmi:type="HiPEPattern:HiPEAttribute" node="//@nodes.33" value="org.eclipse.emf.ecore.impl.EAttributeImpl@3479e0d2 (name: name) (ordered: true, unique: true, lowerBound: 0, upperBound: 1) (changeable: true, volatile: false, transient: false, defaultValueLiteral: null, unsettable: false, derived: false) (iD: false)" abstractPatterns="//@patterns.12 //@patterns.86">
+  <attributes xmi:type="HiPEPattern:HiPEAttribute" node="//@nodes.24" value="org.eclipse.emf.ecore.impl.EAttributeImpl@1bc9c572 (name: name) (ordered: true, unique: true, lowerBound: 0, upperBound: 1) (changeable: true, volatile: false, transient: false, defaultValueLiteral: null, unsettable: false, derived: false) (iD: false)" abstractPatterns="//@patterns.10 //@patterns.65">
     <eAttribute xmi:type="ecore:EAttribute" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/name"/>
   </attributes>
-  <attributes xmi:type="HiPEPattern:HiPEAttribute" node="//@nodes.34" value="org.eclipse.emf.ecore.impl.EAttributeImpl@3479e0d2 (name: name) (ordered: true, unique: true, lowerBound: 0, upperBound: 1) (changeable: true, volatile: false, transient: false, defaultValueLiteral: null, unsettable: false, derived: false) (iD: false)" abstractPatterns="//@patterns.12 //@patterns.86">
+  <attributes xmi:type="HiPEPattern:HiPEAttribute" node="//@nodes.25" value="org.eclipse.emf.ecore.impl.EAttributeImpl@1bc9c572 (name: name) (ordered: true, unique: true, lowerBound: 0, upperBound: 1) (changeable: true, volatile: false, transient: false, defaultValueLiteral: null, unsettable: false, derived: false) (iD: false)" abstractPatterns="//@patterns.10 //@patterns.65">
     <eAttribute xmi:type="ecore:EAttribute" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/name"/>
   </attributes>
-  <attributes xmi:type="HiPEPattern:HiPEAttribute" node="//@nodes.36" value="org.eclipse.emf.ecore.impl.EAttributeImpl@3479e0d2 (name: name) (ordered: true, unique: true, lowerBound: 0, upperBound: 1) (changeable: true, volatile: false, transient: false, defaultValueLiteral: null, unsettable: false, derived: false) (iD: false)" abstractPatterns="//@patterns.13 //@patterns.89">
+  <attributes xmi:type="HiPEPattern:HiPEAttribute" node="//@nodes.38" value="org.eclipse.emf.ecore.impl.EAttributeImpl@1bc9c572 (name: name) (ordered: true, unique: true, lowerBound: 0, upperBound: 1) (changeable: true, volatile: false, transient: false, defaultValueLiteral: null, unsettable: false, derived: false) (iD: false)" abstractPatterns="//@patterns.14 //@patterns.101">
     <eAttribute xmi:type="ecore:EAttribute" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/name"/>
   </attributes>
-  <attributes xmi:type="HiPEPattern:HiPEAttribute" node="//@nodes.37" value="org.eclipse.emf.ecore.impl.EAttributeImpl@3479e0d2 (name: name) (ordered: true, unique: true, lowerBound: 0, upperBound: 1) (changeable: true, volatile: false, transient: false, defaultValueLiteral: null, unsettable: false, derived: false) (iD: false)" abstractPatterns="//@patterns.13 //@patterns.89">
+  <attributes xmi:type="HiPEPattern:HiPEAttribute" node="//@nodes.39" value="org.eclipse.emf.ecore.impl.EAttributeImpl@1bc9c572 (name: name) (ordered: true, unique: true, lowerBound: 0, upperBound: 1) (changeable: true, volatile: false, transient: false, defaultValueLiteral: null, unsettable: false, derived: false) (iD: false)" abstractPatterns="//@patterns.14 //@patterns.101">
     <eAttribute xmi:type="ecore:EAttribute" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/name"/>
   </attributes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="h" abstractPatterns="//@patterns.0 //@patterns.17 //@patterns.19 //@patterns.22" invokingPartialPatterns="//@patterns.17 //@patterns.19 //@patterns.22">
-    <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
-  </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="l" abstractPatterns="//@patterns.0 //@patterns.17 //@patterns.18 //@patterns.19 //@patterns.21" invokingPartialPatterns="//@patterns.17 //@patterns.18 //@patterns.19 //@patterns.21">
+  <attributes xmi:type="HiPEPattern:HiPEAttribute" node="//@nodes.41" value="org.eclipse.emf.ecore.impl.EAttributeImpl@1bc9c572 (name: name) (ordered: true, unique: true, lowerBound: 0, upperBound: 1) (changeable: true, volatile: false, transient: false, defaultValueLiteral: null, unsettable: false, derived: false) (iD: false)" abstractPatterns="//@patterns.15 //@patterns.104">
+    <eAttribute xmi:type="ecore:EAttribute" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/name"/>
+  </attributes>
+  <attributes xmi:type="HiPEPattern:HiPEAttribute" node="//@nodes.42" value="org.eclipse.emf.ecore.impl.EAttributeImpl@1bc9c572 (name: name) (ordered: true, unique: true, lowerBound: 0, upperBound: 1) (changeable: true, volatile: false, transient: false, defaultValueLiteral: null, unsettable: false, derived: false) (iD: false)" abstractPatterns="//@patterns.15 //@patterns.104">
+    <eAttribute xmi:type="ecore:EAttribute" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/name"/>
+  </attributes>
+  <nodes xmi:type="HiPEPattern:HiPENode" name="l" abstractPatterns="//@patterns.0 //@patterns.19 //@patterns.20 //@patterns.21 //@patterns.23" invokingPartialPatterns="//@patterns.19 //@patterns.20 //@patterns.21 //@patterns.23">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Language"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="t" abstractPatterns="//@patterns.0 //@patterns.17 //@patterns.18 //@patterns.20" invokingPartialPatterns="//@patterns.17 //@patterns.18 //@patterns.20">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="t1" abstractPatterns="//@patterns.0 //@patterns.19 //@patterns.20 //@patterns.22" invokingPartialPatterns="//@patterns.19 //@patterns.20 //@patterns.22">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="l" abstractPatterns="//@patterns.1 //@patterns.23 //@patterns.24 //@patterns.25 //@patterns.27" invokingPartialPatterns="//@patterns.23 //@patterns.24 //@patterns.25 //@patterns.27">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="t2" abstractPatterns="//@patterns.0 //@patterns.19 //@patterns.21 //@patterns.24" invokingPartialPatterns="//@patterns.19 //@patterns.21 //@patterns.24">
+    <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
+  </nodes>
+  <nodes xmi:type="HiPEPattern:HiPENode" name="t1" abstractPatterns="//@patterns.1 //@patterns.25 //@patterns.26 //@patterns.28" invokingPartialPatterns="//@patterns.25 //@patterns.26 //@patterns.28">
+    <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
+  </nodes>
+  <nodes xmi:type="HiPEPattern:HiPENode" name="t2" abstractPatterns="//@patterns.1 //@patterns.25 //@patterns.27 //@patterns.30" invokingPartialPatterns="//@patterns.25 //@patterns.27 //@patterns.30">
+    <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
+  </nodes>
+  <nodes xmi:type="HiPEPattern:HiPENode" name="l" local="true" abstractPatterns="//@patterns.1 //@patterns.25 //@patterns.26 //@patterns.27 //@patterns.29" invokingPartialPatterns="//@patterns.25 //@patterns.26 //@patterns.27 //@patterns.29">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Language"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="t1" abstractPatterns="//@patterns.1 //@patterns.23 //@patterns.24 //@patterns.26" invokingPartialPatterns="//@patterns.23 //@patterns.24 //@patterns.26">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="h" abstractPatterns="//@patterns.2 //@patterns.31 //@patterns.33 //@patterns.36" invokingPartialPatterns="//@patterns.31 //@patterns.33 //@patterns.36">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="t2" abstractPatterns="//@patterns.1 //@patterns.23 //@patterns.25 //@patterns.28" invokingPartialPatterns="//@patterns.23 //@patterns.25 //@patterns.28">
-    <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
-  </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="t1" abstractPatterns="//@patterns.2 //@patterns.29 //@patterns.30 //@patterns.32" invokingPartialPatterns="//@patterns.29 //@patterns.30 //@patterns.32">
-    <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
-  </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="t2" abstractPatterns="//@patterns.2 //@patterns.29 //@patterns.31 //@patterns.34" invokingPartialPatterns="//@patterns.29 //@patterns.31 //@patterns.34">
-    <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
-  </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="l" local="true" abstractPatterns="//@patterns.2 //@patterns.29 //@patterns.30 //@patterns.31 //@patterns.33" invokingPartialPatterns="//@patterns.29 //@patterns.30 //@patterns.31 //@patterns.33">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="l" abstractPatterns="//@patterns.2 //@patterns.31 //@patterns.32 //@patterns.33 //@patterns.35" invokingPartialPatterns="//@patterns.31 //@patterns.32 //@patterns.33 //@patterns.35">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Language"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="c" abstractPatterns="//@patterns.3 //@patterns.35" invokingPartialPatterns="//@patterns.35">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="t" abstractPatterns="//@patterns.2 //@patterns.31 //@patterns.32 //@patterns.34" invokingPartialPatterns="//@patterns.31 //@patterns.32 //@patterns.34">
+    <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
+  </nodes>
+  <nodes xmi:type="HiPEPattern:HiPENode" name="h" abstractPatterns="//@patterns.3 //@patterns.37 //@patterns.39 //@patterns.42" invokingPartialPatterns="//@patterns.37 //@patterns.39 //@patterns.42">
+    <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
+  </nodes>
+  <nodes xmi:type="HiPEPattern:HiPENode" name="t" abstractPatterns="//@patterns.3 //@patterns.37 //@patterns.38 //@patterns.40" invokingPartialPatterns="//@patterns.37 //@patterns.38 //@patterns.40">
+    <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
+  </nodes>
+  <nodes xmi:type="HiPEPattern:HiPENode" name="l" local="true" abstractPatterns="//@patterns.3 //@patterns.37 //@patterns.38 //@patterns.39 //@patterns.41" invokingPartialPatterns="//@patterns.37 //@patterns.38 //@patterns.39 //@patterns.41">
+    <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Language"/>
+  </nodes>
+  <nodes xmi:type="HiPEPattern:HiPENode" name="c" abstractPatterns="//@patterns.4 //@patterns.43" invokingPartialPatterns="//@patterns.43">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Course"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="c" abstractPatterns="//@patterns.4 //@patterns.36" invokingPartialPatterns="//@patterns.36">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="c" abstractPatterns="//@patterns.5 //@patterns.44" invokingPartialPatterns="//@patterns.44">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Course"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="c" abstractPatterns="//@patterns.5 //@patterns.37" invokingPartialPatterns="//@patterns.37">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="c" abstractPatterns="//@patterns.6 //@patterns.45" invokingPartialPatterns="//@patterns.45">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Course"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="ca" abstractPatterns="//@patterns.6 //@patterns.38 //@patterns.39 //@patterns.40 //@patterns.42" invokingPartialPatterns="//@patterns.38 //@patterns.39 //@patterns.40 //@patterns.42">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="ca" abstractPatterns="//@patterns.7 //@patterns.46 //@patterns.47 //@patterns.48 //@patterns.50" invokingPartialPatterns="//@patterns.46 //@patterns.47 //@patterns.48 //@patterns.50">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//CriticalAllergie"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="h" abstractPatterns="//@patterns.6 //@patterns.38 //@patterns.39 //@patterns.41" invokingPartialPatterns="//@patterns.38 //@patterns.39 //@patterns.41">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="h" abstractPatterns="//@patterns.7 //@patterns.46 //@patterns.47 //@patterns.49" invokingPartialPatterns="//@patterns.46 //@patterns.47 //@patterns.49">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="t" abstractPatterns="//@patterns.6 //@patterns.38 //@patterns.40 //@patterns.43" invokingPartialPatterns="//@patterns.38 //@patterns.40 //@patterns.43">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="t" abstractPatterns="//@patterns.7 //@patterns.46 //@patterns.48 //@patterns.51" invokingPartialPatterns="//@patterns.46 //@patterns.48 //@patterns.51">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="h" abstractPatterns="//@patterns.7 //@patterns.44 //@patterns.45 //@patterns.47" invokingPartialPatterns="//@patterns.44 //@patterns.45 //@patterns.47">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="h" abstractPatterns="//@patterns.8 //@patterns.52 //@patterns.53 //@patterns.55" invokingPartialPatterns="//@patterns.52 //@patterns.53 //@patterns.55">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="t" abstractPatterns="//@patterns.7 //@patterns.44 //@patterns.46 //@patterns.49" invokingPartialPatterns="//@patterns.44 //@patterns.46 //@patterns.49">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="t" abstractPatterns="//@patterns.8 //@patterns.52 //@patterns.54 //@patterns.57" invokingPartialPatterns="//@patterns.52 //@patterns.54 //@patterns.57">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="ca" local="true" abstractPatterns="//@patterns.7 //@patterns.44 //@patterns.45 //@patterns.46 //@patterns.48" invokingPartialPatterns="//@patterns.44 //@patterns.45 //@patterns.46 //@patterns.48">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="ca" local="true" abstractPatterns="//@patterns.8 //@patterns.52 //@patterns.53 //@patterns.54 //@patterns.56" invokingPartialPatterns="//@patterns.52 //@patterns.53 //@patterns.54 //@patterns.56">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//CriticalAllergie"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="t2" attributes="//@attributes.1" abstractPatterns="//@patterns.8 //@patterns.50 //@patterns.52 //@patterns.53 //@patterns.55" invokingPartialPatterns="//@patterns.50 //@patterns.52 //@patterns.53 //@patterns.55">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="t1" attributes="//@attributes.0" abstractPatterns="//@patterns.9 //@patterns.58 //@patterns.59 //@patterns.60" invokingPartialPatterns="//@patterns.58 //@patterns.59 //@patterns.60">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="t1" attributes="//@attributes.0" abstractPatterns="//@patterns.8 //@patterns.50 //@patterns.52 //@patterns.53 //@patterns.54" invokingPartialPatterns="//@patterns.50 //@patterns.52 //@patterns.53 //@patterns.54">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="t2" attributes="//@attributes.1" abstractPatterns="//@patterns.9 //@patterns.58 //@patterns.59 //@patterns.61 //@patterns.63" invokingPartialPatterns="//@patterns.58 //@patterns.59 //@patterns.61 //@patterns.63">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="h" abstractPatterns="//@patterns.8 //@patterns.50 //@patterns.51" invokingPartialPatterns="//@patterns.50 //@patterns.51">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="h" abstractPatterns="//@patterns.9 //@patterns.58 //@patterns.59 //@patterns.61 //@patterns.62" invokingPartialPatterns="//@patterns.58 //@patterns.59 //@patterns.61 //@patterns.62">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="h" abstractPatterns="//@patterns.9 //@patterns.56 //@patterns.57 //@patterns.59 //@patterns.62 //@patterns.63 //@patterns.64" invokingPartialPatterns="//@patterns.56 //@patterns.57 //@patterns.59 //@patterns.62 //@patterns.63 //@patterns.64">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="t" attributes="//@attributes.2" abstractPatterns="//@patterns.10 //@patterns.64 //@patterns.65 //@patterns.67" invokingPartialPatterns="//@patterns.64 //@patterns.65 //@patterns.67">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="t" abstractPatterns="//@patterns.9 //@patterns.56 //@patterns.57 //@patterns.58 //@patterns.60" invokingPartialPatterns="//@patterns.56 //@patterns.57 //@patterns.58 //@patterns.60">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="h" attributes="//@attributes.3" abstractPatterns="//@patterns.10 //@patterns.64 //@patterns.65 //@patterns.66" invokingPartialPatterns="//@patterns.64 //@patterns.65 //@patterns.66">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="c" abstractPatterns="//@patterns.9 //@patterns.56 //@patterns.57 //@patterns.59 //@patterns.63 //@patterns.65" invokingPartialPatterns="//@patterns.56 //@patterns.57 //@patterns.59 //@patterns.63 //@patterns.65">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="t" abstractPatterns="//@patterns.11 //@patterns.68 //@patterns.69 //@patterns.70 //@patterns.71 //@patterns.73" invokingPartialPatterns="//@patterns.68 //@patterns.69 //@patterns.70 //@patterns.71 //@patterns.73">
+    <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
+  </nodes>
+  <nodes xmi:type="HiPEPattern:HiPENode" name="h" abstractPatterns="//@patterns.11 //@patterns.68 //@patterns.69 //@patterns.70 //@patterns.72 //@patterns.75 //@patterns.76 //@patterns.77" invokingPartialPatterns="//@patterns.68 //@patterns.69 //@patterns.70 //@patterns.72 //@patterns.75 //@patterns.76 //@patterns.77">
+    <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
+  </nodes>
+  <nodes xmi:type="HiPEPattern:HiPENode" name="c" abstractPatterns="//@patterns.11 //@patterns.68 //@patterns.69 //@patterns.70 //@patterns.72 //@patterns.76 //@patterns.78" invokingPartialPatterns="//@patterns.68 //@patterns.69 //@patterns.70 //@patterns.72 //@patterns.76 //@patterns.78">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Course"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="w" abstractPatterns="//@patterns.9 //@patterns.56 //@patterns.57 //@patterns.58 //@patterns.59 //@patterns.61 //@patterns.62" invokingPartialPatterns="//@patterns.56 //@patterns.57 //@patterns.58 //@patterns.59 //@patterns.61 //@patterns.62">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="w" abstractPatterns="//@patterns.11 //@patterns.68 //@patterns.69 //@patterns.70 //@patterns.71 //@patterns.72 //@patterns.74 //@patterns.75" invokingPartialPatterns="//@patterns.68 //@patterns.69 //@patterns.70 //@patterns.71 //@patterns.72 //@patterns.74 //@patterns.75">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="t" abstractPatterns="//@patterns.10 //@patterns.66 //@patterns.67 //@patterns.68 //@patterns.70" invokingPartialPatterns="//@patterns.66 //@patterns.67 //@patterns.68 //@patterns.70">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="t" abstractPatterns="//@patterns.12 //@patterns.79 //@patterns.80 //@patterns.81 //@patterns.82 //@patterns.84" invokingPartialPatterns="//@patterns.79 //@patterns.80 //@patterns.81 //@patterns.82 //@patterns.84">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="h" abstractPatterns="//@patterns.10 //@patterns.66 //@patterns.67 //@patterns.69 //@patterns.72 //@patterns.73 //@patterns.74" invokingPartialPatterns="//@patterns.66 //@patterns.67 //@patterns.69 //@patterns.72 //@patterns.73 //@patterns.74">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="h" abstractPatterns="//@patterns.12 //@patterns.79 //@patterns.80 //@patterns.81 //@patterns.83 //@patterns.86 //@patterns.87 //@patterns.88" invokingPartialPatterns="//@patterns.79 //@patterns.80 //@patterns.81 //@patterns.83 //@patterns.86 //@patterns.87 //@patterns.88">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="c" abstractPatterns="//@patterns.10 //@patterns.66 //@patterns.67 //@patterns.69 //@patterns.73 //@patterns.75" invokingPartialPatterns="//@patterns.66 //@patterns.67 //@patterns.69 //@patterns.73 //@patterns.75">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="c" abstractPatterns="//@patterns.12 //@patterns.79 //@patterns.80 //@patterns.81 //@patterns.83 //@patterns.87 //@patterns.89" invokingPartialPatterns="//@patterns.79 //@patterns.80 //@patterns.81 //@patterns.83 //@patterns.87 //@patterns.89">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Course"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="w" abstractPatterns="//@patterns.10 //@patterns.66 //@patterns.67 //@patterns.68 //@patterns.69 //@patterns.71 //@patterns.72" invokingPartialPatterns="//@patterns.66 //@patterns.67 //@patterns.68 //@patterns.69 //@patterns.71 //@patterns.72">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="w" abstractPatterns="//@patterns.12 //@patterns.79 //@patterns.80 //@patterns.81 //@patterns.82 //@patterns.83 //@patterns.85 //@patterns.86" invokingPartialPatterns="//@patterns.79 //@patterns.80 //@patterns.81 //@patterns.82 //@patterns.83 //@patterns.85 //@patterns.86">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="h" abstractPatterns="//@patterns.11 //@patterns.76 //@patterns.77 //@patterns.79 //@patterns.82 //@patterns.83 //@patterns.84" invokingPartialPatterns="//@patterns.76 //@patterns.77 //@patterns.79 //@patterns.82 //@patterns.83 //@patterns.84">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="h" abstractPatterns="//@patterns.13 //@patterns.90 //@patterns.91 //@patterns.92 //@patterns.94 //@patterns.97 //@patterns.98 //@patterns.99" invokingPartialPatterns="//@patterns.90 //@patterns.91 //@patterns.92 //@patterns.94 //@patterns.97 //@patterns.98 //@patterns.99">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="t" abstractPatterns="//@patterns.11 //@patterns.76 //@patterns.77 //@patterns.78 //@patterns.80" invokingPartialPatterns="//@patterns.76 //@patterns.77 //@patterns.78 //@patterns.80">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="t" abstractPatterns="//@patterns.13 //@patterns.90 //@patterns.91 //@patterns.92 //@patterns.93 //@patterns.95" invokingPartialPatterns="//@patterns.90 //@patterns.91 //@patterns.92 //@patterns.93 //@patterns.95">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="c" abstractPatterns="//@patterns.11 //@patterns.76 //@patterns.77 //@patterns.79 //@patterns.83 //@patterns.85" invokingPartialPatterns="//@patterns.76 //@patterns.77 //@patterns.79 //@patterns.83 //@patterns.85">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="c" abstractPatterns="//@patterns.13 //@patterns.90 //@patterns.91 //@patterns.92 //@patterns.94 //@patterns.98 //@patterns.100" invokingPartialPatterns="//@patterns.90 //@patterns.91 //@patterns.92 //@patterns.94 //@patterns.98 //@patterns.100">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Course"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="w" abstractPatterns="//@patterns.11 //@patterns.76 //@patterns.77 //@patterns.78 //@patterns.79 //@patterns.81 //@patterns.82" invokingPartialPatterns="//@patterns.76 //@patterns.77 //@patterns.78 //@patterns.79 //@patterns.81 //@patterns.82">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="w" abstractPatterns="//@patterns.13 //@patterns.90 //@patterns.91 //@patterns.92 //@patterns.93 //@patterns.94 //@patterns.96 //@patterns.97" invokingPartialPatterns="//@patterns.90 //@patterns.91 //@patterns.92 //@patterns.93 //@patterns.94 //@patterns.96 //@patterns.97">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="t1" attributes="//@attributes.2" abstractPatterns="//@patterns.12 //@patterns.86 //@patterns.88" invokingPartialPatterns="//@patterns.86 //@patterns.88">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="t1" attributes="//@attributes.4" abstractPatterns="//@patterns.14 //@patterns.101 //@patterns.103" invokingPartialPatterns="//@patterns.101 //@patterns.103">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="t2" attributes="//@attributes.3" abstractPatterns="//@patterns.12 //@patterns.86 //@patterns.87" invokingPartialPatterns="//@patterns.86 //@patterns.87">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="t2" attributes="//@attributes.5" abstractPatterns="//@patterns.14 //@patterns.101 //@patterns.102" invokingPartialPatterns="//@patterns.101 //@patterns.102">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="c" abstractPatterns="//@patterns.13 //@patterns.89 //@patterns.91 //@patterns.92" invokingPartialPatterns="//@patterns.89 //@patterns.91 //@patterns.92">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="c" abstractPatterns="//@patterns.15 //@patterns.104 //@patterns.106 //@patterns.107" invokingPartialPatterns="//@patterns.104 //@patterns.106 //@patterns.107">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Course"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="t1" attributes="//@attributes.4" abstractPatterns="//@patterns.13 //@patterns.89 //@patterns.91 //@patterns.93" invokingPartialPatterns="//@patterns.89 //@patterns.91 //@patterns.93">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="t1" attributes="//@attributes.6" abstractPatterns="//@patterns.15 //@patterns.104 //@patterns.106 //@patterns.108" invokingPartialPatterns="//@patterns.104 //@patterns.106 //@patterns.108">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="t2" attributes="//@attributes.5" abstractPatterns="//@patterns.13 //@patterns.89 //@patterns.90" invokingPartialPatterns="//@patterns.89 //@patterns.90">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="t2" attributes="//@attributes.7" abstractPatterns="//@patterns.15 //@patterns.104 //@patterns.105" invokingPartialPatterns="//@patterns.104 //@patterns.105">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="h1" abstractPatterns="//@patterns.14 //@patterns.94 //@patterns.96 //@patterns.98 //@patterns.101" invokingPartialPatterns="//@patterns.94 //@patterns.96 //@patterns.98 //@patterns.101">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="h1" abstractPatterns="//@patterns.16 //@patterns.109 //@patterns.111 //@patterns.113 //@patterns.116" invokingPartialPatterns="//@patterns.109 //@patterns.111 //@patterns.113 //@patterns.116">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="h2" abstractPatterns="//@patterns.14 //@patterns.94 //@patterns.96 //@patterns.97 //@patterns.100" invokingPartialPatterns="//@patterns.94 //@patterns.96 //@patterns.97 //@patterns.100">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="h2" abstractPatterns="//@patterns.16 //@patterns.109 //@patterns.111 //@patterns.112 //@patterns.115" invokingPartialPatterns="//@patterns.109 //@patterns.111 //@patterns.112 //@patterns.115">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="t" abstractPatterns="//@patterns.14 //@patterns.94 //@patterns.95" invokingPartialPatterns="//@patterns.94 //@patterns.95">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="t" abstractPatterns="//@patterns.16 //@patterns.109 //@patterns.110" invokingPartialPatterns="//@patterns.109 //@patterns.110">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="w" abstractPatterns="//@patterns.14 //@patterns.94 //@patterns.96 //@patterns.97 //@patterns.98 //@patterns.99" invokingPartialPatterns="//@patterns.94 //@patterns.96 //@patterns.97 //@patterns.98 //@patterns.99">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="w" abstractPatterns="//@patterns.16 //@patterns.109 //@patterns.111 //@patterns.112 //@patterns.113 //@patterns.114" invokingPartialPatterns="//@patterns.109 //@patterns.111 //@patterns.112 //@patterns.113 //@patterns.114">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="ct" abstractPatterns="//@patterns.15 //@patterns.102 //@patterns.104 //@patterns.108 //@patterns.110" invokingPartialPatterns="//@patterns.102 //@patterns.104 //@patterns.108 //@patterns.110">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="ct" abstractPatterns="//@patterns.17 //@patterns.117 //@patterns.119 //@patterns.123 //@patterns.125" invokingPartialPatterns="//@patterns.117 //@patterns.119 //@patterns.123 //@patterns.125">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Course"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="h1" abstractPatterns="//@patterns.15 //@patterns.102 //@patterns.103 //@patterns.105" invokingPartialPatterns="//@patterns.102 //@patterns.103 //@patterns.105">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="h1" abstractPatterns="//@patterns.17 //@patterns.117 //@patterns.118 //@patterns.120" invokingPartialPatterns="//@patterns.117 //@patterns.118 //@patterns.120">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="t" abstractPatterns="//@patterns.15 //@patterns.102 //@patterns.104 //@patterns.107 //@patterns.108 //@patterns.109" invokingPartialPatterns="//@patterns.102 //@patterns.104 //@patterns.107 //@patterns.108 //@patterns.109">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="t" abstractPatterns="//@patterns.17 //@patterns.117 //@patterns.119 //@patterns.122 //@patterns.123 //@patterns.124" invokingPartialPatterns="//@patterns.117 //@patterns.119 //@patterns.122 //@patterns.123 //@patterns.124">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="w" abstractPatterns="//@patterns.15 //@patterns.102 //@patterns.103 //@patterns.104 //@patterns.106 //@patterns.107" invokingPartialPatterns="//@patterns.102 //@patterns.103 //@patterns.104 //@patterns.106 //@patterns.107">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="w" abstractPatterns="//@patterns.17 //@patterns.117 //@patterns.118 //@patterns.119 //@patterns.121 //@patterns.122" invokingPartialPatterns="//@patterns.117 //@patterns.118 //@patterns.119 //@patterns.121 //@patterns.122">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="c" abstractPatterns="//@patterns.16 //@patterns.111 //@patterns.112 //@patterns.115" invokingPartialPatterns="//@patterns.111 //@patterns.112 //@patterns.115">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="c" abstractPatterns="//@patterns.18 //@patterns.126 //@patterns.127 //@patterns.130" invokingPartialPatterns="//@patterns.126 //@patterns.127 //@patterns.130">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Course"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="h2" abstractPatterns="//@patterns.16 //@patterns.111 //@patterns.113 //@patterns.116 //@patterns.119" invokingPartialPatterns="//@patterns.111 //@patterns.113 //@patterns.116 //@patterns.119">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="h2" abstractPatterns="//@patterns.18 //@patterns.126 //@patterns.128 //@patterns.131 //@patterns.134" invokingPartialPatterns="//@patterns.126 //@patterns.128 //@patterns.131 //@patterns.134">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="t" abstractPatterns="//@patterns.16 //@patterns.111 //@patterns.112 //@patterns.113 //@patterns.114 //@patterns.117" invokingPartialPatterns="//@patterns.111 //@patterns.112 //@patterns.113 //@patterns.114 //@patterns.117">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="t" abstractPatterns="//@patterns.18 //@patterns.126 //@patterns.127 //@patterns.128 //@patterns.129 //@patterns.132" invokingPartialPatterns="//@patterns.126 //@patterns.127 //@patterns.128 //@patterns.129 //@patterns.132">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </nodes>
-  <nodes xmi:type="HiPEPattern:HiPENode" name="w" abstractPatterns="//@patterns.16 //@patterns.111 //@patterns.113 //@patterns.116 //@patterns.117 //@patterns.118" invokingPartialPatterns="//@patterns.111 //@patterns.113 //@patterns.116 //@patterns.117 //@patterns.118">
+  <nodes xmi:type="HiPEPattern:HiPENode" name="w" abstractPatterns="//@patterns.18 //@patterns.126 //@patterns.128 //@patterns.131 //@patterns.132 //@patterns.133" invokingPartialPatterns="//@patterns.126 //@patterns.128 //@patterns.131 //@patterns.132 //@patterns.133">
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way"/>
   </nodes>
-  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_speaks" source="//@nodes.2" target="//@nodes.1" abstractPatterns="//@patterns.0 //@patterns.17 //@patterns.18">
+  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_speaks" source="//@nodes.1" target="//@nodes.0" abstractPatterns="//@patterns.0 //@patterns.19 //@patterns.20">
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/speaks"/>
   </edges>
-  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_speaks" source="//@nodes.0" target="//@nodes.1" abstractPatterns="//@patterns.0 //@patterns.17 //@patterns.19">
+  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_speaks" source="//@nodes.2" target="//@nodes.0" abstractPatterns="//@patterns.0 //@patterns.19 //@patterns.21">
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/speaks"/>
   </edges>
-  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_speaks" source="//@nodes.4" target="//@nodes.3" abstractPatterns="//@patterns.1 //@patterns.23 //@patterns.24">
+  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_speaks" source="//@nodes.3" target="//@nodes.5" abstractPatterns="//@patterns.1 //@patterns.25 //@patterns.26">
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/speaks"/>
   </edges>
-  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_speaks" source="//@nodes.5" target="//@nodes.3" abstractPatterns="//@patterns.1 //@patterns.23 //@patterns.25">
+  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_speaks" source="//@nodes.4" target="//@nodes.5" abstractPatterns="//@patterns.1 //@patterns.25 //@patterns.27">
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/speaks"/>
   </edges>
-  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_speaks" source="//@nodes.6" target="//@nodes.8" abstractPatterns="//@patterns.2 //@patterns.29 //@patterns.30">
+  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_speaks" source="//@nodes.8" target="//@nodes.7" abstractPatterns="//@patterns.2 //@patterns.31 //@patterns.32">
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/speaks"/>
   </edges>
-  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_speaks" source="//@nodes.7" target="//@nodes.8" abstractPatterns="//@patterns.2 //@patterns.29 //@patterns.31">
+  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_speaks" source="//@nodes.6" target="//@nodes.7" abstractPatterns="//@patterns.2 //@patterns.31 //@patterns.33">
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/speaks"/>
   </edges>
-  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_hasCriticalAllergiesAtHome" source="//@nodes.13" target="//@nodes.12" abstractPatterns="//@patterns.6 //@patterns.38 //@patterns.39">
+  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_speaks" source="//@nodes.10" target="//@nodes.11" abstractPatterns="//@patterns.3 //@patterns.37 //@patterns.38">
+    <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/speaks"/>
+  </edges>
+  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_speaks" source="//@nodes.9" target="//@nodes.11" abstractPatterns="//@patterns.3 //@patterns.37 //@patterns.39">
+    <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/speaks"/>
+  </edges>
+  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_hasCriticalAllergiesAtHome" source="//@nodes.16" target="//@nodes.15" abstractPatterns="//@patterns.7 //@patterns.46 //@patterns.47">
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/hasCriticalAllergiesAtHome"/>
   </edges>
-  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_isAllergicToCriticalAllergie" source="//@nodes.14" target="//@nodes.12" abstractPatterns="//@patterns.6 //@patterns.38 //@patterns.40">
+  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_isAllergicToCriticalAllergie" source="//@nodes.17" target="//@nodes.15" abstractPatterns="//@patterns.7 //@patterns.46 //@patterns.48">
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/isAllergicToCriticalAllergie"/>
   </edges>
-  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_hasCriticalAllergiesAtHome" source="//@nodes.15" target="//@nodes.17" abstractPatterns="//@patterns.7 //@patterns.44 //@patterns.45">
+  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_hasCriticalAllergiesAtHome" source="//@nodes.18" target="//@nodes.20" abstractPatterns="//@patterns.8 //@patterns.52 //@patterns.53">
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/hasCriticalAllergiesAtHome"/>
   </edges>
-  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_isAllergicToCriticalAllergie" source="//@nodes.16" target="//@nodes.17" abstractPatterns="//@patterns.7 //@patterns.44 //@patterns.46">
+  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_isAllergicToCriticalAllergie" source="//@nodes.19" target="//@nodes.20" abstractPatterns="//@patterns.8 //@patterns.52 //@patterns.54">
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/isAllergicToCriticalAllergie"/>
   </edges>
-  <edges xmi:type="HiPEPattern:HiPEEdge" name="Way_destination" source="//@nodes.24" target="//@nodes.21" abstractPatterns="//@patterns.9 //@patterns.56 //@patterns.57 //@patterns.59 //@patterns.62">
+  <edges xmi:type="HiPEPattern:HiPEEdge" name="Way_destination" source="//@nodes.29" target="//@nodes.27" abstractPatterns="//@patterns.11 //@patterns.68 //@patterns.69 //@patterns.70 //@patterns.72 //@patterns.75">
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way/destination"/>
   </edges>
-  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_hosts" source="//@nodes.21" target="//@nodes.23" abstractPatterns="//@patterns.9 //@patterns.56 //@patterns.57 //@patterns.59 //@patterns.63">
+  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_hosts" source="//@nodes.27" target="//@nodes.28" abstractPatterns="//@patterns.11 //@patterns.68 //@patterns.69 //@patterns.70 //@patterns.72 //@patterns.76">
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/hosts"/>
   </edges>
-  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_way" source="//@nodes.22" target="//@nodes.24" abstractPatterns="//@patterns.9 //@patterns.56 //@patterns.57 //@patterns.58">
+  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_way" source="//@nodes.26" target="//@nodes.29" abstractPatterns="//@patterns.11 //@patterns.68 //@patterns.69 //@patterns.70 //@patterns.71">
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/way"/>
   </edges>
-  <edges xmi:type="HiPEPattern:HiPEEdge" name="Way_destination" source="//@nodes.28" target="//@nodes.26" abstractPatterns="//@patterns.10 //@patterns.66 //@patterns.67 //@patterns.69 //@patterns.72">
+  <edges xmi:type="HiPEPattern:HiPEEdge" name="Way_destination" source="//@nodes.33" target="//@nodes.31" abstractPatterns="//@patterns.12 //@patterns.79 //@patterns.80 //@patterns.81 //@patterns.83 //@patterns.86">
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way/destination"/>
   </edges>
-  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_hosts" source="//@nodes.26" target="//@nodes.27" abstractPatterns="//@patterns.10 //@patterns.66 //@patterns.67 //@patterns.69 //@patterns.73">
+  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_hosts" source="//@nodes.31" target="//@nodes.32" abstractPatterns="//@patterns.12 //@patterns.79 //@patterns.80 //@patterns.81 //@patterns.83 //@patterns.87">
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/hosts"/>
   </edges>
-  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_way" source="//@nodes.25" target="//@nodes.28" abstractPatterns="//@patterns.10 //@patterns.66 //@patterns.67 //@patterns.68">
+  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_way" source="//@nodes.30" target="//@nodes.33" abstractPatterns="//@patterns.12 //@patterns.79 //@patterns.80 //@patterns.81 //@patterns.82">
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/way"/>
   </edges>
-  <edges xmi:type="HiPEPattern:HiPEEdge" name="Way_destination" source="//@nodes.32" target="//@nodes.29" abstractPatterns="//@patterns.11 //@patterns.76 //@patterns.77 //@patterns.79 //@patterns.82">
+  <edges xmi:type="HiPEPattern:HiPEEdge" name="Way_destination" source="//@nodes.37" target="//@nodes.34" abstractPatterns="//@patterns.13 //@patterns.90 //@patterns.91 //@patterns.92 //@patterns.94 //@patterns.97">
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way/destination"/>
   </edges>
-  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_hosts" source="//@nodes.29" target="//@nodes.31" abstractPatterns="//@patterns.11 //@patterns.76 //@patterns.77 //@patterns.79 //@patterns.83">
+  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_hosts" source="//@nodes.34" target="//@nodes.36" abstractPatterns="//@patterns.13 //@patterns.90 //@patterns.91 //@patterns.92 //@patterns.94 //@patterns.98">
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/hosts"/>
   </edges>
-  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_way" source="//@nodes.30" target="//@nodes.32" abstractPatterns="//@patterns.11 //@patterns.76 //@patterns.77 //@patterns.78">
+  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_way" source="//@nodes.35" target="//@nodes.37" abstractPatterns="//@patterns.13 //@patterns.90 //@patterns.91 //@patterns.92 //@patterns.93">
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/way"/>
   </edges>
-  <edges xmi:type="HiPEPattern:HiPEEdge" name="Way_destination" source="//@nodes.41" target="//@nodes.39" abstractPatterns="//@patterns.14 //@patterns.94 //@patterns.96 //@patterns.97">
+  <edges xmi:type="HiPEPattern:HiPEEdge" name="Way_destination" source="//@nodes.46" target="//@nodes.44" abstractPatterns="//@patterns.16 //@patterns.109 //@patterns.111 //@patterns.112">
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way/destination"/>
   </edges>
-  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_way" source="//@nodes.38" target="//@nodes.41" abstractPatterns="//@patterns.14 //@patterns.94 //@patterns.96 //@patterns.98">
+  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_way" source="//@nodes.43" target="//@nodes.46" abstractPatterns="//@patterns.16 //@patterns.109 //@patterns.111 //@patterns.113">
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/way"/>
   </edges>
-  <edges xmi:type="HiPEPattern:HiPEEdge" name="Way_destination" source="//@nodes.45" target="//@nodes.44" abstractPatterns="//@patterns.15 //@patterns.102 //@patterns.104 //@patterns.107">
+  <edges xmi:type="HiPEPattern:HiPEEdge" name="Way_destination" source="//@nodes.50" target="//@nodes.49" abstractPatterns="//@patterns.17 //@patterns.117 //@patterns.119 //@patterns.122">
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way/destination"/>
   </edges>
-  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_hosts" source="//@nodes.44" target="//@nodes.42" abstractPatterns="//@patterns.15 //@patterns.102 //@patterns.104 //@patterns.108">
+  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_hosts" source="//@nodes.49" target="//@nodes.47" abstractPatterns="//@patterns.17 //@patterns.117 //@patterns.119 //@patterns.123">
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/hosts"/>
   </edges>
-  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_way" source="//@nodes.43" target="//@nodes.45" abstractPatterns="//@patterns.15 //@patterns.102 //@patterns.103">
+  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_way" source="//@nodes.48" target="//@nodes.50" abstractPatterns="//@patterns.17 //@patterns.117 //@patterns.118">
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/way"/>
   </edges>
-  <edges xmi:type="HiPEPattern:HiPEEdge" name="Way_destination" source="//@nodes.49" target="//@nodes.47" abstractPatterns="//@patterns.16 //@patterns.111 //@patterns.113 //@patterns.116">
+  <edges xmi:type="HiPEPattern:HiPEEdge" name="Way_destination" source="//@nodes.54" target="//@nodes.52" abstractPatterns="//@patterns.18 //@patterns.126 //@patterns.128 //@patterns.131">
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way/destination"/>
   </edges>
-  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_hosts" source="//@nodes.48" target="//@nodes.46" abstractPatterns="//@patterns.16 //@patterns.111 //@patterns.112">
+  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_hosts" source="//@nodes.53" target="//@nodes.51" abstractPatterns="//@patterns.18 //@patterns.126 //@patterns.127">
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/hosts"/>
   </edges>
-  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_way" source="//@nodes.48" target="//@nodes.49" abstractPatterns="//@patterns.16 //@patterns.111 //@patterns.113 //@patterns.117">
+  <edges xmi:type="HiPEPattern:HiPEEdge" name="Team_way" source="//@nodes.53" target="//@nodes.54" abstractPatterns="//@patterns.18 //@patterns.126 //@patterns.128 //@patterns.132">
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/way"/>
   </edges>
 </HiPEPattern:HiPEContainer>

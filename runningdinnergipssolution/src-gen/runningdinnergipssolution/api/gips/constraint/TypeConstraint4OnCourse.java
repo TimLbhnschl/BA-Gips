@@ -53,16 +53,6 @@ public class TypeConstraint4OnCourse extends GipsTypeConstraint<Runningdinnergip
 	protected List<Constraint> buildAdditionalConstraints(final Course context) {
 		throw new UnsupportedOperationException("Constraint has no depending or substitute constraints.");
 	}
-	protected void builder_0(final List<Term> terms, final Course context) {
-		engine.getMapper("guestAtDessert").getMappings()
-			.values()
-			.parallelStream()
-			.map(mapping -> (GuestAtDessertMapping) mapping)
-		.filter(elt -> elt.getC().equals(context))
-		.forEach(elt -> {
-			terms.add(new Term(elt, (double) 1.0));
-		});
-	}
 	protected void builder_1(final List<Term> terms, final Course context) {
 		engine.getMapper("courseDessertAssignment").getMappings()
 			.values()
@@ -71,6 +61,16 @@ public class TypeConstraint4OnCourse extends GipsTypeConstraint<Runningdinnergip
 		.filter(elt -> elt.getC().equals(context))
 		.forEach(elt -> {
 			terms.add(new Term(elt, (double) ((2) * (-1.0)) * (1.0)));
+		});
+	}
+	protected void builder_0(final List<Term> terms, final Course context) {
+		engine.getMapper("guestAtDessert").getMappings()
+			.values()
+			.parallelStream()
+			.map(mapping -> (GuestAtDessertMapping) mapping)
+		.filter(elt -> elt.getC().equals(context))
+		.forEach(elt -> {
+			terms.add(new Term(elt, (double) 1.0));
 		});
 	}
 }

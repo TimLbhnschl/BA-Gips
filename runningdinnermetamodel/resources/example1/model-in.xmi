@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<runningdinnermetamodel:Root xmlns:runningdinnermetamodel="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0">
+<runningdinnermetamodel:Root xmlns:runningdinnermetamodel="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" avgDistance="6275.888888888888" avgAgeDifference="1.0" xmi:version="2.0">
   <teams name="1" eatingHabit="vegan" foodAllergies="Nuesse" age="25" distanceToParty="2123.1" hosts="//@Course.0" speaks="//@Languages.0">
     <way distance="1656.4" destination="//@teams.1" />
     <way distance="1768.9" destination="//@teams.2" />

@@ -59,7 +59,7 @@ public class CsvToModel {
 			if (size9 < 0) {
 				throw new IOException("Teamanzahl " + size + " lässt sich nicht in 9er/12er-Gruppen aufteilen!");
 			}
-
+			Double[] allAges = new Double[size];
 			for (int i = 1; i <= size; i++) {
 				final String[] team = lines.get(i).split(";", -1);
 				// Name;Language;EatingHabit;Environment;EnvironmentalAllergies;FoodAllergies
@@ -72,6 +72,7 @@ public class CsvToModel {
 
 				int age = Integer.parseInt(get(team, mapping, "Age"));
 				t.setAge(age);
+				allAges[i-1] = Double.valueOf(age);
 
 				
 				String language = get(team, mapping, "Language");
@@ -160,7 +161,6 @@ public class CsvToModel {
 				int Index = team.getName() - 1;
 				teamsList[Index] = team;
 			}
-
 			for (int i = 0; i < sizeDistance; i++) {
 				Team Team1 = teamsList[i];
 				for (int j = 0; j < sizeDistance; j++) {
@@ -173,6 +173,29 @@ public class CsvToModel {
 					}
 				}
 			}
+			
+			double sumDistance = 0;
+			for (int i=0; i<size; i++) {
+				for (int j=0; j<i; j++) {
+					sumDistance += distanceMatrix[i][j]; 
+				}
+			}
+			double avgDistance = sumDistance / (size * (size - 1) / 2.0);
+			this.model.setAvgDistance(avgDistance <= 0 ? 1 : avgDistance);
+			System.out.println("Average Distance:" + avgDistance);
+			
+			double sumAgeDifference = 0;
+			for (int i=0; i<size; i++) {
+				for (int j=0; j<i; j++) {
+					sumAgeDifference += Math.pow(Math.abs(allAges[i] - allAges[j]) / ((allAges[i] + allAges[j])/2.0), 2.0); 
+				}
+			}
+			double avgAgeDifference = sumAgeDifference / (size * (size - 1) / 2.0);
+			this.model.setAvgAgeDifference(avgAgeDifference <= 0 ? 1 : avgAgeDifference);			
+			System.out.println("Average Age Difference:" + avgAgeDifference);
+			
+			
+			
 		} catch (final Exception e) {
 			throw new RuntimeException("Fehler beim Aufbau des Modells", e);
 		}

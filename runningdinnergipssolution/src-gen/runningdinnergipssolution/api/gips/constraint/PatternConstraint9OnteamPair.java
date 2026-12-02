@@ -59,6 +59,16 @@ public class PatternConstraint9OnteamPair extends GipsPatternConstraint<Runningd
 	protected List<Constraint> buildAdditionalConstraints(final TeamPairMatch context) {
 		throw new UnsupportedOperationException("Constraint has no depending or substitute constraints.");
 	}
+	protected void builder_2(final List<Term> terms, final TeamPairMatch context) {
+		engine.getMapper("guestAtDessert").getMappings()
+			.values()
+			.parallelStream()
+			.map(mapping -> (GuestAtDessertMapping) mapping)
+		.filter(elt -> elt.getT().equals(context.getT1()) && elt.getH().equals(context.getT2()) || elt.getT().equals(context.getT2()) && elt.getH().equals(context.getT1()))
+		.forEach(elt -> {
+			terms.add(new Term(elt, (double) 1.0));
+		});
+	}
 	protected void builder_3(final List<Term> terms, final TeamPairMatch context) {
 		// Mapping Indexer
 		final GipsMapper<?> mapper = engine.getMapper("guestMeeting");
@@ -88,16 +98,6 @@ public class PatternConstraint9OnteamPair extends GipsPatternConstraint<Runningd
 			.values()
 			.parallelStream()
 			.map(mapping -> (GuestAtMainMapping) mapping)
-		.filter(elt -> elt.getT().equals(context.getT1()) && elt.getH().equals(context.getT2()) || elt.getT().equals(context.getT2()) && elt.getH().equals(context.getT1()))
-		.forEach(elt -> {
-			terms.add(new Term(elt, (double) 1.0));
-		});
-	}
-	protected void builder_2(final List<Term> terms, final TeamPairMatch context) {
-		engine.getMapper("guestAtDessert").getMappings()
-			.values()
-			.parallelStream()
-			.map(mapping -> (GuestAtDessertMapping) mapping)
 		.filter(elt -> elt.getT().equals(context.getT1()) && elt.getH().equals(context.getT2()) || elt.getT().equals(context.getT2()) && elt.getH().equals(context.getT1()))
 		.forEach(elt -> {
 			terms.add(new Term(elt, (double) 1.0));

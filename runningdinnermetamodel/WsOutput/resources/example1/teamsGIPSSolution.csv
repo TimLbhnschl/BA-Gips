@@ -1,0 +1,10 @@
+Name;Language;EatingHabit;Environment;EnvironmentalAllergies;FoodAllergies;hosts;mealType;isGuestAt;group
+Team01;german;vegan;;;Nuesse;Course01;;;
+Team02;german;vegetarian;;;Laktose;Course02;;;
+Team03;german;vegan;;;Gluten;Course03;;;
+Team04;german;vegetarian;;;Soja;Course04;;;
+Team05;german;vegan;;;Erdnuesse;Course05;;;
+Team06;german;vegetarian;;;Fisch;Course06;;;
+Team07;german;vegan;;;Sellerie;Course07;;;
+Team08;german;vegetarian;;;Ei;Course08;;;
+Team09;german;vegan;;;Senf;Course09;;;

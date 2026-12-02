@@ -57,20 +57,6 @@ public class PatternConstraint10Ontrans_GuestGuest extends GipsPatternConstraint
 	protected List<Constraint> buildAdditionalConstraints(final Trans_GuestGuestMatch context) {
 		throw new UnsupportedOperationException("Constraint has no depending or substitute constraints.");
 	}
-	protected void builder_0(final List<Term> terms, final Trans_GuestGuestMatch context) {
-		// Mapping Indexer
-		final GipsMapper<?> mapper = engine.getMapper("guestAtStarter");
-		final GlobalMappingIndexer globalIndexer = GlobalMappingIndexer.getInstance();
-		globalIndexer.createIndexer(mapper);
-		final MappingIndexer indexer = globalIndexer.getIndexer(mapper);
-		indexer.initIfNecessary(mapper, Set.of("c", "t", "h"));
-		indexer.getMappingsOfNodes(Set.of(context.getT(), context.getH1())).parallelStream()
-		.map(mapping -> (GuestAtStarterMapping) mapping)
-		.filter(elt -> elt.getT().equals(context.getT()) && elt.getH().equals(context.getH1()))
-		.forEach(elt -> {
-			terms.add(new Term(elt, (double) 1.0));
-		});
-	}
 	protected void builder_1(final List<Term> terms, final Trans_GuestGuestMatch context) {
 		// Mapping Indexer
 		final GipsMapper<?> mapper = engine.getMapper("guestAtMain");
@@ -97,6 +83,20 @@ public class PatternConstraint10Ontrans_GuestGuest extends GipsPatternConstraint
 		.filter(elt -> elt.getT().equals(context.getT()) && elt.getH1().equals(context.getH1()) && elt.getH2().equals(context.getH2()))
 		.forEach(elt -> {
 			terms.add(new Term(elt, (double) (-1.0) * (1.0)));
+		});
+	}
+	protected void builder_0(final List<Term> terms, final Trans_GuestGuestMatch context) {
+		// Mapping Indexer
+		final GipsMapper<?> mapper = engine.getMapper("guestAtStarter");
+		final GlobalMappingIndexer globalIndexer = GlobalMappingIndexer.getInstance();
+		globalIndexer.createIndexer(mapper);
+		final MappingIndexer indexer = globalIndexer.getIndexer(mapper);
+		indexer.initIfNecessary(mapper, Set.of("c", "t", "h"));
+		indexer.getMappingsOfNodes(Set.of(context.getT(), context.getH1())).parallelStream()
+		.map(mapping -> (GuestAtStarterMapping) mapping)
+		.filter(elt -> elt.getT().equals(context.getT()) && elt.getH().equals(context.getH1()))
+		.forEach(elt -> {
+			terms.add(new Term(elt, (double) 1.0));
 		});
 	}
 }

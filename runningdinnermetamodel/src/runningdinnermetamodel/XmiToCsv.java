@@ -22,6 +22,7 @@ public class XmiToCsv {
     public static void main(String[] args) {
         try {
         	    String folder = args[0];
+        	    
             Path xmiPath = Path.of("./resources/" + folder + "/model-out.xmi");
             Document document = loadXmi(xmiPath);
             Solution solution = extractSolution(document);

@@ -16,26 +16,26 @@ function setup {
     echo "# Script info: Applying GIPS XMI workarounds."
 
     # Extract XMI files
-    unzip -qq -o $JAR "mwegipsl/hipe/*/hipe-network.xmi"
-    unzip -qq -o $JAR "mwegipsl/api/*/gips-model.xmi"
-    unzip -qq -o $JAR "mwegipsl/api/ibex-patterns.xmi"
+    unzip -qq -o $JAR "runningdinnergipssolution/hipe/*/hipe-network.xmi"
+    unzip -qq -o $JAR "runningdinnergipssolution/api/*/gips-model.xmi"
+    unzip -qq -o $JAR "runningdinnergipssolution/api/ibex-patterns.xmi"
 }
 
 function run_experiment {
     # Execute the program itself and save its output to log file
-    java -Xmx1g -XX:+ExitOnOutOfMemoryError -jar $JAR $ARGS
+    java -Xmx240g -XX:+ExitOnOutOfMemoryError -jar $JAR $ARGS
 
     # Move Gurobi's log file to the repetition's output folder
     mv Gurobi*.log $outputFolder
 
     # Move JDK's crash log file to output folder (if any)
     if [ $(ls hs_err_*.log 2>/dev/null | wc -l) -gt 0 ]; then
-    	mv hs_err_*.log $outputFolder
+    		mv hs_err_*.log $outputFolder
     fi
 }
 
 function cleanup {
-    rm -r ./mwegipsl
+    rm -r ./runningdinnergipssolution
 }
 
 function run_wrap_all {
@@ -43,7 +43,7 @@ function run_wrap_all {
     setup
 
     # Actual run
-    export ARGS="$numberOfGuests $numberOfHosts"
+    export ARGS="$inputPath $gurobiThreads $gurobiTimelimit"
 
     echo "# Script info: Using ARGS: $ARGS"
     run_experiment
@@ -58,15 +58,14 @@ function run_wrap_all {
 # Set env vars
 source env.sh
 
-# Config
-export JAR="gips-mwe.jar"
-export outputFolder="output"
-mkdir -p $outputFolder
-
 # Arguments: for this example, we use hard-coded arguments
+export inputPath=$1
+export gurobiThreads=$2
+export gurobiTimelimit=$3
 
-export numberOfGuests=2
-export numberOfHosts=2
+# Config
+export JAR="gips.jar"
+export outputFolder=$inputPath
 
 # Run wrapping function
 export RUN_NAME=$(date +%Y-%m-%d"_"%H-%M-%S)

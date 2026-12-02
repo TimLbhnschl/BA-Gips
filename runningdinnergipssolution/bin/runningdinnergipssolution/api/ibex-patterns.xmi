@@ -1,98 +1,128 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <IBeXPatternModel:IBeXModel xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:IBeXPatternModel="platform:/resource/org.emoflon.ibex.patternmodel/model/IBeXPatternModel.ecore" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xsi:schemaLocation="platform:/resource/org.emoflon.ibex.patternmodel/model/IBeXPatternModel.ecore java://org.emoflon.ibex.patternmodel.IBeXPatternModel.IBeXPatternModelPackage http://www.eclipse.org/emf/2002/Ecore java://org.eclipse.emf.ecore.EcorePackage">
   <patternSet xmi:type="IBeXPatternModel:IBeXPatternSet">
-    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="collectiveLanguagePair" documentation="" localEdges="//@edgeSet/@edges.15 //@edgeSet/@edges.5" signatureNodes="//@nodeSet/@nodes.14 //@nodeSet/@nodes.22 //@nodeSet/@nodes.28">
-      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.14 //@nodeSet/@nodes.28"/>
+    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="collectiveLanguagePairGuests" documentation="ALright nochmal verbessert. Jetzt wird nur noch auf die zwei gast Teams geprüft. Das ganze funktioniert, dawir in GuestAt schon prüfen, ob Guest und Host die gleiche Sprache sprechen und da wir nur zwei Sprachenim anmeldeformular anbieten, wird so schon sichergestellt, dass alle Teams an einem gang die gleiche sprache sprechen" localEdges="//@edgeSet/@edges.22 //@edgeSet/@edges.24" signatureNodes="//@nodeSet/@nodes.26 //@nodeSet/@nodes.41 //@nodeSet/@nodes.46">
+      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.41 //@nodeSet/@nodes.46"/>
     </contextPatterns>
-    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="collectiveLanguagePairGuests" documentation="ALright nochmal verbessert. Jetzt wird nur noch auf die zwei gast Teams geprüft. Das ganze funktioniert, dawir in GuestAt schon prüfen, ob Guest und Host die gleiche Sprache sprechen und da wir nur zwei Sprachenim anmeldeformular anbieten, wird so schon sichergestellt, dass alle Teams an einem gang die gleiche sprache sprechen" localEdges="//@edgeSet/@edges.20 //@edgeSet/@edges.22" signatureNodes="//@nodeSet/@nodes.23 //@nodeSet/@nodes.36 //@nodeSet/@nodes.41">
-      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.36 //@nodeSet/@nodes.41"/>
+    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="collectiveLanguagePairGuests_CONDITION_t1_t2" documentation="ALright nochmal verbessert. Jetzt wird nur noch auf die zwei gast Teams geprüft. Das ganze funktioniert, dawir in GuestAt schon prüfen, ob Guest und Host die gleiche Sprache sprechen und da wir nur zwei Sprachenim anmeldeformular anbieten, wird so schon sichergestellt, dass alle Teams an einem gang die gleiche sprache sprechen" localEdges="//@edgeSet/@edges.23 //@edgeSet/@edges.25" localNodes="//@nodeSet/@nodes.27" signatureNodes="//@nodeSet/@nodes.43 //@nodeSet/@nodes.48">
+      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.43 //@nodeSet/@nodes.48"/>
     </contextPatterns>
-    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="collectiveLanguagePairGuests_CONDITION_t1_t2" documentation="ALright nochmal verbessert. Jetzt wird nur noch auf die zwei gast Teams geprüft. Das ganze funktioniert, dawir in GuestAt schon prüfen, ob Guest und Host die gleiche Sprache sprechen und da wir nur zwei Sprachenim anmeldeformular anbieten, wird so schon sichergestellt, dass alle Teams an einem gang die gleiche sprache sprechen" localEdges="//@edgeSet/@edges.21 //@edgeSet/@edges.23" localNodes="//@nodeSet/@nodes.24" signatureNodes="//@nodeSet/@nodes.38 //@nodeSet/@nodes.43">
-      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.38 //@nodeSet/@nodes.43"/>
+    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="collectiveLanguageth" documentation="pattern collectiveLanguagePair {t:Team{-speaks -> l}h:Team{-speaks -> l}l : Language}" localEdges="//@edgeSet/@edges.16 //@edgeSet/@edges.5" signatureNodes="//@nodeSet/@nodes.12 //@nodeSet/@nodes.24 //@nodeSet/@nodes.29">
+      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.12 //@nodeSet/@nodes.29"/>
+    </contextPatterns>
+    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="collectiveLanguageth_CONDITION_t_h" documentation="pattern collectiveLanguagePair {t:Team{-speaks -> l}h:Team{-speaks -> l}l : Language}" localEdges="//@edgeSet/@edges.17 //@edgeSet/@edges.6" localNodes="//@nodeSet/@nodes.25" signatureNodes="//@nodeSet/@nodes.19 //@nodeSet/@nodes.36">
+      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.19 //@nodeSet/@nodes.36"/>
     </contextPatterns>
     <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="courseIsDessert" documentation="" signatureNodes="//@nodeSet/@nodes.3"/>
     <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="courseIsMain" documentation="" signatureNodes="//@nodeSet/@nodes.5"/>
     <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="courseIsStarter" documentation="rule assignTeamToGroup {t : Team {++ -group -> p}p : Group}mapping teamToGroupAssignment to assignTeamToGroup;Every Team is in exactly one groupconstraint with Team {mappings.teamToGroupAssignment->filter(element.nodes.t == context)->sum(element.value) == 1}" signatureNodes="//@nodeSet/@nodes.2"/>
-    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="environmentConflict" documentation="Die Annahme ist das das durch andere Constraints impliziert wirdnumber of starter == number of Main == Number of Dessertconstraint {mappings.courseStarterAssignment->sum(element.value) ==mappings.courseMainAssignment->sum(element.value)&amp;mappings.courseStarterAssignment->sum(element.value) ==mappings.courseDessertAssignment->sum(element.value)}" localEdges="//@edgeSet/@edges.4 //@edgeSet/@edges.13" signatureNodes="//@nodeSet/@nodes.9 //@nodeSet/@nodes.15 //@nodeSet/@nodes.29">
-      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.15 //@nodeSet/@nodes.29"/>
+    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="environmentConflict" documentation="Die Annahme ist das das durch andere Constraints impliziert wirdnumber of starter == number of Main == Number of Dessertconstraint {mappings.courseStarterAssignment->sum(element.value) ==mappings.courseMainAssignment->sum(element.value)&amp;mappings.courseStarterAssignment->sum(element.value) ==mappings.courseDessertAssignment->sum(element.value)}" localEdges="//@edgeSet/@edges.4 //@edgeSet/@edges.14" signatureNodes="//@nodeSet/@nodes.9 //@nodeSet/@nodes.16 //@nodeSet/@nodes.33">
+      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.16 //@nodeSet/@nodes.33"/>
     </contextPatterns>
-    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="environmentConflict_CONDITION_t_h" documentation="Die Annahme ist das das durch andere Constraints impliziert wirdnumber of starter == number of Main == Number of Dessertconstraint {mappings.courseStarterAssignment->sum(element.value) ==mappings.courseMainAssignment->sum(element.value)&amp;mappings.courseStarterAssignment->sum(element.value) ==mappings.courseDessertAssignment->sum(element.value)}" localEdges="//@edgeSet/@edges.3 //@edgeSet/@edges.12" localNodes="//@nodeSet/@nodes.8" signatureNodes="//@nodeSet/@nodes.12 //@nodeSet/@nodes.26">
-      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.12 //@nodeSet/@nodes.26"/>
+    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="environmentConflict_CONDITION_t_h" documentation="Die Annahme ist das das durch andere Constraints impliziert wirdnumber of starter == number of Main == Number of Dessertconstraint {mappings.courseStarterAssignment->sum(element.value) ==mappings.courseMainAssignment->sum(element.value)&amp;mappings.courseStarterAssignment->sum(element.value) ==mappings.courseDessertAssignment->sum(element.value)}" localEdges="//@edgeSet/@edges.3 //@edgeSet/@edges.13" localNodes="//@nodeSet/@nodes.8" signatureNodes="//@nodeSet/@nodes.13 //@nodeSet/@nodes.30">
+      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.13 //@nodeSet/@nodes.30"/>
     </contextPatterns>
-    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="languageClash" documentation="" signatureNodes="//@nodeSet/@nodes.13 //@nodeSet/@nodes.35 //@nodeSet/@nodes.40">
+    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="languageClash" documentation="" signatureNodes="//@nodeSet/@nodes.14 //@nodeSet/@nodes.40 //@nodeSet/@nodes.45">
       <attributeConstraint xmi:type="IBeXPatternModel:IBeXAttributeConstraint" relation="SMALLER">
-        <lhs xmi:type="IBeXPatternModel:IBeXAttributeExpression" node="//@nodeSet/@nodes.35">
+        <lhs xmi:type="IBeXPatternModel:IBeXAttributeExpression" node="//@nodeSet/@nodes.40">
           <attribute xmi:type="ecore:EAttribute" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/name"/>
         </lhs>
-        <rhs xmi:type="IBeXPatternModel:IBeXAttributeExpression" node="//@nodeSet/@nodes.40">
+        <rhs xmi:type="IBeXPatternModel:IBeXAttributeExpression" node="//@nodeSet/@nodes.45">
           <attribute xmi:type="ecore:EAttribute" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/name"/>
         </rhs>
       </attributeConstraint>
-      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.13 //@nodeSet/@nodes.35"/>
-      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.13 //@nodeSet/@nodes.40"/>
-      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.35 //@nodeSet/@nodes.40"/>
-      <invocations xmi:type="IBeXPatternModel:IBeXPatternInvocation" invokedPattern="//@patternSet/@contextPatterns.2">
-        <mapping xmi:type="IBeXPatternModel:IBeXNodeToNodeMapping" key="//@nodeSet/@nodes.35" value="//@nodeSet/@nodes.38"/>
+      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.14 //@nodeSet/@nodes.40"/>
+      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.14 //@nodeSet/@nodes.45"/>
+      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.40 //@nodeSet/@nodes.45"/>
+      <invocations xmi:type="IBeXPatternModel:IBeXPatternInvocation" invokedPattern="//@patternSet/@contextPatterns.1">
         <mapping xmi:type="IBeXPatternModel:IBeXNodeToNodeMapping" key="//@nodeSet/@nodes.40" value="//@nodeSet/@nodes.43"/>
+        <mapping xmi:type="IBeXPatternModel:IBeXNodeToNodeMapping" key="//@nodeSet/@nodes.45" value="//@nodeSet/@nodes.48"/>
       </invocations>
     </contextPatterns>
-    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="teamIsGuestAtDessert" documentation="" localEdges="//@edgeSet/@edges.24 //@edgeSet/@edges.0 //@edgeSet/@edges.16" signatureNodes="//@nodeSet/@nodes.0 //@nodeSet/@nodes.11 //@nodeSet/@nodes.25 //@nodeSet/@nodes.44">
-      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.11 //@nodeSet/@nodes.25"/>
-      <invocations xmi:type="IBeXPatternModel:IBeXPatternInvocation" invokedPattern="//@patternSet/@contextPatterns.7">
-        <mapping xmi:type="IBeXPatternModel:IBeXNodeToNodeMapping" key="//@nodeSet/@nodes.11" value="//@nodeSet/@nodes.12"/>
-        <mapping xmi:type="IBeXPatternModel:IBeXNodeToNodeMapping" key="//@nodeSet/@nodes.25" value="//@nodeSet/@nodes.26"/>
-      </invocations>
-    </contextPatterns>
-    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="teamIsGuestAtMain" documentation="" localEdges="//@edgeSet/@edges.26 //@edgeSet/@edges.2 //@edgeSet/@edges.18" signatureNodes="//@nodeSet/@nodes.6 //@nodeSet/@nodes.17 //@nodeSet/@nodes.31 //@nodeSet/@nodes.47">
-      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.17 //@nodeSet/@nodes.31"/>
-      <invocations xmi:type="IBeXPatternModel:IBeXPatternInvocation" invokedPattern="//@patternSet/@contextPatterns.7">
-        <mapping xmi:type="IBeXPatternModel:IBeXNodeToNodeMapping" key="//@nodeSet/@nodes.17" value="//@nodeSet/@nodes.12"/>
-        <mapping xmi:type="IBeXPatternModel:IBeXNodeToNodeMapping" key="//@nodeSet/@nodes.31" value="//@nodeSet/@nodes.26"/>
-      </invocations>
-    </contextPatterns>
-    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="teamIsGuestAtStarter" documentation="&amp;&amp; enforce collectiveLanguagePair" localEdges="//@edgeSet/@edges.25 //@edgeSet/@edges.1 //@edgeSet/@edges.17" signatureNodes="//@nodeSet/@nodes.4 //@nodeSet/@nodes.16 //@nodeSet/@nodes.30 //@nodeSet/@nodes.46">
-      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.16 //@nodeSet/@nodes.30"/>
-      <invocations xmi:type="IBeXPatternModel:IBeXPatternInvocation" invokedPattern="//@patternSet/@contextPatterns.7">
-        <mapping xmi:type="IBeXPatternModel:IBeXNodeToNodeMapping" key="//@nodeSet/@nodes.16" value="//@nodeSet/@nodes.12"/>
-        <mapping xmi:type="IBeXPatternModel:IBeXNodeToNodeMapping" key="//@nodeSet/@nodes.30" value="//@nodeSet/@nodes.26"/>
-      </invocations>
-    </contextPatterns>
-    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="teamPair" documentation="1. Alle eindeutigen Team-Paare definieren (ohne Symmetrie/Selbsttreffen)" signatureNodes="//@nodeSet/@nodes.37 //@nodeSet/@nodes.42">
+    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="languageClash2" documentation="" signatureNodes="//@nodeSet/@nodes.15 //@nodeSet/@nodes.32">
       <attributeConstraint xmi:type="IBeXPatternModel:IBeXAttributeConstraint" relation="SMALLER">
-        <lhs xmi:type="IBeXPatternModel:IBeXAttributeExpression" node="//@nodeSet/@nodes.37">
+        <lhs xmi:type="IBeXPatternModel:IBeXAttributeExpression" node="//@nodeSet/@nodes.32">
           <attribute xmi:type="ecore:EAttribute" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/name"/>
         </lhs>
-        <rhs xmi:type="IBeXPatternModel:IBeXAttributeExpression" node="//@nodeSet/@nodes.42">
+        <rhs xmi:type="IBeXPatternModel:IBeXAttributeExpression" node="//@nodeSet/@nodes.15">
           <attribute xmi:type="ecore:EAttribute" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/name"/>
         </rhs>
       </attributeConstraint>
-      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.37 //@nodeSet/@nodes.42"/>
+      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.15 //@nodeSet/@nodes.32"/>
+      <invocations xmi:type="IBeXPatternModel:IBeXPatternInvocation" invokedPattern="//@patternSet/@contextPatterns.3">
+        <mapping xmi:type="IBeXPatternModel:IBeXNodeToNodeMapping" key="//@nodeSet/@nodes.15" value="//@nodeSet/@nodes.19"/>
+        <mapping xmi:type="IBeXPatternModel:IBeXNodeToNodeMapping" key="//@nodeSet/@nodes.32" value="//@nodeSet/@nodes.36"/>
+      </invocations>
     </contextPatterns>
-    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="teamPairAtCourse" documentation="2. Muster für Tisch-Begegnungen an einem konkreten Kurs" signatureNodes="//@nodeSet/@nodes.1 //@nodeSet/@nodes.34 //@nodeSet/@nodes.39">
+    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="teamIsGuestAtDessert" documentation="" localEdges="//@edgeSet/@edges.26 //@edgeSet/@edges.0 //@edgeSet/@edges.18" signatureNodes="//@nodeSet/@nodes.0 //@nodeSet/@nodes.11 //@nodeSet/@nodes.28 //@nodeSet/@nodes.49">
+      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.11 //@nodeSet/@nodes.28"/>
+      <invocations xmi:type="IBeXPatternModel:IBeXPatternInvocation" invokedPattern="//@patternSet/@contextPatterns.8">
+        <mapping xmi:type="IBeXPatternModel:IBeXNodeToNodeMapping" key="//@nodeSet/@nodes.11" value="//@nodeSet/@nodes.13"/>
+        <mapping xmi:type="IBeXPatternModel:IBeXNodeToNodeMapping" key="//@nodeSet/@nodes.28" value="//@nodeSet/@nodes.30"/>
+      </invocations>
+      <invocations xmi:type="IBeXPatternModel:IBeXPatternInvocation" invokedPattern="//@patternSet/@contextPatterns.10">
+        <mapping xmi:type="IBeXPatternModel:IBeXNodeToNodeMapping" key="//@nodeSet/@nodes.11" value="//@nodeSet/@nodes.15"/>
+        <mapping xmi:type="IBeXPatternModel:IBeXNodeToNodeMapping" key="//@nodeSet/@nodes.28" value="//@nodeSet/@nodes.32"/>
+      </invocations>
+    </contextPatterns>
+    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="teamIsGuestAtMain" documentation="" localEdges="//@edgeSet/@edges.28 //@edgeSet/@edges.2 //@edgeSet/@edges.20" signatureNodes="//@nodeSet/@nodes.6 //@nodeSet/@nodes.18 //@nodeSet/@nodes.35 //@nodeSet/@nodes.52">
+      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.18 //@nodeSet/@nodes.35"/>
+      <invocations xmi:type="IBeXPatternModel:IBeXPatternInvocation" invokedPattern="//@patternSet/@contextPatterns.8">
+        <mapping xmi:type="IBeXPatternModel:IBeXNodeToNodeMapping" key="//@nodeSet/@nodes.18" value="//@nodeSet/@nodes.13"/>
+        <mapping xmi:type="IBeXPatternModel:IBeXNodeToNodeMapping" key="//@nodeSet/@nodes.35" value="//@nodeSet/@nodes.30"/>
+      </invocations>
+      <invocations xmi:type="IBeXPatternModel:IBeXPatternInvocation" invokedPattern="//@patternSet/@contextPatterns.10">
+        <mapping xmi:type="IBeXPatternModel:IBeXNodeToNodeMapping" key="//@nodeSet/@nodes.18" value="//@nodeSet/@nodes.15"/>
+        <mapping xmi:type="IBeXPatternModel:IBeXNodeToNodeMapping" key="//@nodeSet/@nodes.35" value="//@nodeSet/@nodes.32"/>
+      </invocations>
+    </contextPatterns>
+    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="teamIsGuestAtStarter" documentation="" localEdges="//@edgeSet/@edges.27 //@edgeSet/@edges.1 //@edgeSet/@edges.19" signatureNodes="//@nodeSet/@nodes.4 //@nodeSet/@nodes.17 //@nodeSet/@nodes.34 //@nodeSet/@nodes.51">
+      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.17 //@nodeSet/@nodes.34"/>
+      <invocations xmi:type="IBeXPatternModel:IBeXPatternInvocation" invokedPattern="//@patternSet/@contextPatterns.8">
+        <mapping xmi:type="IBeXPatternModel:IBeXNodeToNodeMapping" key="//@nodeSet/@nodes.17" value="//@nodeSet/@nodes.13"/>
+        <mapping xmi:type="IBeXPatternModel:IBeXNodeToNodeMapping" key="//@nodeSet/@nodes.34" value="//@nodeSet/@nodes.30"/>
+      </invocations>
+      <invocations xmi:type="IBeXPatternModel:IBeXPatternInvocation" invokedPattern="//@patternSet/@contextPatterns.10">
+        <mapping xmi:type="IBeXPatternModel:IBeXNodeToNodeMapping" key="//@nodeSet/@nodes.17" value="//@nodeSet/@nodes.15"/>
+        <mapping xmi:type="IBeXPatternModel:IBeXNodeToNodeMapping" key="//@nodeSet/@nodes.34" value="//@nodeSet/@nodes.32"/>
+      </invocations>
+    </contextPatterns>
+    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="teamPair" documentation="1. Alle eindeutigen Team-Paare definieren (ohne Symmetrie/Selbsttreffen)" signatureNodes="//@nodeSet/@nodes.42 //@nodeSet/@nodes.47">
       <attributeConstraint xmi:type="IBeXPatternModel:IBeXAttributeConstraint" relation="SMALLER">
-        <lhs xmi:type="IBeXPatternModel:IBeXAttributeExpression" node="//@nodeSet/@nodes.34">
+        <lhs xmi:type="IBeXPatternModel:IBeXAttributeExpression" node="//@nodeSet/@nodes.42">
           <attribute xmi:type="ecore:EAttribute" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/name"/>
         </lhs>
-        <rhs xmi:type="IBeXPatternModel:IBeXAttributeExpression" node="//@nodeSet/@nodes.39">
+        <rhs xmi:type="IBeXPatternModel:IBeXAttributeExpression" node="//@nodeSet/@nodes.47">
           <attribute xmi:type="ecore:EAttribute" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/name"/>
         </rhs>
       </attributeConstraint>
-      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.34 //@nodeSet/@nodes.39"/>
+      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.42 //@nodeSet/@nodes.47"/>
     </contextPatterns>
-    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="trans_GuestGuest" documentation="mapping guestMeetingStarter to teamPairAtCourse;mapping guestMeetingMain to teamPairAtCourse;mapping guestMeetingDessert to teamPairAtCourse;constraint with teamPairAtCourse {mappings.guestAtStarter->filter(element.nodes.t == context.nodes.t1 &amp; element.nodes.c == context.nodes.c)->sum(element.value)+mappings.guestAtStarter->filter(element.nodes.t == context.nodes.t2 &amp; element.nodes.c == context.nodes.c)->sum(element.value)&lt;= 1 +mappings.guestMeetingStarter->filter(element.nodes.t1 == context.nodes.t1 &amp; element.nodes.t2 == context.nodes.t2 &amp; element.nodes.c == context.nodes.c)->sum(element.value)}constraint with teamPairAtCourse {mappings.guestAtMain->filter(element.nodes.t == context.nodes.t1 &amp; element.nodes.c == context.nodes.c)->sum(element.value)+mappings.guestAtMain->filter(element.nodes.t == context.nodes.t2 &amp; element.nodes.c == context.nodes.c)->sum(element.value)&lt;= 1 +mappings.guestMeetingMain->filter(element.nodes.t1 == context.nodes.t1 &amp; element.nodes.t2 == context.nodes.t2 &amp; element.nodes.c == context.nodes.c)->sum(element.value)}constraint with teamPairAtCourse {mappings.guestAtDessert->filter(element.nodes.t == context.nodes.t1 &amp; element.nodes.c == context.nodes.c)->sum(element.value)+mappings.guestAtDessert->filter(element.nodes.t == context.nodes.t2 &amp; element.nodes.c == context.nodes.c)->sum(element.value)&lt;= 1 +mappings.guestMeetingDessert->filter(element.nodes.t1 == context.nodes.t1 &amp; element.nodes.t2 == context.nodes.t2 &amp; element.nodes.c == context.nodes.c)->sum(element.value)}4. Das globale Haupt-Constraint: Summe ALLER Begegnungen über alle 3 Gänge &lt;= 1constraint with teamPair {A) Host-Guest Begegnungen (Vorspeise, Hauptspeise, Dessert)mappings.guestAtStarter->filter(element.nodes.t == context.nodes.t1 &amp; element.nodes.h == context.nodes.t2 |element.nodes.t == context.nodes.t2 &amp; element.nodes.h == context.nodes.t1)->sum(element.value) +mappings.guestAtMain->filter(element.nodes.t == context.nodes.t1 &amp; element.nodes.h == context.nodes.t2 |element.nodes.t == context.nodes.t2 &amp; element.nodes.h == context.nodes.t1)->sum(element.value) +mappings.guestAtDessert->filter(element.nodes.t == context.nodes.t1 &amp; element.nodes.h == context.nodes.t2 |element.nodes.t == context.nodes.t2 &amp; element.nodes.h == context.nodes.t1)->sum(element.value) +B) Guest-Guest Begegnungen (Vorspeise, Hauptspeise, Dessert)mappings.guestMeetingStarter->filter(element.nodes.t1 == context.nodes.t1 &amp; element.nodes.t2 == context.nodes.t2)->sum(element.value) +mappings.guestMeetingMain->filter(element.nodes.t1 == context.nodes.t1 &amp; element.nodes.t2 == context.nodes.t2)->sum(element.value) +mappings.guestMeetingDessert->filter(element.nodes.t1 == context.nodes.t1 &amp; element.nodes.t2 == context.nodes.t2)->sum(element.value)&lt;= 1}Neue Weg Funktion: Gast bei h1 -> Gast bei h2 (Reise von Host h1 zu Host h2)" localEdges="//@edgeSet/@edges.27 //@edgeSet/@edges.7" signatureNodes="//@nodeSet/@nodes.19 //@nodeSet/@nodes.20 //@nodeSet/@nodes.32 //@nodeSet/@nodes.48">
-      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.19 //@nodeSet/@nodes.20"/>
-      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.19 //@nodeSet/@nodes.32"/>
-      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.20 //@nodeSet/@nodes.32"/>
+    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="teamPairAtCourse" documentation="2. Muster für Tisch-Begegnungen an einem konkreten Kurs" signatureNodes="//@nodeSet/@nodes.1 //@nodeSet/@nodes.39 //@nodeSet/@nodes.44">
+      <attributeConstraint xmi:type="IBeXPatternModel:IBeXAttributeConstraint" relation="SMALLER">
+        <lhs xmi:type="IBeXPatternModel:IBeXAttributeExpression" node="//@nodeSet/@nodes.39">
+          <attribute xmi:type="ecore:EAttribute" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/name"/>
+        </lhs>
+        <rhs xmi:type="IBeXPatternModel:IBeXAttributeExpression" node="//@nodeSet/@nodes.44">
+          <attribute xmi:type="ecore:EAttribute" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/name"/>
+        </rhs>
+      </attributeConstraint>
+      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.39 //@nodeSet/@nodes.44"/>
     </contextPatterns>
-    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="trans_GuestHost" documentation=": Gast bei h1 -> Host bei Main (t) (Reise von Host h1 nach Hause t)" localEdges="//@edgeSet/@edges.29 //@edgeSet/@edges.14 //@edgeSet/@edges.6" signatureNodes="//@nodeSet/@nodes.10 //@nodeSet/@nodes.18 //@nodeSet/@nodes.27 //@nodeSet/@nodes.45">
-      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.18 //@nodeSet/@nodes.27"/>
+    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="trans_GuestGuest" documentation="mapping guestMeetingStarter to teamPairAtCourse;mapping guestMeetingMain to teamPairAtCourse;mapping guestMeetingDessert to teamPairAtCourse;constraint with teamPairAtCourse {mappings.guestAtStarter->filter(element.nodes.t == context.nodes.t1 &amp; element.nodes.c == context.nodes.c)->sum(element.value)+mappings.guestAtStarter->filter(element.nodes.t == context.nodes.t2 &amp; element.nodes.c == context.nodes.c)->sum(element.value)&lt;= 1 +mappings.guestMeetingStarter->filter(element.nodes.t1 == context.nodes.t1 &amp; element.nodes.t2 == context.nodes.t2 &amp; element.nodes.c == context.nodes.c)->sum(element.value)}constraint with teamPairAtCourse {mappings.guestAtMain->filter(element.nodes.t == context.nodes.t1 &amp; element.nodes.c == context.nodes.c)->sum(element.value)+mappings.guestAtMain->filter(element.nodes.t == context.nodes.t2 &amp; element.nodes.c == context.nodes.c)->sum(element.value)&lt;= 1 +mappings.guestMeetingMain->filter(element.nodes.t1 == context.nodes.t1 &amp; element.nodes.t2 == context.nodes.t2 &amp; element.nodes.c == context.nodes.c)->sum(element.value)}constraint with teamPairAtCourse {mappings.guestAtDessert->filter(element.nodes.t == context.nodes.t1 &amp; element.nodes.c == context.nodes.c)->sum(element.value)+mappings.guestAtDessert->filter(element.nodes.t == context.nodes.t2 &amp; element.nodes.c == context.nodes.c)->sum(element.value)&lt;= 1 +mappings.guestMeetingDessert->filter(element.nodes.t1 == context.nodes.t1 &amp; element.nodes.t2 == context.nodes.t2 &amp; element.nodes.c == context.nodes.c)->sum(element.value)}4. Das globale Haupt-Constraint: Summe ALLER Begegnungen über alle 3 Gänge &lt;= 1constraint with teamPair {A) Host-Guest Begegnungen (Vorspeise, Hauptspeise, Dessert)mappings.guestAtStarter->filter(element.nodes.t == context.nodes.t1 &amp; element.nodes.h == context.nodes.t2 |element.nodes.t == context.nodes.t2 &amp; element.nodes.h == context.nodes.t1)->sum(element.value) +mappings.guestAtMain->filter(element.nodes.t == context.nodes.t1 &amp; element.nodes.h == context.nodes.t2 |element.nodes.t == context.nodes.t2 &amp; element.nodes.h == context.nodes.t1)->sum(element.value) +mappings.guestAtDessert->filter(element.nodes.t == context.nodes.t1 &amp; element.nodes.h == context.nodes.t2 |element.nodes.t == context.nodes.t2 &amp; element.nodes.h == context.nodes.t1)->sum(element.value) +B) Guest-Guest Begegnungen (Vorspeise, Hauptspeise, Dessert)mappings.guestMeetingStarter->filter(element.nodes.t1 == context.nodes.t1 &amp; element.nodes.t2 == context.nodes.t2)->sum(element.value) +mappings.guestMeetingMain->filter(element.nodes.t1 == context.nodes.t1 &amp; element.nodes.t2 == context.nodes.t2)->sum(element.value) +mappings.guestMeetingDessert->filter(element.nodes.t1 == context.nodes.t1 &amp; element.nodes.t2 == context.nodes.t2)->sum(element.value)&lt;= 1}Neue Weg Funktion: Gast bei h1 -> Gast bei h2 (Reise von Host h1 zu Host h2)" localEdges="//@edgeSet/@edges.29 //@edgeSet/@edges.8" signatureNodes="//@nodeSet/@nodes.21 //@nodeSet/@nodes.22 //@nodeSet/@nodes.37 //@nodeSet/@nodes.53">
+      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.21 //@nodeSet/@nodes.22"/>
+      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.21 //@nodeSet/@nodes.37"/>
+      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.22 //@nodeSet/@nodes.37"/>
     </contextPatterns>
-    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="trans_HostGuest" documentation=": Host bei Starter (t) -> Gast bei h2 (Reise von eigener Küche t zu Host h2)" localEdges="//@edgeSet/@edges.28 //@edgeSet/@edges.11 //@edgeSet/@edges.19" signatureNodes="//@nodeSet/@nodes.7 //@nodeSet/@nodes.21 //@nodeSet/@nodes.33 //@nodeSet/@nodes.49">
-      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.21 //@nodeSet/@nodes.33"/>
+    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="trans_GuestHost" documentation=": Gast bei h1 -> Host bei Main (t) (Reise von Host h1 nach Hause t)" localEdges="//@edgeSet/@edges.31 //@edgeSet/@edges.15 //@edgeSet/@edges.7" signatureNodes="//@nodeSet/@nodes.10 //@nodeSet/@nodes.20 //@nodeSet/@nodes.31 //@nodeSet/@nodes.50">
+      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.20 //@nodeSet/@nodes.31"/>
+    </contextPatterns>
+    <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="trans_HostGuest" documentation=": Host bei Starter (t) -> Gast bei h2 (Reise von eigener Küche t zu Host h2)" localEdges="//@edgeSet/@edges.30 //@edgeSet/@edges.12 //@edgeSet/@edges.21" signatureNodes="//@nodeSet/@nodes.7 //@nodeSet/@nodes.23 //@nodeSet/@nodes.38 //@nodeSet/@nodes.54">
+      <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@nodeSet/@nodes.23 //@nodeSet/@nodes.38"/>
     </contextPatterns>
   </patternSet>
   <ruleSet xmi:type="IBeXPatternModel:IBeXRuleSet">
-    <rules xmi:type="IBeXPatternModel:IBeXRule" name="courseIsDessert" documentation="" lhs="//@patternSet/@contextPatterns.3">
+    <rules xmi:type="IBeXPatternModel:IBeXRule" name="courseIsDessert" documentation="" lhs="//@patternSet/@contextPatterns.4">
       <rhs xmi:type="IBeXPatternModel:IBeXContextPattern" name="courseIsDessert_rhs" signatureNodes="//@nodeSet/@nodes.3"/>
       <create xmi:type="IBeXPatternModel:IBeXCreatePattern" name="courseIsDessert">
         <attributeAssignments xmi:type="IBeXPatternModel:IBeXAttributeAssignment" node="//@nodeSet/@nodes.3">
@@ -102,7 +132,7 @@
       </create>
       <delete xmi:type="IBeXPatternModel:IBeXDeletePattern" name="courseIsDessert"/>
     </rules>
-    <rules xmi:type="IBeXPatternModel:IBeXRule" name="courseIsMain" documentation="" lhs="//@patternSet/@contextPatterns.4">
+    <rules xmi:type="IBeXPatternModel:IBeXRule" name="courseIsMain" documentation="" lhs="//@patternSet/@contextPatterns.5">
       <rhs xmi:type="IBeXPatternModel:IBeXContextPattern" name="courseIsMain_rhs" signatureNodes="//@nodeSet/@nodes.5"/>
       <create xmi:type="IBeXPatternModel:IBeXCreatePattern" name="courseIsMain">
         <attributeAssignments xmi:type="IBeXPatternModel:IBeXAttributeAssignment" node="//@nodeSet/@nodes.5">
@@ -112,7 +142,7 @@
       </create>
       <delete xmi:type="IBeXPatternModel:IBeXDeletePattern" name="courseIsMain"/>
     </rules>
-    <rules xmi:type="IBeXPatternModel:IBeXRule" name="courseIsStarter" documentation="rule assignTeamToGroup {t : Team {++ -group -> p}p : Group}mapping teamToGroupAssignment to assignTeamToGroup;Every Team is in exactly one groupconstraint with Team {mappings.teamToGroupAssignment->filter(element.nodes.t == context)->sum(element.value) == 1}" lhs="//@patternSet/@contextPatterns.5">
+    <rules xmi:type="IBeXPatternModel:IBeXRule" name="courseIsStarter" documentation="rule assignTeamToGroup {t : Team {++ -group -> p}p : Group}mapping teamToGroupAssignment to assignTeamToGroup;Every Team is in exactly one groupconstraint with Team {mappings.teamToGroupAssignment->filter(element.nodes.t == context)->sum(element.value) == 1}" lhs="//@patternSet/@contextPatterns.6">
       <rhs xmi:type="IBeXPatternModel:IBeXContextPattern" name="courseIsStarter_rhs" signatureNodes="//@nodeSet/@nodes.2"/>
       <create xmi:type="IBeXPatternModel:IBeXCreatePattern" name="courseIsStarter">
         <attributeAssignments xmi:type="IBeXPatternModel:IBeXAttributeAssignment" node="//@nodeSet/@nodes.2">
@@ -122,24 +152,24 @@
       </create>
       <delete xmi:type="IBeXPatternModel:IBeXDeletePattern" name="courseIsStarter"/>
     </rules>
-    <rules xmi:type="IBeXPatternModel:IBeXRule" name="teamIsGuestAtDessert" documentation="" lhs="//@patternSet/@contextPatterns.9">
-      <rhs xmi:type="IBeXPatternModel:IBeXContextPattern" name="teamIsGuestAtDessert_rhs" localEdges="//@edgeSet/@edges.24 //@edgeSet/@edges.0 //@edgeSet/@edges.16 //@edgeSet/@edges.8" signatureNodes="//@nodeSet/@nodes.0 //@nodeSet/@nodes.11 //@nodeSet/@nodes.25 //@nodeSet/@nodes.44"/>
-      <create xmi:type="IBeXPatternModel:IBeXCreatePattern" name="teamIsGuestAtDessert" createdEdges="//@edgeSet/@edges.8"/>
+    <rules xmi:type="IBeXPatternModel:IBeXRule" name="teamIsGuestAtDessert" documentation="" lhs="//@patternSet/@contextPatterns.11">
+      <rhs xmi:type="IBeXPatternModel:IBeXContextPattern" name="teamIsGuestAtDessert_rhs" localEdges="//@edgeSet/@edges.26 //@edgeSet/@edges.0 //@edgeSet/@edges.18 //@edgeSet/@edges.9" signatureNodes="//@nodeSet/@nodes.0 //@nodeSet/@nodes.11 //@nodeSet/@nodes.28 //@nodeSet/@nodes.49"/>
+      <create xmi:type="IBeXPatternModel:IBeXCreatePattern" name="teamIsGuestAtDessert" createdEdges="//@edgeSet/@edges.9"/>
       <delete xmi:type="IBeXPatternModel:IBeXDeletePattern" name="teamIsGuestAtDessert"/>
     </rules>
-    <rules xmi:type="IBeXPatternModel:IBeXRule" name="teamIsGuestAtMain" documentation="" lhs="//@patternSet/@contextPatterns.10">
-      <rhs xmi:type="IBeXPatternModel:IBeXContextPattern" name="teamIsGuestAtMain_rhs" localEdges="//@edgeSet/@edges.26 //@edgeSet/@edges.2 //@edgeSet/@edges.18 //@edgeSet/@edges.10" signatureNodes="//@nodeSet/@nodes.6 //@nodeSet/@nodes.17 //@nodeSet/@nodes.31 //@nodeSet/@nodes.47"/>
-      <create xmi:type="IBeXPatternModel:IBeXCreatePattern" name="teamIsGuestAtMain" createdEdges="//@edgeSet/@edges.10"/>
+    <rules xmi:type="IBeXPatternModel:IBeXRule" name="teamIsGuestAtMain" documentation="" lhs="//@patternSet/@contextPatterns.12">
+      <rhs xmi:type="IBeXPatternModel:IBeXContextPattern" name="teamIsGuestAtMain_rhs" localEdges="//@edgeSet/@edges.28 //@edgeSet/@edges.2 //@edgeSet/@edges.20 //@edgeSet/@edges.11" signatureNodes="//@nodeSet/@nodes.6 //@nodeSet/@nodes.18 //@nodeSet/@nodes.35 //@nodeSet/@nodes.52"/>
+      <create xmi:type="IBeXPatternModel:IBeXCreatePattern" name="teamIsGuestAtMain" createdEdges="//@edgeSet/@edges.11"/>
       <delete xmi:type="IBeXPatternModel:IBeXDeletePattern" name="teamIsGuestAtMain"/>
     </rules>
-    <rules xmi:type="IBeXPatternModel:IBeXRule" name="teamIsGuestAtStarter" documentation="&amp;&amp; enforce collectiveLanguagePair" lhs="//@patternSet/@contextPatterns.11">
-      <rhs xmi:type="IBeXPatternModel:IBeXContextPattern" name="teamIsGuestAtStarter_rhs" localEdges="//@edgeSet/@edges.25 //@edgeSet/@edges.1 //@edgeSet/@edges.17 //@edgeSet/@edges.9" signatureNodes="//@nodeSet/@nodes.4 //@nodeSet/@nodes.16 //@nodeSet/@nodes.30 //@nodeSet/@nodes.46"/>
-      <create xmi:type="IBeXPatternModel:IBeXCreatePattern" name="teamIsGuestAtStarter" createdEdges="//@edgeSet/@edges.9"/>
+    <rules xmi:type="IBeXPatternModel:IBeXRule" name="teamIsGuestAtStarter" documentation="" lhs="//@patternSet/@contextPatterns.13">
+      <rhs xmi:type="IBeXPatternModel:IBeXContextPattern" name="teamIsGuestAtStarter_rhs" localEdges="//@edgeSet/@edges.27 //@edgeSet/@edges.1 //@edgeSet/@edges.19 //@edgeSet/@edges.10" signatureNodes="//@nodeSet/@nodes.4 //@nodeSet/@nodes.17 //@nodeSet/@nodes.34 //@nodeSet/@nodes.51"/>
+      <create xmi:type="IBeXPatternModel:IBeXCreatePattern" name="teamIsGuestAtStarter" createdEdges="//@edgeSet/@edges.10"/>
       <delete xmi:type="IBeXPatternModel:IBeXDeletePattern" name="teamIsGuestAtStarter"/>
     </rules>
   </ruleSet>
   <nodeSet xmi:type="IBeXPatternModel:IBeXNodeSet">
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="c" incomingEdges="//@edgeSet/@edges.0 //@edgeSet/@edges.8">
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="c" incomingEdges="//@edgeSet/@edges.0 //@edgeSet/@edges.9">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Course"/>
     </nodes>
     <nodes xmi:type="IBeXPatternModel:IBeXNode" name="c">
@@ -151,28 +181,31 @@
     <nodes xmi:type="IBeXPatternModel:IBeXNode" name="c">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Course"/>
     </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="c" incomingEdges="//@edgeSet/@edges.1 //@edgeSet/@edges.9">
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="c" incomingEdges="//@edgeSet/@edges.1 //@edgeSet/@edges.10">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Course"/>
     </nodes>
     <nodes xmi:type="IBeXPatternModel:IBeXNode" name="c">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Course"/>
     </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="c" incomingEdges="//@edgeSet/@edges.2 //@edgeSet/@edges.10">
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="c" incomingEdges="//@edgeSet/@edges.2 //@edgeSet/@edges.11">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Course"/>
     </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="c" incomingEdges="//@edgeSet/@edges.11">
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="c" incomingEdges="//@edgeSet/@edges.12">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Course"/>
     </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="ca" incomingEdges="//@edgeSet/@edges.3 //@edgeSet/@edges.12">
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="ca" incomingEdges="//@edgeSet/@edges.3 //@edgeSet/@edges.13">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//CriticalAllergie"/>
     </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="ca" incomingEdges="//@edgeSet/@edges.4 //@edgeSet/@edges.13">
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="ca" incomingEdges="//@edgeSet/@edges.4 //@edgeSet/@edges.14">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//CriticalAllergie"/>
     </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="ct" incomingEdges="//@edgeSet/@edges.14">
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="ct" incomingEdges="//@edgeSet/@edges.15">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Course"/>
     </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="h" incomingEdges="//@edgeSet/@edges.24" outgoingEdges="//@edgeSet/@edges.0">
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="h" incomingEdges="//@edgeSet/@edges.26" outgoingEdges="//@edgeSet/@edges.0">
+      <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
+    </nodes>
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="h" outgoingEdges="//@edgeSet/@edges.5">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
     </nodes>
     <nodes xmi:type="IBeXPatternModel:IBeXNode" name="h" outgoingEdges="//@edgeSet/@edges.3">
@@ -181,64 +214,76 @@
     <nodes xmi:type="IBeXPatternModel:IBeXNode" name="h">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
     </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="h" outgoingEdges="//@edgeSet/@edges.5">
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="h">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
     </nodes>
     <nodes xmi:type="IBeXPatternModel:IBeXNode" name="h" outgoingEdges="//@edgeSet/@edges.4">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
     </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="h" incomingEdges="//@edgeSet/@edges.25" outgoingEdges="//@edgeSet/@edges.1">
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="h" incomingEdges="//@edgeSet/@edges.27" outgoingEdges="//@edgeSet/@edges.1">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
     </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="h" incomingEdges="//@edgeSet/@edges.26" outgoingEdges="//@edgeSet/@edges.2">
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="h" incomingEdges="//@edgeSet/@edges.28" outgoingEdges="//@edgeSet/@edges.2">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
     </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="h1" outgoingEdges="//@edgeSet/@edges.6">
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="h" outgoingEdges="//@edgeSet/@edges.6">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
     </nodes>
     <nodes xmi:type="IBeXPatternModel:IBeXNode" name="h1" outgoingEdges="//@edgeSet/@edges.7">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
     </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="h2" incomingEdges="//@edgeSet/@edges.27">
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="h1" outgoingEdges="//@edgeSet/@edges.8">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
     </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="h2" incomingEdges="//@edgeSet/@edges.28">
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="h2" incomingEdges="//@edgeSet/@edges.29">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
     </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="l" incomingEdges="//@edgeSet/@edges.15 //@edgeSet/@edges.5">
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="h2" incomingEdges="//@edgeSet/@edges.30">
+      <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
+    </nodes>
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="l" incomingEdges="//@edgeSet/@edges.16 //@edgeSet/@edges.5">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Language"/>
     </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="l" incomingEdges="//@edgeSet/@edges.20 //@edgeSet/@edges.22">
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="l" incomingEdges="//@edgeSet/@edges.17 //@edgeSet/@edges.6">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Language"/>
     </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="l" incomingEdges="//@edgeSet/@edges.21 //@edgeSet/@edges.23">
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="l" incomingEdges="//@edgeSet/@edges.22 //@edgeSet/@edges.24">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Language"/>
     </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t" outgoingEdges="//@edgeSet/@edges.16 //@edgeSet/@edges.8">
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="l" incomingEdges="//@edgeSet/@edges.23 //@edgeSet/@edges.25">
+      <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Language"/>
+    </nodes>
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t" outgoingEdges="//@edgeSet/@edges.18 //@edgeSet/@edges.9">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
     </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t" outgoingEdges="//@edgeSet/@edges.12">
-      <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
-    </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t" incomingEdges="//@edgeSet/@edges.29" outgoingEdges="//@edgeSet/@edges.14">
-      <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
-    </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t" outgoingEdges="//@edgeSet/@edges.15">
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t" outgoingEdges="//@edgeSet/@edges.16">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
     </nodes>
     <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t" outgoingEdges="//@edgeSet/@edges.13">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
     </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t" outgoingEdges="//@edgeSet/@edges.17 //@edgeSet/@edges.9">
-      <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
-    </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t" outgoingEdges="//@edgeSet/@edges.18 //@edgeSet/@edges.10">
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t" incomingEdges="//@edgeSet/@edges.31" outgoingEdges="//@edgeSet/@edges.15">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
     </nodes>
     <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
     </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t" outgoingEdges="//@edgeSet/@edges.11 //@edgeSet/@edges.19">
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t" outgoingEdges="//@edgeSet/@edges.14">
+      <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
+    </nodes>
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t" outgoingEdges="//@edgeSet/@edges.19 //@edgeSet/@edges.10">
+      <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
+    </nodes>
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t" outgoingEdges="//@edgeSet/@edges.20 //@edgeSet/@edges.11">
+      <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
+    </nodes>
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t" outgoingEdges="//@edgeSet/@edges.17">
+      <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
+    </nodes>
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t">
+      <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
+    </nodes>
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t" outgoingEdges="//@edgeSet/@edges.12 //@edgeSet/@edges.21">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
     </nodes>
     <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t1">
@@ -247,13 +292,13 @@
     <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t1">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
     </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t1" outgoingEdges="//@edgeSet/@edges.20">
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t1" outgoingEdges="//@edgeSet/@edges.22">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
     </nodes>
     <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t1">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
     </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t1" outgoingEdges="//@edgeSet/@edges.21">
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t1" outgoingEdges="//@edgeSet/@edges.23">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
     </nodes>
     <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t2">
@@ -262,31 +307,31 @@
     <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t2">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
     </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t2" outgoingEdges="//@edgeSet/@edges.22">
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t2" outgoingEdges="//@edgeSet/@edges.24">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
     </nodes>
     <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t2">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
     </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t2" outgoingEdges="//@edgeSet/@edges.23">
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="t2" outgoingEdges="//@edgeSet/@edges.25">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
-    </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="w" incomingEdges="//@edgeSet/@edges.16" outgoingEdges="//@edgeSet/@edges.24">
-      <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way"/>
-    </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="w" incomingEdges="//@edgeSet/@edges.6" outgoingEdges="//@edgeSet/@edges.29">
-      <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way"/>
-    </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="w" incomingEdges="//@edgeSet/@edges.17" outgoingEdges="//@edgeSet/@edges.25">
-      <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way"/>
     </nodes>
     <nodes xmi:type="IBeXPatternModel:IBeXNode" name="w" incomingEdges="//@edgeSet/@edges.18" outgoingEdges="//@edgeSet/@edges.26">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way"/>
     </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="w" incomingEdges="//@edgeSet/@edges.7" outgoingEdges="//@edgeSet/@edges.27">
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="w" incomingEdges="//@edgeSet/@edges.7" outgoingEdges="//@edgeSet/@edges.31">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way"/>
     </nodes>
-    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="w" incomingEdges="//@edgeSet/@edges.19" outgoingEdges="//@edgeSet/@edges.28">
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="w" incomingEdges="//@edgeSet/@edges.19" outgoingEdges="//@edgeSet/@edges.27">
+      <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way"/>
+    </nodes>
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="w" incomingEdges="//@edgeSet/@edges.20" outgoingEdges="//@edgeSet/@edges.28">
+      <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way"/>
+    </nodes>
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="w" incomingEdges="//@edgeSet/@edges.8" outgoingEdges="//@edgeSet/@edges.29">
+      <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way"/>
+    </nodes>
+    <nodes xmi:type="IBeXPatternModel:IBeXNode" name="w" incomingEdges="//@edgeSet/@edges.21" outgoingEdges="//@edgeSet/@edges.30">
       <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way"/>
     </nodes>
   </nodeSet>
@@ -294,91 +339,97 @@
     <edges xmi:type="IBeXPatternModel:IBeXEdge" name="h->c" sourceNode="//@nodeSet/@nodes.11" targetNode="//@nodeSet/@nodes.0">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/hosts"/>
     </edges>
-    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="h->c" sourceNode="//@nodeSet/@nodes.16" targetNode="//@nodeSet/@nodes.4">
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="h->c" sourceNode="//@nodeSet/@nodes.17" targetNode="//@nodeSet/@nodes.4">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/hosts"/>
     </edges>
-    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="h->c" sourceNode="//@nodeSet/@nodes.17" targetNode="//@nodeSet/@nodes.6">
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="h->c" sourceNode="//@nodeSet/@nodes.18" targetNode="//@nodeSet/@nodes.6">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/hosts"/>
     </edges>
-    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="h->ca" sourceNode="//@nodeSet/@nodes.12" targetNode="//@nodeSet/@nodes.8">
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="h->ca" sourceNode="//@nodeSet/@nodes.13" targetNode="//@nodeSet/@nodes.8">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/hasCriticalAllergiesAtHome"/>
     </edges>
-    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="h->ca" sourceNode="//@nodeSet/@nodes.15" targetNode="//@nodeSet/@nodes.9">
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="h->ca" sourceNode="//@nodeSet/@nodes.16" targetNode="//@nodeSet/@nodes.9">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/hasCriticalAllergiesAtHome"/>
     </edges>
-    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="h->l" sourceNode="//@nodeSet/@nodes.14" targetNode="//@nodeSet/@nodes.22">
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="h->l" sourceNode="//@nodeSet/@nodes.12" targetNode="//@nodeSet/@nodes.24">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/speaks"/>
     </edges>
-    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="h1->w" sourceNode="//@nodeSet/@nodes.18" targetNode="//@nodeSet/@nodes.45">
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="h->l" sourceNode="//@nodeSet/@nodes.19" targetNode="//@nodeSet/@nodes.25">
+      <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/speaks"/>
+    </edges>
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="h1->w" sourceNode="//@nodeSet/@nodes.20" targetNode="//@nodeSet/@nodes.50">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/way"/>
     </edges>
-    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="h1->w" sourceNode="//@nodeSet/@nodes.19" targetNode="//@nodeSet/@nodes.48">
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="h1->w" sourceNode="//@nodeSet/@nodes.21" targetNode="//@nodeSet/@nodes.53">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/way"/>
     </edges>
-    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t->c" sourceNode="//@nodeSet/@nodes.25" targetNode="//@nodeSet/@nodes.0">
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t->c" sourceNode="//@nodeSet/@nodes.28" targetNode="//@nodeSet/@nodes.0">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/isGuestAt"/>
     </edges>
-    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t->c" sourceNode="//@nodeSet/@nodes.30" targetNode="//@nodeSet/@nodes.4">
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t->c" sourceNode="//@nodeSet/@nodes.34" targetNode="//@nodeSet/@nodes.4">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/isGuestAt"/>
     </edges>
-    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t->c" sourceNode="//@nodeSet/@nodes.31" targetNode="//@nodeSet/@nodes.6">
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t->c" sourceNode="//@nodeSet/@nodes.35" targetNode="//@nodeSet/@nodes.6">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/isGuestAt"/>
     </edges>
-    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t->c" sourceNode="//@nodeSet/@nodes.33" targetNode="//@nodeSet/@nodes.7">
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t->c" sourceNode="//@nodeSet/@nodes.38" targetNode="//@nodeSet/@nodes.7">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/hosts"/>
     </edges>
-    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t->ca" sourceNode="//@nodeSet/@nodes.26" targetNode="//@nodeSet/@nodes.8">
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t->ca" sourceNode="//@nodeSet/@nodes.30" targetNode="//@nodeSet/@nodes.8">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/isAllergicToCriticalAllergie"/>
     </edges>
-    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t->ca" sourceNode="//@nodeSet/@nodes.29" targetNode="//@nodeSet/@nodes.9">
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t->ca" sourceNode="//@nodeSet/@nodes.33" targetNode="//@nodeSet/@nodes.9">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/isAllergicToCriticalAllergie"/>
     </edges>
-    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t->ct" sourceNode="//@nodeSet/@nodes.27" targetNode="//@nodeSet/@nodes.10">
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t->ct" sourceNode="//@nodeSet/@nodes.31" targetNode="//@nodeSet/@nodes.10">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/hosts"/>
     </edges>
-    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t->l" sourceNode="//@nodeSet/@nodes.28" targetNode="//@nodeSet/@nodes.22">
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t->l" sourceNode="//@nodeSet/@nodes.29" targetNode="//@nodeSet/@nodes.24">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/speaks"/>
     </edges>
-    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t->w" sourceNode="//@nodeSet/@nodes.25" targetNode="//@nodeSet/@nodes.44">
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t->l" sourceNode="//@nodeSet/@nodes.36" targetNode="//@nodeSet/@nodes.25">
+      <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/speaks"/>
+    </edges>
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t->w" sourceNode="//@nodeSet/@nodes.28" targetNode="//@nodeSet/@nodes.49">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/way"/>
     </edges>
-    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t->w" sourceNode="//@nodeSet/@nodes.30" targetNode="//@nodeSet/@nodes.46">
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t->w" sourceNode="//@nodeSet/@nodes.34" targetNode="//@nodeSet/@nodes.51">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/way"/>
     </edges>
-    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t->w" sourceNode="//@nodeSet/@nodes.31" targetNode="//@nodeSet/@nodes.47">
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t->w" sourceNode="//@nodeSet/@nodes.35" targetNode="//@nodeSet/@nodes.52">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/way"/>
     </edges>
-    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t->w" sourceNode="//@nodeSet/@nodes.33" targetNode="//@nodeSet/@nodes.49">
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t->w" sourceNode="//@nodeSet/@nodes.38" targetNode="//@nodeSet/@nodes.54">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/way"/>
     </edges>
-    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t1->l" sourceNode="//@nodeSet/@nodes.36" targetNode="//@nodeSet/@nodes.23">
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t1->l" sourceNode="//@nodeSet/@nodes.41" targetNode="//@nodeSet/@nodes.26">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/speaks"/>
     </edges>
-    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t1->l" sourceNode="//@nodeSet/@nodes.38" targetNode="//@nodeSet/@nodes.24">
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t1->l" sourceNode="//@nodeSet/@nodes.43" targetNode="//@nodeSet/@nodes.27">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/speaks"/>
     </edges>
-    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t2->l" sourceNode="//@nodeSet/@nodes.41" targetNode="//@nodeSet/@nodes.23">
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t2->l" sourceNode="//@nodeSet/@nodes.46" targetNode="//@nodeSet/@nodes.26">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/speaks"/>
     </edges>
-    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t2->l" sourceNode="//@nodeSet/@nodes.43" targetNode="//@nodeSet/@nodes.24">
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="t2->l" sourceNode="//@nodeSet/@nodes.48" targetNode="//@nodeSet/@nodes.27">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/speaks"/>
     </edges>
-    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="w->h" sourceNode="//@nodeSet/@nodes.44" targetNode="//@nodeSet/@nodes.11">
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="w->h" sourceNode="//@nodeSet/@nodes.49" targetNode="//@nodeSet/@nodes.11">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way/destination"/>
     </edges>
-    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="w->h" sourceNode="//@nodeSet/@nodes.46" targetNode="//@nodeSet/@nodes.16">
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="w->h" sourceNode="//@nodeSet/@nodes.51" targetNode="//@nodeSet/@nodes.17">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way/destination"/>
     </edges>
-    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="w->h" sourceNode="//@nodeSet/@nodes.47" targetNode="//@nodeSet/@nodes.17">
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="w->h" sourceNode="//@nodeSet/@nodes.52" targetNode="//@nodeSet/@nodes.18">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way/destination"/>
     </edges>
-    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="w->h2" sourceNode="//@nodeSet/@nodes.48" targetNode="//@nodeSet/@nodes.20">
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="w->h2" sourceNode="//@nodeSet/@nodes.53" targetNode="//@nodeSet/@nodes.22">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way/destination"/>
     </edges>
-    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="w->h2" sourceNode="//@nodeSet/@nodes.49" targetNode="//@nodeSet/@nodes.21">
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="w->h2" sourceNode="//@nodeSet/@nodes.54" targetNode="//@nodeSet/@nodes.23">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way/destination"/>
     </edges>
-    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="w->t" sourceNode="//@nodeSet/@nodes.45" targetNode="//@nodeSet/@nodes.27">
+    <edges xmi:type="IBeXPatternModel:IBeXEdge" name="w->t" sourceNode="//@nodeSet/@nodes.50" targetNode="//@nodeSet/@nodes.31">
       <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way/destination"/>
     </edges>
   </edgeSet>

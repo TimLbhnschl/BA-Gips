@@ -18,7 +18,7 @@ import runningdinnermetamodel.Way;
 
 /**
  * The rule <code>teamIsGuestAtStarter()</code> which does the following:
- * && enforce collectiveLanguagePair
+ * If this rule is not self-explaining, you really should add some comment in the specification.
  */
 @SuppressWarnings("unused")
 public class TeamIsGuestAtStarterRule extends GraphTransformationRule<TeamIsGuestAtStarterMatch, TeamIsGuestAtStarterRule> {

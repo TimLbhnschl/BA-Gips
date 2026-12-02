@@ -57,20 +57,6 @@ public class PatternConstraint11Ontrans_HostGuest extends GipsPatternConstraint<
 	protected List<Constraint> buildAdditionalConstraints(final Trans_HostGuestMatch context) {
 		throw new UnsupportedOperationException("Constraint has no depending or substitute constraints.");
 	}
-	protected void builder_2(final List<Term> terms, final Trans_HostGuestMatch context) {
-		// Mapping Indexer
-		final GipsMapper<?> mapper = engine.getMapper("trans_HG");
-		final GlobalMappingIndexer globalIndexer = GlobalMappingIndexer.getInstance();
-		globalIndexer.createIndexer(mapper);
-		final MappingIndexer indexer = globalIndexer.getIndexer(mapper);
-		indexer.initIfNecessary(mapper, Set.of("t", "h2"));
-		indexer.getMappingsOfNodes(Set.of(context.getT(), context.getH2())).parallelStream()
-		.map(mapping -> (Trans_HGMapping) mapping)
-		.filter(elt -> elt.getT().equals(context.getT()) && elt.getH2().equals(context.getH2()))
-		.forEach(elt -> {
-			terms.add(new Term(elt, (double) (-1.0) * (1.0)));
-		});
-	}
 	protected void builder_0(final List<Term> terms, final Trans_HostGuestMatch context) {
 		// Mapping Indexer
 		final GipsMapper<?> mapper = engine.getMapper("courseStarterAssignment");
@@ -97,6 +83,20 @@ public class PatternConstraint11Ontrans_HostGuest extends GipsPatternConstraint<
 		.filter(elt -> elt.getT().equals(context.getT()) && elt.getH().equals(context.getH2()))
 		.forEach(elt -> {
 			terms.add(new Term(elt, (double) 1.0));
+		});
+	}
+	protected void builder_2(final List<Term> terms, final Trans_HostGuestMatch context) {
+		// Mapping Indexer
+		final GipsMapper<?> mapper = engine.getMapper("trans_HG");
+		final GlobalMappingIndexer globalIndexer = GlobalMappingIndexer.getInstance();
+		globalIndexer.createIndexer(mapper);
+		final MappingIndexer indexer = globalIndexer.getIndexer(mapper);
+		indexer.initIfNecessary(mapper, Set.of("t", "h2"));
+		indexer.getMappingsOfNodes(Set.of(context.getT(), context.getH2())).parallelStream()
+		.map(mapping -> (Trans_HGMapping) mapping)
+		.filter(elt -> elt.getT().equals(context.getT()) && elt.getH2().equals(context.getH2()))
+		.forEach(elt -> {
+			terms.add(new Term(elt, (double) (-1.0) * (1.0)));
 		});
 	}
 }

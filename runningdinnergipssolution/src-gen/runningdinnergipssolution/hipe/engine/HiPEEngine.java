@@ -5,22 +5,24 @@ import akka.actor.Props;
 
 import runningdinnergipssolution.hipe.engine.actor.NotificationActor;
 import runningdinnergipssolution.hipe.engine.actor.DispatchActor;
-import runningdinnergipssolution.hipe.engine.actor.junction.collectiveLanguagePair_1_junction;
-import runningdinnergipssolution.hipe.engine.actor.junction.collectiveLanguagePairGuests_7_junction;
-import runningdinnergipssolution.hipe.engine.actor.junction.collectiveLanguagePairGuests_CONDITION_t1_t2_13_junction;
-import runningdinnergipssolution.hipe.engine.actor.junction.environmentConflict_22_junction;
-import runningdinnergipssolution.hipe.engine.actor.junction.environmentConflict_CONDITION_t_h_28_junction;
-import runningdinnergipssolution.hipe.engine.actor.junction.languageClash_37_junction;
-import runningdinnergipssolution.hipe.engine.actor.junction.languageClash_34_junction;
-import runningdinnergipssolution.hipe.engine.actor.junction.teamIsGuestAtDessert_41_junction;
-import runningdinnergipssolution.hipe.engine.actor.junction.teamIsGuestAtMain_51_junction;
-import runningdinnergipssolution.hipe.engine.actor.junction.teamIsGuestAtStarter_61_junction;
-import runningdinnergipssolution.hipe.engine.actor.junction.teamPair_70_junction;
-import runningdinnergipssolution.hipe.engine.actor.junction.teamPairAtCourse_73_junction;
-import runningdinnergipssolution.hipe.engine.actor.junction.trans_GuestGuest_80_junction;
-import runningdinnergipssolution.hipe.engine.actor.junction.trans_GuestGuest_78_junction;
-import runningdinnergipssolution.hipe.engine.actor.junction.trans_GuestHost_86_junction;
-import runningdinnergipssolution.hipe.engine.actor.junction.trans_HostGuest_97_junction;
+import runningdinnergipssolution.hipe.engine.actor.junction.collectiveLanguagePairGuests_1_junction;
+import runningdinnergipssolution.hipe.engine.actor.junction.collectiveLanguagePairGuests_CONDITION_t1_t2_7_junction;
+import runningdinnergipssolution.hipe.engine.actor.junction.collectiveLanguageth_13_junction;
+import runningdinnergipssolution.hipe.engine.actor.junction.collectiveLanguageth_CONDITION_t_h_19_junction;
+import runningdinnergipssolution.hipe.engine.actor.junction.environmentConflict_28_junction;
+import runningdinnergipssolution.hipe.engine.actor.junction.environmentConflict_CONDITION_t_h_34_junction;
+import runningdinnergipssolution.hipe.engine.actor.junction.languageClash_43_junction;
+import runningdinnergipssolution.hipe.engine.actor.junction.languageClash_41_junction;
+import runningdinnergipssolution.hipe.engine.actor.junction.languageClash2_47_junction;
+import runningdinnergipssolution.hipe.engine.actor.junction.teamIsGuestAtDessert_52_junction;
+import runningdinnergipssolution.hipe.engine.actor.junction.teamIsGuestAtMain_63_junction;
+import runningdinnergipssolution.hipe.engine.actor.junction.teamIsGuestAtStarter_74_junction;
+import runningdinnergipssolution.hipe.engine.actor.junction.teamPair_83_junction;
+import runningdinnergipssolution.hipe.engine.actor.junction.teamPairAtCourse_86_junction;
+import runningdinnergipssolution.hipe.engine.actor.junction.trans_GuestGuest_93_junction;
+import runningdinnergipssolution.hipe.engine.actor.junction.trans_GuestGuest_91_junction;
+import runningdinnergipssolution.hipe.engine.actor.junction.trans_GuestHost_99_junction;
+import runningdinnergipssolution.hipe.engine.actor.junction.trans_HostGuest_110_junction;
 
 import hipe.engine.IHiPEEngine;
 import hipe.engine.message.InitGenReferenceActor;
@@ -68,12 +70,14 @@ public class HiPEEngine extends IHiPEEngine{
 	
 	@Override
 	public void createProductionNodes() {
-		classes.put("collectiveLanguagePair_production", GenericProductionActor.class);
-		productionNodes2pattern.put("collectiveLanguagePair_production", "collectiveLanguagePair");
 		classes.put("collectiveLanguagePairGuests_production", GenericProductionActor.class);
 		productionNodes2pattern.put("collectiveLanguagePairGuests_production", "collectiveLanguagePairGuests");
 		classes.put("collectiveLanguagePairGuests_CONDITION_t1_t2_production", GenericProductionActor.class);
 		productionNodes2pattern.put("collectiveLanguagePairGuests_CONDITION_t1_t2_production", "collectiveLanguagePairGuests_CONDITION_t1_t2");
+		classes.put("collectiveLanguageth_production", GenericProductionActor.class);
+		productionNodes2pattern.put("collectiveLanguageth_production", "collectiveLanguageth");
+		classes.put("collectiveLanguageth_CONDITION_t_h_production", GenericProductionActor.class);
+		productionNodes2pattern.put("collectiveLanguageth_CONDITION_t_h_production", "collectiveLanguageth_CONDITION_t_h");
 		classes.put("courseIsDessert_production", GenericProductionActor.class);
 		productionNodes2pattern.put("courseIsDessert_production", "courseIsDessert");
 		classes.put("courseIsMain_production", GenericProductionActor.class);
@@ -86,6 +90,8 @@ public class HiPEEngine extends IHiPEEngine{
 		productionNodes2pattern.put("environmentConflict_CONDITION_t_h_production", "environmentConflict_CONDITION_t_h");
 		classes.put("languageClash_production", GenericProductionActor.class);
 		productionNodes2pattern.put("languageClash_production", "languageClash");
+		classes.put("languageClash2_production", GenericProductionActor.class);
+		productionNodes2pattern.put("languageClash2_production", "languageClash2");
 		classes.put("teamIsGuestAtDessert_production", GenericProductionActor.class);
 		productionNodes2pattern.put("teamIsGuestAtDessert_production", "teamIsGuestAtDessert");
 		classes.put("teamIsGuestAtMain_production", GenericProductionActor.class);
@@ -107,32 +113,38 @@ public class HiPEEngine extends IHiPEEngine{
 	
 	@Override
 	public void createJunctionNodes() {
-		classes.put("collectiveLanguagePair_1_junction", collectiveLanguagePair_1_junction.class);
-		classes.put("collectiveLanguagePairGuests_7_junction", collectiveLanguagePairGuests_7_junction.class);
-		classes.put("collectiveLanguagePairGuests_CONDITION_t1_t2_13_junction", collectiveLanguagePairGuests_CONDITION_t1_t2_13_junction.class);
-		classes.put("environmentConflict_22_junction", environmentConflict_22_junction.class);
-		classes.put("environmentConflict_CONDITION_t_h_28_junction", environmentConflict_CONDITION_t_h_28_junction.class);
-		classes.put("languageClash_37_junction", languageClash_37_junction.class);
-		classes.put("languageClash_36_nacjunction", GenericNACJunctionActor.class);
-		classes.put("languageClash_34_junction", languageClash_34_junction.class);
-		classes.put("teamIsGuestAtDessert_43_junction", GenericJunctionActor.class);
-		classes.put("teamIsGuestAtDessert_41_junction", teamIsGuestAtDessert_41_junction.class);
-		classes.put("teamIsGuestAtDessert_40_nacjunction", GenericNACJunctionActor.class);
-		classes.put("teamIsGuestAtMain_53_junction", GenericJunctionActor.class);
-		classes.put("teamIsGuestAtMain_51_junction", teamIsGuestAtMain_51_junction.class);
-		classes.put("teamIsGuestAtMain_50_nacjunction", GenericNACJunctionActor.class);
-		classes.put("teamIsGuestAtStarter_63_junction", GenericJunctionActor.class);
-		classes.put("teamIsGuestAtStarter_61_junction", teamIsGuestAtStarter_61_junction.class);
-		classes.put("teamIsGuestAtStarter_60_nacjunction", GenericNACJunctionActor.class);
-		classes.put("teamPair_70_junction", teamPair_70_junction.class);
-		classes.put("teamPairAtCourse_75_junction", GenericJunctionActor.class);
-		classes.put("teamPairAtCourse_73_junction", teamPairAtCourse_73_junction.class);
-		classes.put("trans_GuestGuest_80_junction", trans_GuestGuest_80_junction.class);
-		classes.put("trans_GuestGuest_78_junction", trans_GuestGuest_78_junction.class);
-		classes.put("trans_GuestHost_88_junction", GenericJunctionActor.class);
-		classes.put("trans_GuestHost_86_junction", trans_GuestHost_86_junction.class);
-		classes.put("trans_HostGuest_97_junction", trans_HostGuest_97_junction.class);
-		classes.put("trans_HostGuest_95_junction", GenericJunctionActor.class);
+		classes.put("collectiveLanguagePairGuests_1_junction", collectiveLanguagePairGuests_1_junction.class);
+		classes.put("collectiveLanguagePairGuests_CONDITION_t1_t2_7_junction", collectiveLanguagePairGuests_CONDITION_t1_t2_7_junction.class);
+		classes.put("collectiveLanguageth_13_junction", collectiveLanguageth_13_junction.class);
+		classes.put("collectiveLanguageth_CONDITION_t_h_19_junction", collectiveLanguageth_CONDITION_t_h_19_junction.class);
+		classes.put("environmentConflict_28_junction", environmentConflict_28_junction.class);
+		classes.put("environmentConflict_CONDITION_t_h_34_junction", environmentConflict_CONDITION_t_h_34_junction.class);
+		classes.put("languageClash_43_junction", languageClash_43_junction.class);
+		classes.put("languageClash_41_junction", languageClash_41_junction.class);
+		classes.put("languageClash_40_nacjunction", GenericNACJunctionActor.class);
+		classes.put("languageClash2_47_junction", languageClash2_47_junction.class);
+		classes.put("languageClash2_46_nacjunction", GenericNACJunctionActor.class);
+		classes.put("teamIsGuestAtDessert_54_junction", GenericJunctionActor.class);
+		classes.put("teamIsGuestAtDessert_52_junction", teamIsGuestAtDessert_52_junction.class);
+		classes.put("teamIsGuestAtDessert_51_nacjunction", GenericNACJunctionActor.class);
+		classes.put("teamIsGuestAtDessert_50_nacjunction", GenericNACJunctionActor.class);
+		classes.put("teamIsGuestAtMain_65_junction", GenericJunctionActor.class);
+		classes.put("teamIsGuestAtMain_63_junction", teamIsGuestAtMain_63_junction.class);
+		classes.put("teamIsGuestAtMain_62_nacjunction", GenericNACJunctionActor.class);
+		classes.put("teamIsGuestAtMain_61_nacjunction", GenericNACJunctionActor.class);
+		classes.put("teamIsGuestAtStarter_76_junction", GenericJunctionActor.class);
+		classes.put("teamIsGuestAtStarter_74_junction", teamIsGuestAtStarter_74_junction.class);
+		classes.put("teamIsGuestAtStarter_73_nacjunction", GenericNACJunctionActor.class);
+		classes.put("teamIsGuestAtStarter_72_nacjunction", GenericNACJunctionActor.class);
+		classes.put("teamPair_83_junction", teamPair_83_junction.class);
+		classes.put("teamPairAtCourse_88_junction", GenericJunctionActor.class);
+		classes.put("teamPairAtCourse_86_junction", teamPairAtCourse_86_junction.class);
+		classes.put("trans_GuestGuest_93_junction", trans_GuestGuest_93_junction.class);
+		classes.put("trans_GuestGuest_91_junction", trans_GuestGuest_91_junction.class);
+		classes.put("trans_GuestHost_101_junction", GenericJunctionActor.class);
+		classes.put("trans_GuestHost_99_junction", trans_GuestHost_99_junction.class);
+		classes.put("trans_HostGuest_110_junction", trans_HostGuest_110_junction.class);
+		classes.put("trans_HostGuest_108_junction", GenericJunctionActor.class);
 	}
 	
 	@Override

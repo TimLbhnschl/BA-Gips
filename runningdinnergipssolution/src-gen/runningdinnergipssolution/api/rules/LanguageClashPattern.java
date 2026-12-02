@@ -14,7 +14,7 @@ import runningdinnergipssolution.api.RunningdinnergipssolutionAPI;
 import runningdinnermetamodel.Team;
 
 /**
- * The pattern [org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@1249ae7a (name: h), org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@40caa524 (name: t1), org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@792e0982 (name: t2)] which does the following:
+ * The pattern [org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@6000ba67 (name: h), org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@26e2d653 (name: t1), org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@7f4e072b (name: t2)] which does the following:
  * If this pattern is not self-explaining, you really should add some comment in the specification.
  */
 @SuppressWarnings("unused")

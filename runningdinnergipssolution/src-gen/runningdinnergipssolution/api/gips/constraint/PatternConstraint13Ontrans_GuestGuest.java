@@ -57,16 +57,16 @@ public class PatternConstraint13Ontrans_GuestGuest extends GipsPatternConstraint
 	protected List<Constraint> buildAdditionalConstraints(final Trans_GuestGuestMatch context) {
 		throw new UnsupportedOperationException("Constraint has no depending or substitute constraints.");
 	}
-	protected void builder_0(final List<Term> terms, final Trans_GuestGuestMatch context) {
+	protected void builder_1(final List<Term> terms, final Trans_GuestGuestMatch context) {
 		// Mapping Indexer
-		final GipsMapper<?> mapper = engine.getMapper("guestAtMain");
+		final GipsMapper<?> mapper = engine.getMapper("guestAtDessert");
 		final GlobalMappingIndexer globalIndexer = GlobalMappingIndexer.getInstance();
 		globalIndexer.createIndexer(mapper);
 		final MappingIndexer indexer = globalIndexer.getIndexer(mapper);
 		indexer.initIfNecessary(mapper, Set.of("c", "t", "h"));
-		indexer.getMappingsOfNodes(Set.of(context.getT(), context.getH1())).parallelStream()
-		.map(mapping -> (GuestAtMainMapping) mapping)
-		.filter(elt -> elt.getT().equals(context.getT()) && elt.getH().equals(context.getH1()))
+		indexer.getMappingsOfNodes(Set.of(context.getT(), context.getH2())).parallelStream()
+		.map(mapping -> (GuestAtDessertMapping) mapping)
+		.filter(elt -> elt.getT().equals(context.getT()) && elt.getH().equals(context.getH2()))
 		.forEach(elt -> {
 			terms.add(new Term(elt, (double) 1.0));
 		});
@@ -85,16 +85,16 @@ public class PatternConstraint13Ontrans_GuestGuest extends GipsPatternConstraint
 			terms.add(new Term(elt, (double) (-1.0) * (1.0)));
 		});
 	}
-	protected void builder_1(final List<Term> terms, final Trans_GuestGuestMatch context) {
+	protected void builder_0(final List<Term> terms, final Trans_GuestGuestMatch context) {
 		// Mapping Indexer
-		final GipsMapper<?> mapper = engine.getMapper("guestAtDessert");
+		final GipsMapper<?> mapper = engine.getMapper("guestAtMain");
 		final GlobalMappingIndexer globalIndexer = GlobalMappingIndexer.getInstance();
 		globalIndexer.createIndexer(mapper);
 		final MappingIndexer indexer = globalIndexer.getIndexer(mapper);
 		indexer.initIfNecessary(mapper, Set.of("c", "t", "h"));
-		indexer.getMappingsOfNodes(Set.of(context.getT(), context.getH2())).parallelStream()
-		.map(mapping -> (GuestAtDessertMapping) mapping)
-		.filter(elt -> elt.getT().equals(context.getT()) && elt.getH().equals(context.getH2()))
+		indexer.getMappingsOfNodes(Set.of(context.getT(), context.getH1())).parallelStream()
+		.map(mapping -> (GuestAtMainMapping) mapping)
+		.filter(elt -> elt.getT().equals(context.getT()) && elt.getH().equals(context.getH1()))
 		.forEach(elt -> {
 			terms.add(new Term(elt, (double) 1.0));
 		});

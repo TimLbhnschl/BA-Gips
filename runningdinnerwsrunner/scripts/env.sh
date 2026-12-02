@@ -7,7 +7,7 @@
 # @author Maximilian Kratz (maximilian.kratz@es.tu-darmstadt.de)
 #
 
-export GRB_LICENSE_FILE="/home/mkratz/gurobi.lic"
+export GRB_LICENSE_FILE="/home/tliebehenschel/gurobi.lic"
 export GUROBI_HOME="/opt/gurobi1302/linux64/"
 export LD_LIBRARY_PATH="/opt/gurobi1302/linux64/lib/"
 PATH=$PATH:/opt/gurobi1302/linux64/bin/

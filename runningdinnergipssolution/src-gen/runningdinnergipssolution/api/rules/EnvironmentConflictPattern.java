@@ -15,7 +15,7 @@ import runningdinnermetamodel.CriticalAllergie;
 import runningdinnermetamodel.Team;
 
 /**
- * The pattern [org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@1fccc04a (name: ca), org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@28ab32f (name: h), org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@425dbecf (name: t)] which does the following:
+ * The pattern [org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@5e29dfc3 (name: ca), org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@3c9fd5dd (name: h), org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@58536e86 (name: t)] which does the following:
  * Die Annahme ist das das durch andere Constraints impliziert wirdnumber of starter == number of Main == Number of Dessertconstraint {mappings.courseStarterAssignment->sum(element.value) ==mappings.courseMainAssignment->sum(element.value)&mappings.courseStarterAssignment->sum(element.value) ==mappings.courseDessertAssignment->sum(element.value)}
  */
 @SuppressWarnings("unused")

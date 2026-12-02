@@ -11,11 +11,12 @@ import org.emoflon.ibex.gt.api.GraphTransformationAPI;
 import org.emoflon.ibex.gt.api.GraphTransformationPattern;
 import org.emoflon.ibex.gt.api.GraphTransformationRule;
 import runningdinnergipssolution.api.rules.CollectiveLanguagePairGuestsPattern;
-import runningdinnergipssolution.api.rules.CollectiveLanguagePairPattern;
+import runningdinnergipssolution.api.rules.CollectiveLanguagethPattern;
 import runningdinnergipssolution.api.rules.CourseIsDessertRule;
 import runningdinnergipssolution.api.rules.CourseIsMainRule;
 import runningdinnergipssolution.api.rules.CourseIsStarterRule;
 import runningdinnergipssolution.api.rules.EnvironmentConflictPattern;
+import runningdinnergipssolution.api.rules.LanguageClash2Pattern;
 import runningdinnergipssolution.api.rules.LanguageClashPattern;
 import runningdinnergipssolution.api.rules.TeamIsGuestAtDessertRule;
 import runningdinnergipssolution.api.rules.TeamIsGuestAtMainRule;
@@ -27,7 +28,7 @@ import runningdinnergipssolution.api.rules.Trans_GuestHostPattern;
 import runningdinnergipssolution.api.rules.Trans_HostGuestPattern;
 
 /**
- * The RunningdinnergipssolutionAPI with 6 rules and 17 patterns.
+ * The RunningdinnergipssolutionAPI with 6 rules and 19 patterns.
  */
 public class RunningdinnergipssolutionAPI extends GraphTransformationAPI {
 	
@@ -100,10 +101,11 @@ public class RunningdinnergipssolutionAPI extends GraphTransformationAPI {
 		map.put("teamIsGuestAtDessert", () -> teamIsGuestAtDessert());
 		map.put("teamIsGuestAtMain", () -> teamIsGuestAtMain());
 		map.put("teamIsGuestAtStarter", () -> teamIsGuestAtStarter());
-		map.put("collectiveLanguagePair", () -> collectiveLanguagePair());
 		map.put("collectiveLanguagePairGuests", () -> collectiveLanguagePairGuests());
+		map.put("collectiveLanguageth", () -> collectiveLanguageth());
 		map.put("environmentConflict", () -> environmentConflict());
 		map.put("languageClash", () -> languageClash());
+		map.put("languageClash2", () -> languageClash2());
 		map.put("teamPair", () -> teamPair());
 		map.put("teamPairAtCourse", () -> teamPairAtCourse());
 		map.put("trans_GuestGuest", () -> trans_GuestGuest());
@@ -191,7 +193,7 @@ public class RunningdinnergipssolutionAPI extends GraphTransformationAPI {
 	}
 	/**
 	* Creates a new instance of the rule <code>teamIsGuestAtStarter()</code> which does the following:
-	* && enforce collectiveLanguagePair
+	* If this rule is not self-explaining, you really should add some comment in the specification.
 	*
 	* @return the new instance of the rule»
 	*/
@@ -201,20 +203,6 @@ public class RunningdinnergipssolutionAPI extends GraphTransformationAPI {
 			return rule;
 		} catch(Exception e) {
 			return new TeamIsGuestAtStarterRule(this, interpreter);
-		}
-	}
-	/**
-	* Creates a new instance of the pattern <code>collectiveLanguagePair()</code> which does the following:
-	* If this pattern is not self-explaining, you really should add some comment in the specification.
-	*
-	* @return the new instance of the pattern»
-	*/
-	public synchronized CollectiveLanguagePairPattern collectiveLanguagePair() {
-		try{
-			CollectiveLanguagePairPattern pattern = (CollectiveLanguagePairPattern) interpreter.getRegisteredGraphTransformationPattern("collectiveLanguagePair");
-			return pattern;
-		} catch(Exception e) {
-			return new CollectiveLanguagePairPattern(this, interpreter);
 		}
 	}
 	/**
@@ -229,6 +217,20 @@ public class RunningdinnergipssolutionAPI extends GraphTransformationAPI {
 			return pattern;
 		} catch(Exception e) {
 			return new CollectiveLanguagePairGuestsPattern(this, interpreter);
+		}
+	}
+	/**
+	* Creates a new instance of the pattern <code>collectiveLanguageth()</code> which does the following:
+	* pattern collectiveLanguagePair {t:Team{-speaks -> l}h:Team{-speaks -> l}l : Language}
+	*
+	* @return the new instance of the pattern»
+	*/
+	public synchronized CollectiveLanguagethPattern collectiveLanguageth() {
+		try{
+			CollectiveLanguagethPattern pattern = (CollectiveLanguagethPattern) interpreter.getRegisteredGraphTransformationPattern("collectiveLanguageth");
+			return pattern;
+		} catch(Exception e) {
+			return new CollectiveLanguagethPattern(this, interpreter);
 		}
 	}
 	/**
@@ -257,6 +259,20 @@ public class RunningdinnergipssolutionAPI extends GraphTransformationAPI {
 			return pattern;
 		} catch(Exception e) {
 			return new LanguageClashPattern(this, interpreter);
+		}
+	}
+	/**
+	* Creates a new instance of the pattern <code>languageClash2()</code> which does the following:
+	* If this pattern is not self-explaining, you really should add some comment in the specification.
+	*
+	* @return the new instance of the pattern»
+	*/
+	public synchronized LanguageClash2Pattern languageClash2() {
+		try{
+			LanguageClash2Pattern pattern = (LanguageClash2Pattern) interpreter.getRegisteredGraphTransformationPattern("languageClash2");
+			return pattern;
+		} catch(Exception e) {
+			return new LanguageClash2Pattern(this, interpreter);
 		}
 	}
 	/**

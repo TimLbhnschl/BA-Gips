@@ -16,7 +16,7 @@ import runningdinnermetamodel.Team;
 import runningdinnermetamodel.Way;
 
 /**
- * The pattern [org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@543506a9 (name: c), org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@61620664 (name: h2), org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@1a50cf10 (name: t), org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@53844e1 (name: w)] which does the following:
+ * The pattern [org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@64cf1ec8 (name: c), org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@20d135a5 (name: h2), org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@4b8e4018 (name: t), org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@197f8add (name: w)] which does the following:
  * : Host bei Starter (t) -> Gast bei h2 (Reise von eigener Küche t zu Host h2)
  */
 @SuppressWarnings("unused")

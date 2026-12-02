@@ -71,20 +71,6 @@ public class PatternConstraint15Ontrans_GuestHost extends GipsPatternConstraint<
 			terms.add(new Term(elt, (double) 1.0));
 		});
 	}
-	protected void builder_2(final List<Term> terms, final Trans_GuestHostMatch context) {
-		// Mapping Indexer
-		final GipsMapper<?> mapper = engine.getMapper("trans_GH");
-		final GlobalMappingIndexer globalIndexer = GlobalMappingIndexer.getInstance();
-		globalIndexer.createIndexer(mapper);
-		final MappingIndexer indexer = globalIndexer.getIndexer(mapper);
-		indexer.initIfNecessary(mapper, Set.of("t", "h1"));
-		indexer.getMappingsOfNodes(Set.of(context.getT(), context.getH1())).parallelStream()
-		.map(mapping -> (Trans_GHMapping) mapping)
-		.filter(elt -> elt.getT().equals(context.getT()) && elt.getH1().equals(context.getH1()))
-		.forEach(elt -> {
-			terms.add(new Term(elt, (double) (-1.0) * (1.0)));
-		});
-	}
 	protected void builder_0(final List<Term> terms, final Trans_GuestHostMatch context) {
 		// Mapping Indexer
 		final GipsMapper<?> mapper = engine.getMapper("guestAtMain");
@@ -97,6 +83,20 @@ public class PatternConstraint15Ontrans_GuestHost extends GipsPatternConstraint<
 		.filter(elt -> elt.getT().equals(context.getT()) && elt.getH().equals(context.getH1()))
 		.forEach(elt -> {
 			terms.add(new Term(elt, (double) 1.0));
+		});
+	}
+	protected void builder_2(final List<Term> terms, final Trans_GuestHostMatch context) {
+		// Mapping Indexer
+		final GipsMapper<?> mapper = engine.getMapper("trans_GH");
+		final GlobalMappingIndexer globalIndexer = GlobalMappingIndexer.getInstance();
+		globalIndexer.createIndexer(mapper);
+		final MappingIndexer indexer = globalIndexer.getIndexer(mapper);
+		indexer.initIfNecessary(mapper, Set.of("t", "h1"));
+		indexer.getMappingsOfNodes(Set.of(context.getT(), context.getH1())).parallelStream()
+		.map(mapping -> (Trans_GHMapping) mapping)
+		.filter(elt -> elt.getT().equals(context.getT()) && elt.getH1().equals(context.getH1()))
+		.forEach(elt -> {
+			terms.add(new Term(elt, (double) (-1.0) * (1.0)));
 		});
 	}
 }

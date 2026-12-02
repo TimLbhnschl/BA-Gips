@@ -53,22 +53,22 @@ public class TypeConstraint7OnTeam extends GipsTypeConstraint<Runningdinnergipss
 	protected List<Constraint> buildAdditionalConstraints(final Team context) {
 		throw new UnsupportedOperationException("Constraint has no depending or substitute constraints.");
 	}
-	protected void builder_1(final List<Term> terms, final Team context) {
-		engine.getMapper("guestAtDessert").getMappings()
-			.values()
-			.parallelStream()
-			.map(mapping -> (GuestAtDessertMapping) mapping)
-		.filter(elt -> elt.getT().equals(context))
-		.forEach(elt -> {
-			terms.add(new Term(elt, (double) 1.0));
-		});
-	}
 	protected void builder_0(final List<Term> terms, final Team context) {
 		engine.getMapper("courseDessertAssignment").getMappings()
 			.values()
 			.parallelStream()
 			.map(mapping -> (CourseDessertAssignmentMapping) mapping)
 		.filter(elt -> elt.getC().equals(context.getHosts()))
+		.forEach(elt -> {
+			terms.add(new Term(elt, (double) 1.0));
+		});
+	}
+	protected void builder_1(final List<Term> terms, final Team context) {
+		engine.getMapper("guestAtDessert").getMappings()
+			.values()
+			.parallelStream()
+			.map(mapping -> (GuestAtDessertMapping) mapping)
+		.filter(elt -> elt.getT().equals(context))
 		.forEach(elt -> {
 			terms.add(new Term(elt, (double) 1.0));
 		});

@@ -6,6 +6,7 @@ package runningdinnergipssolution.api.gips.objective;
 import runningdinnergipssolution.api.gips.objective.AgeDifference;
 import org.emoflon.gips.core.milp.model.LinearFunction;
 import org.emoflon.gips.core.GipsEngine;
+import runningdinnermetamodel.Root;
 import org.emoflon.gips.intermediate.GipsIntermediate.Objective;
 import runningdinnergipssolution.api.gips.objective.TotalDistance;
 import org.emoflon.gips.core.milp.model.Term;
@@ -19,8 +20,8 @@ import org.emoflon.gips.core.milp.model.NestedLinearFunction;
 
 public class RunningdinnergipssolutionGipsObjective extends GipsObjective<RunningdinnergipssolutionGipsAPI>{
 	
-	protected TotalDistance totalDistance;
 	protected AgeDifference ageDifference;
+	protected TotalDistance totalDistance;
 	
 	public RunningdinnergipssolutionGipsObjective(final RunningdinnergipssolutionGipsAPI engine, final Objective objective) {
 		super(engine, objective);
@@ -28,16 +29,22 @@ public class RunningdinnergipssolutionGipsObjective extends GipsObjective<Runnin
 	
 	@Override
 	protected void initLocalObjectives() {
-		totalDistance = (TotalDistance) engine.getLinearFunctions().get("totalDistance");
 		ageDifference = (AgeDifference) engine.getLinearFunctions().get("ageDifference");
+		totalDistance = (TotalDistance) engine.getLinearFunctions().get("totalDistance");
 	}
 	
 	@Override
 	protected void buildTerms() {
 	
-		weightedFunctions.add(new WeightedLinearFunction(ageDifference.getLinearFunctionFunction(), 1.0));
-		weightedFunctions.add(new WeightedLinearFunction(totalDistance.getLinearFunctionFunction(), 1.0));
+		weightedFunctions.add(new WeightedLinearFunction(ageDifference.getLinearFunctionFunction(), builder_0()));
+		weightedFunctions.add(new WeightedLinearFunction(totalDistance.getLinearFunctionFunction(), builder_1()));
 	}
 	
 	
+	protected double builder_0() {
+		return (1.0) * (Math.pow(indexer.getObjectsOfType("Root").parallelStream().map(type -> (Root) type).map(elt -> (double)(elt.getAvgAgeDifference())).reduce(0.0, (sum, elt) -> sum + elt), -1.0));
+	}
+	protected double builder_1() {
+		return (1.0) * (Math.pow(indexer.getObjectsOfType("Root").parallelStream().map(type -> (Root) type).map(elt -> (double)(elt.getAvgDistance())).reduce(0.0, (sum, elt) -> sum + elt), -1.0));
+	}
 }

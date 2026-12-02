@@ -1,0 +1,10 @@
+Name;Age;Language;EatingHabit;Environment;EnvironmentalAllergies;FoodAllergies
+Team01;25;german;vegan;;;Nuesse
+Team02;25;german;vegetarian;;;Laktose
+Team03;25;german;vegan;;;Gluten
+Team04;25;german;vegetarian;;;Soja
+Team05;25;german;vegan;;;Erdnuesse
+Team06;25;german;vegetarian;;;Fisch
+Team07;25;german;vegan;;;Sellerie
+Team08;25;german;vegetarian;;;Ei
+Team09;25;german;vegan;;;Senf

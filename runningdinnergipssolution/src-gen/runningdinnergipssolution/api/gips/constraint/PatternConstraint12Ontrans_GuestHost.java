@@ -57,20 +57,6 @@ public class PatternConstraint12Ontrans_GuestHost extends GipsPatternConstraint<
 	protected List<Constraint> buildAdditionalConstraints(final Trans_GuestHostMatch context) {
 		throw new UnsupportedOperationException("Constraint has no depending or substitute constraints.");
 	}
-	protected void builder_1(final List<Term> terms, final Trans_GuestHostMatch context) {
-		// Mapping Indexer
-		final GipsMapper<?> mapper = engine.getMapper("courseMainAssignment");
-		final GlobalMappingIndexer globalIndexer = GlobalMappingIndexer.getInstance();
-		globalIndexer.createIndexer(mapper);
-		final MappingIndexer indexer = globalIndexer.getIndexer(mapper);
-		indexer.initIfNecessary(mapper, Set.of("c"));
-		indexer.getMappingsOfNodes(Set.of(context.getCt())).parallelStream()
-		.map(mapping -> (CourseMainAssignmentMapping) mapping)
-		.filter(elt -> elt.getC().equals(context.getCt()))
-		.forEach(elt -> {
-			terms.add(new Term(elt, (double) 1.0));
-		});
-	}
 	protected void builder_0(final List<Term> terms, final Trans_GuestHostMatch context) {
 		// Mapping Indexer
 		final GipsMapper<?> mapper = engine.getMapper("guestAtStarter");
@@ -81,6 +67,20 @@ public class PatternConstraint12Ontrans_GuestHost extends GipsPatternConstraint<
 		indexer.getMappingsOfNodes(Set.of(context.getT(), context.getH1())).parallelStream()
 		.map(mapping -> (GuestAtStarterMapping) mapping)
 		.filter(elt -> elt.getT().equals(context.getT()) && elt.getH().equals(context.getH1()))
+		.forEach(elt -> {
+			terms.add(new Term(elt, (double) 1.0));
+		});
+	}
+	protected void builder_1(final List<Term> terms, final Trans_GuestHostMatch context) {
+		// Mapping Indexer
+		final GipsMapper<?> mapper = engine.getMapper("courseMainAssignment");
+		final GlobalMappingIndexer globalIndexer = GlobalMappingIndexer.getInstance();
+		globalIndexer.createIndexer(mapper);
+		final MappingIndexer indexer = globalIndexer.getIndexer(mapper);
+		indexer.initIfNecessary(mapper, Set.of("c"));
+		indexer.getMappingsOfNodes(Set.of(context.getCt())).parallelStream()
+		.map(mapping -> (CourseMainAssignmentMapping) mapping)
+		.filter(elt -> elt.getC().equals(context.getCt()))
 		.forEach(elt -> {
 			terms.add(new Term(elt, (double) 1.0));
 		});

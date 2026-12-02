@@ -14,7 +14,7 @@ import runningdinnergipssolution.api.RunningdinnergipssolutionAPI;
 import runningdinnermetamodel.Team;
 
 /**
- * The pattern [org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@26ef56e5 (name: t1), org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@6a7190f6 (name: t2)] which does the following:
+ * The pattern [org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@41742c65 (name: t1), org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@2a9ceecf (name: t2)] which does the following:
  * 1. Alle eindeutigen Team-Paare definieren (ohne Symmetrie/Selbsttreffen)
  */
 @SuppressWarnings("unused")

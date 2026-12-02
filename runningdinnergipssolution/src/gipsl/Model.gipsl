@@ -85,7 +85,16 @@ pattern environmentConflict {
 	ca:CriticalAllergie
 }
 
-pattern collectiveLanguagePair {
+//pattern collectiveLanguagePair {
+//	t:Team{
+//		-speaks -> l
+//	}
+//	h:Team{
+//		-speaks -> l
+//	}
+//	l : Language
+//}
+pattern collectiveLanguageth {
 	t:Team{
 		-speaks -> l
 	}
@@ -95,7 +104,15 @@ pattern collectiveLanguagePair {
 	l : Language
 }
 
-condition noConflict = forbid environmentConflict //&& enforce collectiveLanguagePair
+condition noCommonLanguageth = forbid collectiveLanguageth
+
+pattern languageClash2 {
+	t:Team
+	h:Team
+	# t.name < h.name
+}when noCommonLanguageth
+
+condition noConflict = forbid environmentConflict && forbid languageClash2
 
 rule teamIsGuestAtStarter {
 	t : Team {
@@ -169,14 +186,14 @@ pattern collectiveLanguagePairGuests {
 	l : Language
 }
 
-condition noCommonLanguage = forbid collectiveLanguagePairGuests
+condition noCommonLanguageGuests = forbid collectiveLanguagePairGuests
 
 pattern languageClash {
 	t1:Team
 	t2:Team
 	h:Team
 	# t1.name < t2.name
-}when noCommonLanguage
+}when noCommonLanguageGuests
 
 constraint with languageClash {
 	  mappings.guestAtStarter->filter(element.nodes.t == context.nodes.t1 & element.nodes.h == context.nodes.h)->sum(element.value)
@@ -783,7 +800,7 @@ function totalDistancefalse with Team {
 }
 
 objective : min {
-	functions.ageDifference
-	+ functions.totalDistance 
+	functions.ageDifference / types.Root->sum(element.avgAgeDifference)//types.Team->sum(1)
+	+ functions.totalDistance / types.Root->sum(element.avgDistance)//(types.Team->sum(3))
 	//functions.totalDistancefalse
 }

@@ -16,6 +16,8 @@
         eType="#//CriticalAllergie" containment="true"/>
     <eStructuralFeatures xsi:type="ecore:EReference" name="Languages" upperBound="-1"
         eType="#//Language" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="avgDistance" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDouble"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="avgAgeDifference" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDouble"/>
   </eClassifiers>
   <eClassifiers xsi:type="ecore:EClass" name="Team">
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>

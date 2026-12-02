@@ -60,6 +60,20 @@ public class PatternConstraint1OnlanguageClash extends GipsPatternConstraint<Run
 	protected List<Constraint> buildAdditionalConstraints(final LanguageClashMatch context) {
 		throw new UnsupportedOperationException("Constraint has no depending or substitute constraints.");
 	}
+	protected void builder_0(final List<Term> terms, final LanguageClashMatch context) {
+		// Mapping Indexer
+		final GipsMapper<?> mapper = engine.getMapper("guestAtStarter");
+		final GlobalMappingIndexer globalIndexer = GlobalMappingIndexer.getInstance();
+		globalIndexer.createIndexer(mapper);
+		final MappingIndexer indexer = globalIndexer.getIndexer(mapper);
+		indexer.initIfNecessary(mapper, Set.of("c", "t", "h"));
+		indexer.getMappingsOfNodes(Set.of(context.getT1(), context.getH())).parallelStream()
+		.map(mapping -> (GuestAtStarterMapping) mapping)
+		.filter(elt -> elt.getT().equals(context.getT1()) && elt.getH().equals(context.getH()))
+		.forEach(elt -> {
+			terms.add(new Term(elt, (double) 1.0));
+		});
+	}
 	protected void builder_4(final List<Term> terms, final LanguageClashMatch context) {
 		// Mapping Indexer
 		final GipsMapper<?> mapper = engine.getMapper("guestAtMain");
@@ -74,29 +88,15 @@ public class PatternConstraint1OnlanguageClash extends GipsPatternConstraint<Run
 			terms.add(new Term(elt, (double) 1.0));
 		});
 	}
-	protected void builder_5(final List<Term> terms, final LanguageClashMatch context) {
+	protected void builder_1(final List<Term> terms, final LanguageClashMatch context) {
 		// Mapping Indexer
-		final GipsMapper<?> mapper = engine.getMapper("guestAtDessert");
-		final GlobalMappingIndexer globalIndexer = GlobalMappingIndexer.getInstance();
-		globalIndexer.createIndexer(mapper);
-		final MappingIndexer indexer = globalIndexer.getIndexer(mapper);
-		indexer.initIfNecessary(mapper, Set.of("c", "t", "h"));
-		indexer.getMappingsOfNodes(Set.of(context.getT2(), context.getH())).parallelStream()
-		.map(mapping -> (GuestAtDessertMapping) mapping)
-		.filter(elt -> elt.getT().equals(context.getT2()) && elt.getH().equals(context.getH()))
-		.forEach(elt -> {
-			terms.add(new Term(elt, (double) 1.0));
-		});
-	}
-	protected void builder_0(final List<Term> terms, final LanguageClashMatch context) {
-		// Mapping Indexer
-		final GipsMapper<?> mapper = engine.getMapper("guestAtStarter");
+		final GipsMapper<?> mapper = engine.getMapper("guestAtMain");
 		final GlobalMappingIndexer globalIndexer = GlobalMappingIndexer.getInstance();
 		globalIndexer.createIndexer(mapper);
 		final MappingIndexer indexer = globalIndexer.getIndexer(mapper);
 		indexer.initIfNecessary(mapper, Set.of("c", "t", "h"));
 		indexer.getMappingsOfNodes(Set.of(context.getT1(), context.getH())).parallelStream()
-		.map(mapping -> (GuestAtStarterMapping) mapping)
+		.map(mapping -> (GuestAtMainMapping) mapping)
 		.filter(elt -> elt.getT().equals(context.getT1()) && elt.getH().equals(context.getH()))
 		.forEach(elt -> {
 			terms.add(new Term(elt, (double) 1.0));
@@ -130,16 +130,16 @@ public class PatternConstraint1OnlanguageClash extends GipsPatternConstraint<Run
 			terms.add(new Term(elt, (double) 1.0));
 		});
 	}
-	protected void builder_1(final List<Term> terms, final LanguageClashMatch context) {
+	protected void builder_5(final List<Term> terms, final LanguageClashMatch context) {
 		// Mapping Indexer
-		final GipsMapper<?> mapper = engine.getMapper("guestAtMain");
+		final GipsMapper<?> mapper = engine.getMapper("guestAtDessert");
 		final GlobalMappingIndexer globalIndexer = GlobalMappingIndexer.getInstance();
 		globalIndexer.createIndexer(mapper);
 		final MappingIndexer indexer = globalIndexer.getIndexer(mapper);
 		indexer.initIfNecessary(mapper, Set.of("c", "t", "h"));
-		indexer.getMappingsOfNodes(Set.of(context.getT1(), context.getH())).parallelStream()
-		.map(mapping -> (GuestAtMainMapping) mapping)
-		.filter(elt -> elt.getT().equals(context.getT1()) && elt.getH().equals(context.getH()))
+		indexer.getMappingsOfNodes(Set.of(context.getT2(), context.getH())).parallelStream()
+		.map(mapping -> (GuestAtDessertMapping) mapping)
+		.filter(elt -> elt.getT().equals(context.getT2()) && elt.getH().equals(context.getH()))
 		.forEach(elt -> {
 			terms.add(new Term(elt, (double) 1.0));
 		});

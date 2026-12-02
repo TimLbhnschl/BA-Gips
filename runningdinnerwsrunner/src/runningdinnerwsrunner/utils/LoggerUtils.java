@@ -6,24 +6,23 @@ import java.util.logging.Formatter;
 import java.util.logging.LogRecord;
 import java.util.logging.Logger;
 
-public class LoggerUtils {
+public final class LoggerUtils {
+
+	private LoggerUtils() {
+	}
 
 	public static void configureLogging(final Logger logger) {
-		Objects.requireNonNull(logger);
-
-		// Configure logging
+		Objects.requireNonNull(logger, "Logger must not be null.");
 		logger.setUseParentHandlers(false);
-		final ConsoleHandler handler = new ConsoleHandler();
-		handler.setFormatter(new Formatter() {
-			@Override
-			public String format(final LogRecord record) {
-				Objects.requireNonNull(record, "Given log entry was null.");
-				return record.getMessage() + System.lineSeparator();
-			}
-		});
 		if (logger.getHandlers().length == 0) {
+			final ConsoleHandler handler = new ConsoleHandler();
+			handler.setFormatter(new Formatter() {
+				@Override
+				public String format(final LogRecord record) {
+					return record.getMessage() + System.lineSeparator();
+				}
+			});
 			logger.addHandler(handler);
 		}
 	}
-
 }

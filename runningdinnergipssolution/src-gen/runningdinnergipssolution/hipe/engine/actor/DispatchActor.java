@@ -63,27 +63,10 @@ public class DispatchActor extends AbstractActor {
 	}
 	
 	private void initializeAdd() {
-		type2addConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getCriticalAllergie(), obj -> {
-			runningdinnermetamodel.CriticalAllergie _criticalallergie = (runningdinnermetamodel.CriticalAllergie) obj;
-			incUtil.newMessage();
-			name2actor.get("CriticalAllergie_object").tell(new ObjectAdded<runningdinnermetamodel.CriticalAllergie>(incUtil, _criticalallergie), getSelf());
-		});
 		type2addConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getWay(), obj -> {
 			runningdinnermetamodel.Way _way = (runningdinnermetamodel.Way) obj;
 			incUtil.newMessage();
 			name2actor.get("Way_object").tell(new ObjectAdded<runningdinnermetamodel.Way>(incUtil, _way), getSelf());
-		});
-		type2addConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getCourse(), obj -> {
-			runningdinnermetamodel.Course _course = (runningdinnermetamodel.Course) obj;
-			incUtil.newMessage();
-			name2actor.get("Course_object_SP0").tell(new ObjectAdded<runningdinnermetamodel.Course>(incUtil, _course), getSelf());
-			incUtil.newMessage();
-			name2actor.get("Course_object_SP1").tell(new ObjectAdded<runningdinnermetamodel.Course>(incUtil, _course), getSelf());
-		});
-		type2addConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getLanguage(), obj -> {
-			runningdinnermetamodel.Language _language = (runningdinnermetamodel.Language) obj;
-			incUtil.newMessage();
-			name2actor.get("Language_object").tell(new ObjectAdded<runningdinnermetamodel.Language>(incUtil, _language), getSelf());
 		});
 		type2addConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getTeam(), obj -> {
 			runningdinnermetamodel.Team _team = (runningdinnermetamodel.Team) obj;
@@ -96,14 +79,27 @@ public class DispatchActor extends AbstractActor {
 			incUtil.newMessage();
 			name2actor.get("Team_object_SP3").tell(new ObjectAdded<runningdinnermetamodel.Team>(incUtil, _team), getSelf());
 		});
+		type2addConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getCourse(), obj -> {
+			runningdinnermetamodel.Course _course = (runningdinnermetamodel.Course) obj;
+			incUtil.newMessage();
+			name2actor.get("Course_object_SP0").tell(new ObjectAdded<runningdinnermetamodel.Course>(incUtil, _course), getSelf());
+			incUtil.newMessage();
+			name2actor.get("Course_object_SP1").tell(new ObjectAdded<runningdinnermetamodel.Course>(incUtil, _course), getSelf());
+		});
+		type2addConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getCriticalAllergie(), obj -> {
+			runningdinnermetamodel.CriticalAllergie _criticalallergie = (runningdinnermetamodel.CriticalAllergie) obj;
+			incUtil.newMessage();
+			name2actor.get("CriticalAllergie_object").tell(new ObjectAdded<runningdinnermetamodel.CriticalAllergie>(incUtil, _criticalallergie), getSelf());
+		});
+		type2addConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getLanguage(), obj -> {
+			runningdinnermetamodel.Language _language = (runningdinnermetamodel.Language) obj;
+			incUtil.newMessage();
+			name2actor.get("Language_object").tell(new ObjectAdded<runningdinnermetamodel.Language>(incUtil, _language), getSelf());
+		});
 	}
 	
 	private void initializeSet() {
 		feature2setConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getTeam_Name(), notification -> {
-			if(notification.getNotifier() instanceof runningdinnermetamodel.Team) {
-				incUtil.newMessage();
-				name2actor.get("Team_object_SP3").tell(new AttributeChanged<runningdinnermetamodel.Team>(incUtil, (runningdinnermetamodel.Team) notification.getNotifier(), notification.getOldValue()), getSelf());
-			}
 			if(notification.getNotifier() instanceof runningdinnermetamodel.Team) {
 				incUtil.newMessage();
 				name2actor.get("Team_object_SP0").tell(new AttributeChanged<runningdinnermetamodel.Team>(incUtil, (runningdinnermetamodel.Team) notification.getNotifier(), notification.getOldValue()), getSelf());
@@ -116,61 +112,65 @@ public class DispatchActor extends AbstractActor {
 				incUtil.newMessage();
 				name2actor.get("Team_object_SP2").tell(new AttributeChanged<runningdinnermetamodel.Team>(incUtil, (runningdinnermetamodel.Team) notification.getNotifier(), notification.getOldValue()), getSelf());
 			}
+			if(notification.getNotifier() instanceof runningdinnermetamodel.Team) {
+				incUtil.newMessage();
+				name2actor.get("Team_object_SP3").tell(new AttributeChanged<runningdinnermetamodel.Team>(incUtil, (runningdinnermetamodel.Team) notification.getNotifier(), notification.getOldValue()), getSelf());
+			}
 		});
 		
 	}
 	
 	private void initializeAddEdge() {
-		feature2addEdgeConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getTeam_Hosts(), notification -> {
+		feature2addEdgeConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getTeam_Way(), notification -> {
 			incUtil.newMessage();
-			name2actor.get("Team_hosts_0_reference").tell(new ReferenceAdded<runningdinnermetamodel.Team, runningdinnermetamodel.Course>(incUtil,(runningdinnermetamodel.Team) notification.getNotifier(), (runningdinnermetamodel.Course) notification.getNewValue(), "runningdinnermetamodel.Team_hosts_Course"), getSelf());
+			name2actor.get("Team_way_0_reference").tell(new ReferenceAdded<runningdinnermetamodel.Team, runningdinnermetamodel.Way>(incUtil,(runningdinnermetamodel.Team) notification.getNotifier(), (runningdinnermetamodel.Way) notification.getNewValue(), "runningdinnermetamodel.Team_way_Way"), getSelf());
 		});
 		feature2addEdgeConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getTeam_HasCriticalAllergiesAtHome(), notification -> {
 			incUtil.newMessage();
 			name2actor.get("Team_hasCriticalAllergiesAtHome_0_reference").tell(new ReferenceAdded<runningdinnermetamodel.Team, runningdinnermetamodel.CriticalAllergie>(incUtil,(runningdinnermetamodel.Team) notification.getNotifier(), (runningdinnermetamodel.CriticalAllergie) notification.getNewValue(), "runningdinnermetamodel.Team_hasCriticalAllergiesAtHome_CriticalAllergie"), getSelf());
 		});
-		feature2addEdgeConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getTeam_Speaks(), notification -> {
-			incUtil.newMessage();
-			name2actor.get("Team_speaks_0_reference").tell(new ReferenceAdded<runningdinnermetamodel.Team, runningdinnermetamodel.Language>(incUtil,(runningdinnermetamodel.Team) notification.getNotifier(), (runningdinnermetamodel.Language) notification.getNewValue(), "runningdinnermetamodel.Team_speaks_Language"), getSelf());
-		});
 		feature2addEdgeConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getWay_Destination(), notification -> {
 			incUtil.newMessage();
 			name2actor.get("Way_destination_0_reference").tell(new ReferenceAdded<runningdinnermetamodel.Way, runningdinnermetamodel.Team>(incUtil,(runningdinnermetamodel.Way) notification.getNotifier(), (runningdinnermetamodel.Team) notification.getNewValue(), "runningdinnermetamodel.Way_destination_Team"), getSelf());
 		});
-		feature2addEdgeConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getTeam_Way(), notification -> {
+		feature2addEdgeConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getTeam_Speaks(), notification -> {
 			incUtil.newMessage();
-			name2actor.get("Team_way_0_reference").tell(new ReferenceAdded<runningdinnermetamodel.Team, runningdinnermetamodel.Way>(incUtil,(runningdinnermetamodel.Team) notification.getNotifier(), (runningdinnermetamodel.Way) notification.getNewValue(), "runningdinnermetamodel.Team_way_Way"), getSelf());
+			name2actor.get("Team_speaks_0_reference").tell(new ReferenceAdded<runningdinnermetamodel.Team, runningdinnermetamodel.Language>(incUtil,(runningdinnermetamodel.Team) notification.getNotifier(), (runningdinnermetamodel.Language) notification.getNewValue(), "runningdinnermetamodel.Team_speaks_Language"), getSelf());
 		});
 		feature2addEdgeConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getTeam_IsAllergicToCriticalAllergie(), notification -> {
 			incUtil.newMessage();
 			name2actor.get("Team_isAllergicToCriticalAllergie_0_reference").tell(new ReferenceAdded<runningdinnermetamodel.Team, runningdinnermetamodel.CriticalAllergie>(incUtil,(runningdinnermetamodel.Team) notification.getNotifier(), (runningdinnermetamodel.CriticalAllergie) notification.getNewValue(), "runningdinnermetamodel.Team_isAllergicToCriticalAllergie_CriticalAllergie"), getSelf());
 		});
+		feature2addEdgeConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getTeam_Hosts(), notification -> {
+			incUtil.newMessage();
+			name2actor.get("Team_hosts_0_reference").tell(new ReferenceAdded<runningdinnermetamodel.Team, runningdinnermetamodel.Course>(incUtil,(runningdinnermetamodel.Team) notification.getNotifier(), (runningdinnermetamodel.Course) notification.getNewValue(), "runningdinnermetamodel.Team_hosts_Course"), getSelf());
+		});
 	}
 	
 	private void initializeRemoveEdge() {
-		feature2removeEdgeConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getTeam_Hosts(), notification -> {
+		feature2removeEdgeConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getTeam_Way(), notification -> {
 			incUtil.newMessage();
-			name2actor.get("Team_hosts_0_reference").tell(new ReferenceDeleted<runningdinnermetamodel.Team, runningdinnermetamodel.Course>(incUtil, (runningdinnermetamodel.Team) notification.getNotifier(), (runningdinnermetamodel.Course) notification.getOldValue(), "runningdinnermetamodel.Team_hosts_Course"), getSelf());
+			name2actor.get("Team_way_0_reference").tell(new ReferenceDeleted<runningdinnermetamodel.Team, runningdinnermetamodel.Way>(incUtil, (runningdinnermetamodel.Team) notification.getNotifier(), (runningdinnermetamodel.Way) notification.getOldValue(), "runningdinnermetamodel.Team_way_Way"), getSelf());
 		});
 		feature2removeEdgeConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getTeam_HasCriticalAllergiesAtHome(), notification -> {
 			incUtil.newMessage();
 			name2actor.get("Team_hasCriticalAllergiesAtHome_0_reference").tell(new ReferenceDeleted<runningdinnermetamodel.Team, runningdinnermetamodel.CriticalAllergie>(incUtil, (runningdinnermetamodel.Team) notification.getNotifier(), (runningdinnermetamodel.CriticalAllergie) notification.getOldValue(), "runningdinnermetamodel.Team_hasCriticalAllergiesAtHome_CriticalAllergie"), getSelf());
 		});
-		feature2removeEdgeConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getTeam_Speaks(), notification -> {
-			incUtil.newMessage();
-			name2actor.get("Team_speaks_0_reference").tell(new ReferenceDeleted<runningdinnermetamodel.Team, runningdinnermetamodel.Language>(incUtil, (runningdinnermetamodel.Team) notification.getNotifier(), (runningdinnermetamodel.Language) notification.getOldValue(), "runningdinnermetamodel.Team_speaks_Language"), getSelf());
-		});
 		feature2removeEdgeConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getWay_Destination(), notification -> {
 			incUtil.newMessage();
 			name2actor.get("Way_destination_0_reference").tell(new ReferenceDeleted<runningdinnermetamodel.Way, runningdinnermetamodel.Team>(incUtil, (runningdinnermetamodel.Way) notification.getNotifier(), (runningdinnermetamodel.Team) notification.getOldValue(), "runningdinnermetamodel.Way_destination_Team"), getSelf());
 		});
-		feature2removeEdgeConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getTeam_Way(), notification -> {
+		feature2removeEdgeConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getTeam_Speaks(), notification -> {
 			incUtil.newMessage();
-			name2actor.get("Team_way_0_reference").tell(new ReferenceDeleted<runningdinnermetamodel.Team, runningdinnermetamodel.Way>(incUtil, (runningdinnermetamodel.Team) notification.getNotifier(), (runningdinnermetamodel.Way) notification.getOldValue(), "runningdinnermetamodel.Team_way_Way"), getSelf());
+			name2actor.get("Team_speaks_0_reference").tell(new ReferenceDeleted<runningdinnermetamodel.Team, runningdinnermetamodel.Language>(incUtil, (runningdinnermetamodel.Team) notification.getNotifier(), (runningdinnermetamodel.Language) notification.getOldValue(), "runningdinnermetamodel.Team_speaks_Language"), getSelf());
 		});
 		feature2removeEdgeConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getTeam_IsAllergicToCriticalAllergie(), notification -> {
 			incUtil.newMessage();
 			name2actor.get("Team_isAllergicToCriticalAllergie_0_reference").tell(new ReferenceDeleted<runningdinnermetamodel.Team, runningdinnermetamodel.CriticalAllergie>(incUtil, (runningdinnermetamodel.Team) notification.getNotifier(), (runningdinnermetamodel.CriticalAllergie) notification.getOldValue(), "runningdinnermetamodel.Team_isAllergicToCriticalAllergie_CriticalAllergie"), getSelf());
+		});
+		feature2removeEdgeConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getTeam_Hosts(), notification -> {
+			incUtil.newMessage();
+			name2actor.get("Team_hosts_0_reference").tell(new ReferenceDeleted<runningdinnermetamodel.Team, runningdinnermetamodel.Course>(incUtil, (runningdinnermetamodel.Team) notification.getNotifier(), (runningdinnermetamodel.Course) notification.getOldValue(), "runningdinnermetamodel.Team_hosts_Course"), getSelf());
 		});
 	}
 

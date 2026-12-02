@@ -15,7 +15,7 @@ import runningdinnermetamodel.Language;
 import runningdinnermetamodel.Team;
 
 /**
- * The pattern [org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@14277476 (name: l), org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@61069e90 (name: t1), org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@3675b0a3 (name: t2)] which does the following:
+ * The pattern [org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@622f79c0 (name: l), org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@3aca37f8 (name: t1), org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@4a6bf4e3 (name: t2)] which does the following:
  * ALright nochmal verbessert. Jetzt wird nur noch auf die zwei gast Teams geprüft. Das ganze funktioniert, dawir in GuestAt schon prüfen, ob Guest und Host die gleiche Sprache sprechen und da wir nur zwei Sprachenim anmeldeformular anbieten, wird so schon sichergestellt, dass alle Teams an einem gang die gleiche sprache sprechen
  */
 @SuppressWarnings("unused")

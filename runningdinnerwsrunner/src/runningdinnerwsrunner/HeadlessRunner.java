@@ -2,7 +2,9 @@ package runningdinnerwsrunner;
 
 import java.io.IOException;
 import java.nio.file.Path;
+import java.util.Date;
 import java.util.logging.Logger;
+import java.time.LocalDateTime;
 
 import org.emoflon.gips.core.milp.SolverOutput;
 
@@ -17,10 +19,11 @@ public class HeadlessRunner {
 	private static final Logger logger = Logger.getLogger(HeadlessRunner.class.getName());
 
 	public static void main(String[] args) {
-		if (args.length != 1) {
+		if (args.length != 3) {
 			throw new IllegalArgumentException("Expected one argument: the dataset folder or its path.");
+			// TODO
 		}
-
+		
 		LoggerUtils.configureLogging(logger);
 		final Path datasetDirectory;
 		try {
@@ -47,8 +50,14 @@ public class HeadlessRunner {
 		try {
 			XmiSetupUtil.initialize(gipsApi, inputModel);
 			initialized = true;
-
+			
+			gipsApi.getSolverConfig().setEnableThreadCount(true);
+			gipsApi.getSolverConfig().setThreadCount(Integer.valueOf(args[1])); // TODO
+			gipsApi.getSolverConfig().setEnableTimeLimit(true);
+			gipsApi.getSolverConfig().setTimeLimit(Double.valueOf(args[2])); // TODO
+			System.out.println("Building the Problem startet at:" + LocalDateTime.now());
 			gipsApi.buildProblem(true);
+			System.out.println("Building the Problem endet at:" + LocalDateTime.now());
 			try (final SolverOutput output = gipsApi.solveProblem()) {
 				logger.info("Solver status: " + output.status());
 				if (output.solutionCount() == 0) {

@@ -1,0 +1,10 @@
+Name;Age;Language;EatingHabit;Environment;EnvironmentalAllergies;FoodAllergies
+Team01;26;german;vegan;Rauch;Katze;Nuesse
+Team02;27;german;vegetarian;;Katze;Laktose
+Team03;28;german;vegan;Katze;;Gluten
+Team04;44;german;vegetarian;;Katze;Soja
+Team05;26;german;vegan;Rauch;Rauch;Erdnuesse
+Team06;37;german;vegetarian;;Rauch;Fisch
+Team07;33;german;vegan;Katze;Katze;Sellerie
+Team08;41;german;vegetarian;Katze;Katze;Ei
+Team09;28;german;vegan;Rauch;;Senf

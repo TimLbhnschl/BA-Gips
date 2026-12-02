@@ -33,6 +33,16 @@ public class TotalDistancefalse extends GipsTypeLinearFunction<Runningdinnergips
 		builder_2(terms, context);
 	}
 		
+	protected void builder_2(final List<Term> terms, final Team context) {
+		engine.getMapper("guestAtDessert").getMappings()
+			.values()
+			.parallelStream()
+			.map(mapping -> (GuestAtDessertMapping) mapping)
+		.filter(elt -> elt.getT().equals(context))
+		.forEach(elt -> {
+			terms.add(new Term(elt, (double) (1.0) * (elt.getW().getDistance())));
+		});
+	}
 	protected void builder_0(final List<Term> terms, final Team context) {
 		engine.getMapper("guestAtStarter").getMappings()
 			.values()
@@ -48,16 +58,6 @@ public class TotalDistancefalse extends GipsTypeLinearFunction<Runningdinnergips
 			.values()
 			.parallelStream()
 			.map(mapping -> (GuestAtMainMapping) mapping)
-		.filter(elt -> elt.getT().equals(context))
-		.forEach(elt -> {
-			terms.add(new Term(elt, (double) (1.0) * (elt.getW().getDistance())));
-		});
-	}
-	protected void builder_2(final List<Term> terms, final Team context) {
-		engine.getMapper("guestAtDessert").getMappings()
-			.values()
-			.parallelStream()
-			.map(mapping -> (GuestAtDessertMapping) mapping)
 		.filter(elt -> elt.getT().equals(context))
 		.forEach(elt -> {
 			terms.add(new Term(elt, (double) (1.0) * (elt.getW().getDistance())));

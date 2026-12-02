@@ -37,31 +37,21 @@ public class TotalDistance extends GipsTypeLinearFunction<Runningdinnergipssolut
 		builder_4(terms, context);
 	}
 		
-	protected void builder_4(final List<Term> terms, final Team context) {
-		engine.getMapper("courseDessertAssignment").getMappings()
-			.values()
-			.parallelStream()
-			.map(mapping -> (CourseDessertAssignmentMapping) mapping)
-		.filter(elt -> elt.getC().equals(context.getHosts()))
-		.forEach(elt -> {
-			terms.add(new Term(elt, (double) (1.0) * (context.getDistanceToParty())));
-		});
-	}
-	protected void builder_3(final List<Term> terms, final Team context) {
-		engine.getMapper("guestAtDessert").getMappings()
-			.values()
-			.parallelStream()
-			.map(mapping -> (GuestAtDessertMapping) mapping)
-		.filter(elt -> elt.getT().equals(context))
-		.forEach(elt -> {
-			terms.add(new Term(elt, (double) (1.0) * (elt.getH().getDistanceToParty())));
-		});
-	}
 	protected void builder_0(final List<Term> terms, final Team context) {
 		engine.getMapper("trans_GG").getMappings()
 			.values()
 			.parallelStream()
 			.map(mapping -> (Trans_GGMapping) mapping)
+		.filter(elt -> elt.getT().equals(context))
+		.forEach(elt -> {
+			terms.add(new Term(elt, (double) (1.0) * (elt.getW().getDistance())));
+		});
+	}
+	protected void builder_2(final List<Term> terms, final Team context) {
+		engine.getMapper("trans_GH").getMappings()
+			.values()
+			.parallelStream()
+			.map(mapping -> (Trans_GHMapping) mapping)
 		.filter(elt -> elt.getT().equals(context))
 		.forEach(elt -> {
 			terms.add(new Term(elt, (double) (1.0) * (elt.getW().getDistance())));
@@ -77,14 +67,24 @@ public class TotalDistance extends GipsTypeLinearFunction<Runningdinnergipssolut
 			terms.add(new Term(elt, (double) (1.0) * (elt.getW().getDistance())));
 		});
 	}
-	protected void builder_2(final List<Term> terms, final Team context) {
-		engine.getMapper("trans_GH").getMappings()
+	protected void builder_3(final List<Term> terms, final Team context) {
+		engine.getMapper("guestAtDessert").getMappings()
 			.values()
 			.parallelStream()
-			.map(mapping -> (Trans_GHMapping) mapping)
+			.map(mapping -> (GuestAtDessertMapping) mapping)
 		.filter(elt -> elt.getT().equals(context))
 		.forEach(elt -> {
-			terms.add(new Term(elt, (double) (1.0) * (elt.getW().getDistance())));
+			terms.add(new Term(elt, (double) (1.0) * (elt.getH().getDistanceToParty())));
+		});
+	}
+	protected void builder_4(final List<Term> terms, final Team context) {
+		engine.getMapper("courseDessertAssignment").getMappings()
+			.values()
+			.parallelStream()
+			.map(mapping -> (CourseDessertAssignmentMapping) mapping)
+		.filter(elt -> elt.getC().equals(context.getHosts()))
+		.forEach(elt -> {
+			terms.add(new Term(elt, (double) (1.0) * (context.getDistanceToParty())));
 		});
 	}
 	
