@@ -56,8 +56,8 @@ public class teamIsGuestAtMain_63_junction extends GenericJunctionActor{
 	}
 	
 	public boolean check_constraint_14(HMatch match, int index) {
-		runningdinnermetamodel.Team t = (runningdinnermetamodel.Team) match.getNodes()[0];
 		runningdinnermetamodel.Team h = (runningdinnermetamodel.Team) match.getNodes()[2];
+		runningdinnermetamodel.Team t = (runningdinnermetamodel.Team) match.getNodes()[0];
 		boolean predicate = !h.equals(t);
 		match.setConstraintSatisfied(index, predicate);
 		return predicate;

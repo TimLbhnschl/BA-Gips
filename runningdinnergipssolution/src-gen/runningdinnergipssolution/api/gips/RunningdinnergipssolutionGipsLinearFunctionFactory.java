@@ -10,7 +10,6 @@ import runningdinnergipssolution.api.RunningdinnergipssolutionAPI;
 import org.emoflon.gips.core.GipsMappingLinearFunction;
 import org.emoflon.gips.intermediate.GipsIntermediate.LinearFunction;
 import runningdinnergipssolution.api.gips.objective.TotalDistance;
-import runningdinnergipssolution.api.gips.objective.TotalDistancefalse;
 import org.emoflon.gips.core.api.GipsLinearFunctionFactory;
 import org.emoflon.gips.intermediate.GipsIntermediate.PatternFunction;
 import org.emoflon.gips.core.GipsLinearFunction;
@@ -32,9 +31,6 @@ public class RunningdinnergipssolutionGipsLinearFunctionFactory extends GipsLine
 			}
 			case "ageDifference" -> {
 				return new AgeDifference(engine, (TypeFunction)function);
-			}
-			case "totalDistancefalse" -> {
-				return new TotalDistancefalse(engine, (TypeFunction)function);
 			}
 			default -> {
 				throw new IllegalArgumentException("Unknown linear function type: " + function);	

@@ -15,7 +15,7 @@ import runningdinnermetamodel.Language;
 import runningdinnermetamodel.Team;
 
 /**
- * The pattern [org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@7be21bf4 (name: h), org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@389ed87e (name: l), org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@5e96804 (name: t)] which does the following:
+ * The pattern [org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@7c98a9ec (name: h), org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@41fc23ad (name: l), org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@2d423c01 (name: t)] which does the following:
  * pattern collectiveLanguagePair {t:Team{-speaks -> l}h:Team{-speaks -> l}l : Language}
  */
 @SuppressWarnings("unused")

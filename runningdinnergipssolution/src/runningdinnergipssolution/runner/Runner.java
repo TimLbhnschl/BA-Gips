@@ -23,7 +23,7 @@ public class Runner {
 		System.out.println(output.status());
 		System.out.println(output.objectiveValue());
 		
-		//System.out.println(gipsApi.getTeamToGroupAssignment().getMappings().size());
+		//System.out.println(gipsApi.getTeamToGroup	Assignment().getMappings().size());
 		//System.out.println(gipsApi.getGuestAssignment().getMappings().size());
 
 		gipsApi.applyAllNonZeroMappings();

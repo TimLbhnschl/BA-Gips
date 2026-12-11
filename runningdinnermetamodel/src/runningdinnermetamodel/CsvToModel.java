@@ -20,7 +20,7 @@ public class CsvToModel {
 	HashMap<String, CriticalAllergie> CriticalAllergies;
 	HashMap<String, Language> Languages;
 
-	public void convertCsvToModel(final String pathTeams, final String pathDistanceMatrix, final String pathDistanzeToParty) {
+	public void convertCsvToModel(final String pathTeams, final String pathDistanceMatrix, final String pathDistanzeToParty, final String ageMultiplier, final String distanzeMultiplier) {
 		try {
 
 			this.model = RunningdinnermetamodelFactory.eINSTANCE.createRoot();
@@ -173,6 +173,10 @@ public class CsvToModel {
 					}
 				}
 			}
+			//setting multipliers
+			
+			this.model.setAgeMultiplier(Double.parseDouble(ageMultiplier));
+			this.model.setDistanzeMultiplier(Double.parseDouble(distanzeMultiplier));
 			
 			double sumDistance = 0;
 			for (int i=0; i<size; i++) {
@@ -193,7 +197,6 @@ public class CsvToModel {
 			double avgAgeDifference = sumAgeDifference / (size * (size - 1) / 2.0);
 			this.model.setAvgAgeDifference(avgAgeDifference <= 0 ? 1 : avgAgeDifference);			
 			System.out.println("Average Age Difference:" + avgAgeDifference);
-			
 			
 			
 		} catch (final Exception e) {
@@ -250,13 +253,15 @@ public class CsvToModel {
 
 	public static void main(String[] args) throws IOException {
 		String folder = args[0];
+		String ageMultiplier = args[1];
+		String distanzeMultiplier = args[2];
 		System.out.println(folder);
 		CsvToModel converter = new CsvToModel();
 		String inputTeams = "./resources/" + folder + "/inputCsvTeams.csv";
 		String inputWays = "./resources/" + folder + "/inputCsvWayMatrix.csv";
 		String pathDistanzeToParty = "./resources/" + folder + "/distanceToParty.csv";
 		String output = "./resources/" + folder + "/model-in.xmi";
-		converter.convertCsvToModel(inputTeams, inputWays, pathDistanzeToParty);
+		converter.convertCsvToModel(inputTeams, inputWays, pathDistanzeToParty, ageMultiplier, distanzeMultiplier);
 		converter.save(output);
 	}
 }

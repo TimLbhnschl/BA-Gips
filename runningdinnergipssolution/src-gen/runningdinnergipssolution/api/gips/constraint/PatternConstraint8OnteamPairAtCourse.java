@@ -62,48 +62,6 @@ public class PatternConstraint8OnteamPairAtCourse extends GipsPatternConstraint<
 	protected List<Constraint> buildAdditionalConstraints(final TeamPairAtCourseMatch context) {
 		throw new UnsupportedOperationException("Constraint has no depending or substitute constraints.");
 	}
-	protected void builder_0(final List<Term> terms, final TeamPairAtCourseMatch context) {
-		// Mapping Indexer
-		final GipsMapper<?> mapper = engine.getMapper("guestAtStarter");
-		final GlobalMappingIndexer globalIndexer = GlobalMappingIndexer.getInstance();
-		globalIndexer.createIndexer(mapper);
-		final MappingIndexer indexer = globalIndexer.getIndexer(mapper);
-		indexer.initIfNecessary(mapper, Set.of("c", "t", "h"));
-		indexer.getMappingsOfNodes(Set.of(context.getT1(), context.getC())).parallelStream()
-		.map(mapping -> (GuestAtStarterMapping) mapping)
-		.filter(elt -> elt.getT().equals(context.getT1()) && elt.getC().equals(context.getC()))
-		.forEach(elt -> {
-			terms.add(new Term(elt, (double) 1.0));
-		});
-	}
-	protected void builder_2(final List<Term> terms, final TeamPairAtCourseMatch context) {
-		// Mapping Indexer
-		final GipsMapper<?> mapper = engine.getMapper("guestAtDessert");
-		final GlobalMappingIndexer globalIndexer = GlobalMappingIndexer.getInstance();
-		globalIndexer.createIndexer(mapper);
-		final MappingIndexer indexer = globalIndexer.getIndexer(mapper);
-		indexer.initIfNecessary(mapper, Set.of("c", "t", "h"));
-		indexer.getMappingsOfNodes(Set.of(context.getT1(), context.getC())).parallelStream()
-		.map(mapping -> (GuestAtDessertMapping) mapping)
-		.filter(elt -> elt.getT().equals(context.getT1()) && elt.getC().equals(context.getC()))
-		.forEach(elt -> {
-			terms.add(new Term(elt, (double) 1.0));
-		});
-	}
-	protected void builder_3(final List<Term> terms, final TeamPairAtCourseMatch context) {
-		// Mapping Indexer
-		final GipsMapper<?> mapper = engine.getMapper("guestAtStarter");
-		final GlobalMappingIndexer globalIndexer = GlobalMappingIndexer.getInstance();
-		globalIndexer.createIndexer(mapper);
-		final MappingIndexer indexer = globalIndexer.getIndexer(mapper);
-		indexer.initIfNecessary(mapper, Set.of("c", "t", "h"));
-		indexer.getMappingsOfNodes(Set.of(context.getT2(), context.getC())).parallelStream()
-		.map(mapping -> (GuestAtStarterMapping) mapping)
-		.filter(elt -> elt.getT().equals(context.getT2()) && elt.getC().equals(context.getC()))
-		.forEach(elt -> {
-			terms.add(new Term(elt, (double) 1.0));
-		});
-	}
 	protected void builder_1(final List<Term> terms, final TeamPairAtCourseMatch context) {
 		// Mapping Indexer
 		final GipsMapper<?> mapper = engine.getMapper("guestAtMain");
@@ -132,16 +90,30 @@ public class PatternConstraint8OnteamPairAtCourse extends GipsPatternConstraint<
 			terms.add(new Term(elt, (double) 1.0));
 		});
 	}
-	protected void builder_5(final List<Term> terms, final TeamPairAtCourseMatch context) {
+	protected void builder_0(final List<Term> terms, final TeamPairAtCourseMatch context) {
+		// Mapping Indexer
+		final GipsMapper<?> mapper = engine.getMapper("guestAtStarter");
+		final GlobalMappingIndexer globalIndexer = GlobalMappingIndexer.getInstance();
+		globalIndexer.createIndexer(mapper);
+		final MappingIndexer indexer = globalIndexer.getIndexer(mapper);
+		indexer.initIfNecessary(mapper, Set.of("c", "t", "h"));
+		indexer.getMappingsOfNodes(Set.of(context.getT1(), context.getC())).parallelStream()
+		.map(mapping -> (GuestAtStarterMapping) mapping)
+		.filter(elt -> elt.getT().equals(context.getT1()) && elt.getC().equals(context.getC()))
+		.forEach(elt -> {
+			terms.add(new Term(elt, (double) 1.0));
+		});
+	}
+	protected void builder_2(final List<Term> terms, final TeamPairAtCourseMatch context) {
 		// Mapping Indexer
 		final GipsMapper<?> mapper = engine.getMapper("guestAtDessert");
 		final GlobalMappingIndexer globalIndexer = GlobalMappingIndexer.getInstance();
 		globalIndexer.createIndexer(mapper);
 		final MappingIndexer indexer = globalIndexer.getIndexer(mapper);
 		indexer.initIfNecessary(mapper, Set.of("c", "t", "h"));
-		indexer.getMappingsOfNodes(Set.of(context.getT2(), context.getC())).parallelStream()
+		indexer.getMappingsOfNodes(Set.of(context.getT1(), context.getC())).parallelStream()
 		.map(mapping -> (GuestAtDessertMapping) mapping)
-		.filter(elt -> elt.getT().equals(context.getT2()) && elt.getC().equals(context.getC()))
+		.filter(elt -> elt.getT().equals(context.getT1()) && elt.getC().equals(context.getC()))
 		.forEach(elt -> {
 			terms.add(new Term(elt, (double) 1.0));
 		});
@@ -158,6 +130,34 @@ public class PatternConstraint8OnteamPairAtCourse extends GipsPatternConstraint<
 		.filter(elt -> elt.getT1().equals(context.getT1()) && elt.getT2().equals(context.getT2()) && elt.getC().equals(context.getC()))
 		.forEach(elt -> {
 			terms.add(new Term(elt, (double) (-1.0) * (1.0)));
+		});
+	}
+	protected void builder_3(final List<Term> terms, final TeamPairAtCourseMatch context) {
+		// Mapping Indexer
+		final GipsMapper<?> mapper = engine.getMapper("guestAtStarter");
+		final GlobalMappingIndexer globalIndexer = GlobalMappingIndexer.getInstance();
+		globalIndexer.createIndexer(mapper);
+		final MappingIndexer indexer = globalIndexer.getIndexer(mapper);
+		indexer.initIfNecessary(mapper, Set.of("c", "t", "h"));
+		indexer.getMappingsOfNodes(Set.of(context.getT2(), context.getC())).parallelStream()
+		.map(mapping -> (GuestAtStarterMapping) mapping)
+		.filter(elt -> elt.getT().equals(context.getT2()) && elt.getC().equals(context.getC()))
+		.forEach(elt -> {
+			terms.add(new Term(elt, (double) 1.0));
+		});
+	}
+	protected void builder_5(final List<Term> terms, final TeamPairAtCourseMatch context) {
+		// Mapping Indexer
+		final GipsMapper<?> mapper = engine.getMapper("guestAtDessert");
+		final GlobalMappingIndexer globalIndexer = GlobalMappingIndexer.getInstance();
+		globalIndexer.createIndexer(mapper);
+		final MappingIndexer indexer = globalIndexer.getIndexer(mapper);
+		indexer.initIfNecessary(mapper, Set.of("c", "t", "h"));
+		indexer.getMappingsOfNodes(Set.of(context.getT2(), context.getC())).parallelStream()
+		.map(mapping -> (GuestAtDessertMapping) mapping)
+		.filter(elt -> elt.getT().equals(context.getT2()) && elt.getC().equals(context.getC()))
+		.forEach(elt -> {
+			terms.add(new Term(elt, (double) 1.0));
 		});
 	}
 }

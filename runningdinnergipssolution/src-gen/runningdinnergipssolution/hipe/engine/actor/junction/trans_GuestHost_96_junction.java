@@ -27,7 +27,7 @@ import hipe.generic.actor.junction.GenericJunctionActor;
 
 import hipe.network.JunctionNode;
 
-public class trans_GuestHost_99_junction extends GenericJunctionActor{
+public class trans_GuestHost_96_junction extends GenericJunctionActor{
 	
 	@Override
 	protected void initializePorts(Map<String, ActorRef> name2actor, JunctionNode node) {
@@ -56,8 +56,8 @@ public class trans_GuestHost_99_junction extends GenericJunctionActor{
 	}
 	
 	public boolean check_constraint_22(HMatch match, int index) {
-		runningdinnermetamodel.Team t = (runningdinnermetamodel.Team) match.getNodes()[2];
 		runningdinnermetamodel.Team h1 = (runningdinnermetamodel.Team) match.getNodes()[0];
+		runningdinnermetamodel.Team t = (runningdinnermetamodel.Team) match.getNodes()[2];
 		boolean predicate = !h1.equals(t);
 		match.setConstraintSatisfied(index, predicate);
 		return predicate;

@@ -27,14 +27,14 @@ import hipe.generic.actor.junction.GenericJunctionActor;
 
 import hipe.network.JunctionNode;
 
-public class trans_GuestGuest_93_junction extends GenericJunctionActor{
+public class trans_GuestGuest_88_junction extends GenericJunctionActor{
 	
 	@Override
 	protected void initializePorts(Map<String, ActorRef> name2actor, JunctionNode node) {
-		constraints.add(this::check_constraint_20);
+		constraints.add(this::check_constraint_21);
 		
 		ports = new LinkedList<>();
-		ports.add(new PortJunctionRight(node.getPorts().getPort().get(0), getSelf(), name2actor.get("trans_GuestGuest_91_junction"), this::returnTrue , 0  , false ));
+		ports.add(new PortJunction(node.getPorts().getPort().get(0), getSelf(), name2actor.get("trans_GuestGuest_production"), this::returnTrue , 0  , false ));
 	}
 	
 	@Override
@@ -55,10 +55,11 @@ public class trans_GuestGuest_93_junction extends GenericJunctionActor{
 		message.initialMessage.decrement();
 	}
 	
-	public boolean check_constraint_20(HMatch match, int index) {
-		runningdinnermetamodel.Team h2 = (runningdinnermetamodel.Team) match.getNodes()[1];
-		runningdinnermetamodel.Team h1 = (runningdinnermetamodel.Team) match.getNodes()[2];
-		boolean predicate = !h1.equals(h2);
+	public boolean check_constraint_21(HMatch match, int index) {
+		runningdinnermetamodel.Team h1 = (runningdinnermetamodel.Team) match.getNodes()[3];
+		runningdinnermetamodel.Team t = (runningdinnermetamodel.Team) match.getNodes()[0];
+		runningdinnermetamodel.Team h2 = (runningdinnermetamodel.Team) match.getNodes()[2];
+		boolean predicate = !h1.equals(t) && !h2.equals(t);
 		match.setConstraintSatisfied(index, predicate);
 		return predicate;
 	}

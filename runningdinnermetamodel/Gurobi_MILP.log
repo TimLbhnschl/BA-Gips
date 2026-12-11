@@ -3712,3 +3712,125 @@ Set parameter Presolve to value -1
 Set parameter TimeLimit to value 3000
 Set parameter Seed to value 0
 Set parameter Threads to value 16
+
+Gurobi 13.0.2 (win64, Java) logging started Fri Dec 11 13:57:47 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 3000
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 3000
+Set parameter Seed to value 0
+Set parameter Threads to value 16
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (win64 - Windows 11+.0 (26300.2))
+
+CPU model: AMD Ryzen 9 5900HX with Radeon Graphics, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  3000
+Threads  16
+
+Optimize a model with 1719 rows, 1215 columns and 6993 nonzeros (Min)
+Model fingerprint: 0x7259f913
+Model has 729 linear objective coefficients
+Variable types: 0 continuous, 1215 integer (1215 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+00]
+  Objective range  [2e-01, 2e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+
+Presolve removed 72 rows and 72 columns
+Presolve time: 0.05s
+Presolved: 1647 rows, 1143 columns, 6633 nonzeros
+Variable types: 0 continuous, 1143 integer (1143 binary)
+Found heuristic solution: objective 21.2201972
+
+Root relaxation: objective 2.868884e+00, 293 iterations, 0.02 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0    2.86888    0  126   21.22020    2.86888  86.5%     -    0s
+     0     0    7.27188    0  144   21.22020    7.27188  65.7%     -    0s
+     0     0    7.28005    0  141   21.22020    7.28005  65.7%     -    0s
+H    0     0                      20.1936016    7.28005  63.9%     -    0s
+H    0     0                      19.6426677    9.33413  52.5%     -    0s
+H    0     0                      19.6116283    9.33413  52.4%     -    0s
+     0     0    9.33413    0  167   19.61163    9.33413  52.4%     -    0s
+     0     0    9.56948    0  178   19.61163    9.56948  51.2%     -    0s
+     0     0    9.58964    0  178   19.61163    9.58964  51.1%     -    0s
+     0     0    9.59159    0  180   19.61163    9.59159  51.1%     -    0s
+H    0     0                      19.4685410   10.94004  43.8%     -    0s
+     0     0   10.94004    0  212   19.46854   10.94004  43.8%     -    0s
+     0     0   11.09064    0  214   19.46854   11.09064  43.0%     -    0s
+     0     0   11.09867    0  217   19.46854   11.09867  43.0%     -    0s
+     0     0   11.10991    0  219   19.46854   11.10991  42.9%     -    0s
+     0     0   11.11251    0  225   19.46854   11.11251  42.9%     -    0s
+     0     0   12.10893    0  208   19.46854   12.10893  37.8%     -    1s
+H    0     0                      19.3519678   12.23213  36.8%     -    1s
+     0     0   12.23213    0  226   19.35197   12.23213  36.8%     -    1s
+     0     0   12.29314    0  249   19.35197   12.29314  36.5%     -    1s
+     0     0   12.30991    0  259   19.35197   12.30991  36.4%     -    1s
+     0     0   12.31207    0  259   19.35197   12.31207  36.4%     -    1s
+     0     0   12.61884    0  269   19.35197   12.61884  34.8%     -    1s
+     0     0   12.67628    0  291   19.35197   12.67628  34.5%     -    1s
+     0     0   12.70713    0  287   19.35197   12.70713  34.3%     -    1s
+     0     0   12.71939    0  318   19.35197   12.71939  34.3%     -    1s
+     0     0   12.72511    0  308   19.35197   12.72511  34.2%     -    1s
+     0     0   12.86996    0  295   19.35197   12.86996  33.5%     -    1s
+     0     0   12.99586    0  323   19.35197   12.99586  32.8%     -    2s
+     0     0   13.03058    0  327   19.35197   13.03058  32.7%     -    2s
+     0     0   13.04486    0  344   19.35197   13.04486  32.6%     -    2s
+     0     0   13.06073    0  348   19.35197   13.06073  32.5%     -    2s
+     0     0   13.06607    0  340   19.35197   13.06607  32.5%     -    2s
+     0     0   13.30273    0  343   19.35197   13.30273  31.3%     -    2s
+     0     0   13.40291    0  334   19.35197   13.40291  30.7%     -    2s
+     0     0   13.42266    0  340   19.35197   13.42266  30.6%     -    2s
+     0     0   13.43021    0  355   19.35197   13.43021  30.6%     -    2s
+     0     0   13.46151    0  392   19.35197   13.46151  30.4%     -    2s
+     0     0   13.47101    0  401   19.35197   13.47101  30.4%     -    2s
+     0     0   13.47412    0  407   19.35197   13.47412  30.4%     -    2s
+     0     0   13.50324    0  379   19.35197   13.50324  30.2%     -    2s
+     0     0   13.50540    0  379   19.35197   13.50540  30.2%     -    3s
+     0     0   13.50540    0  373   19.35197   13.50540  30.2%     -    3s
+     0     2   13.50554    0  367   19.35197   13.50554  30.2%     -    3s
+   252   242   17.12661   10  188   19.35197   14.17898  26.7%   196    5s
+  3630   881   18.59290   14  124   19.35197   17.10082  11.6%   109   10s
+
+Cutting planes:
+  Gomory: 1
+  Cover: 89
+  Dual implied bound: 30
+  Clique: 3
+  MIR: 304
+  Inf proof: 4
+  Zero half: 18
+  RLT: 346
+  Relax-and-lift: 8
+  BQP: 40
+
+Explored 10209 nodes (690279 simplex iterations) in 13.59 seconds (7.72 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 6: 19.352 19.4685 19.6116 ... 21.2202
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.935196784873e+01, best bound 1.935196784873e+01, gap 0.0000%
+
+Gurobi 13.0.2 (win64, Java) logging started Fri Dec 11 13:58:02 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865515
+Academic license - for non-commercial use only - expires 2027-09-18
+Set parameter Presolve to value -1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 3000
+Set parameter Presolve to value -1
+Set parameter TimeLimit to value 3000
+Set parameter Seed to value 0
+Set parameter Threads to value 16

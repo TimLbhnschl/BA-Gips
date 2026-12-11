@@ -4,32 +4,32 @@
 package runningdinnergipssolution.api.gips;
 
 import org.emoflon.gips.intermediate.GipsIntermediate.PatternConstraint;
+import runningdinnergipssolution.api.gips.constraint.MappingConstraint13Ontrans_GG;
 import runningdinnergipssolution.api.gips.constraint.PatternConstraint1OnlanguageClash;
 import runningdinnergipssolution.api.gips.constraint.TypeConstraint2OnCourse;
-import runningdinnergipssolution.api.gips.constraint.PatternConstraint11Ontrans_HostGuest;
+import runningdinnergipssolution.api.gips.constraint.MappingConstraint14Ontrans_HG;
 import org.emoflon.gips.core.GipsMappingConstraint;
 import runningdinnergipssolution.api.gips.constraint.PatternConstraint9OnteamPair;
 import runningdinnergipssolution.api.RunningdinnergipssolutionAPI;
-import runningdinnergipssolution.api.gips.constraint.PatternConstraint12Ontrans_GuestHost;
 import runningdinnergipssolution.api.gips.constraint.TypeConstraint0OnCourse;
 import org.emoflon.gips.core.api.GipsConstraintFactory;
 import org.emoflon.gips.intermediate.GipsIntermediate.TypeConstraint;
 import runningdinnergipssolution.api.gips.constraint.TypeConstraint5OnTeam;
 import runningdinnergipssolution.api.gips.constraint.TypeConstraint6OnTeam;
+import runningdinnergipssolution.api.gips.constraint.MappingConstraint10Ontrans_GG;
 import org.emoflon.gips.core.GipsConstraint;
+import runningdinnergipssolution.api.gips.constraint.MappingConstraint15Ontrans_GH;
 import runningdinnergipssolution.api.gips.constraint.PatternConstraint8OnteamPairAtCourse;
-import runningdinnergipssolution.api.gips.constraint.PatternConstraint14Ontrans_HostGuest;
 import org.emoflon.gips.core.GipsEngine;
+import runningdinnergipssolution.api.gips.constraint.MappingConstraint11Ontrans_HG;
 import org.emoflon.gips.intermediate.GipsIntermediate.RuleConstraint;
 import org.emoflon.gips.core.gt.GipsPatternConstraint;
-import runningdinnergipssolution.api.gips.constraint.PatternConstraint15Ontrans_GuestHost;
 import org.emoflon.gips.intermediate.GipsIntermediate.MappingConstraint;
 import org.emoflon.gips.core.GipsTypeConstraint;
 import org.emoflon.gips.core.GipsGlobalConstraint;
 import org.emoflon.gips.intermediate.GipsIntermediate.Constraint;
-import runningdinnergipssolution.api.gips.constraint.PatternConstraint13Ontrans_GuestGuest;
+import runningdinnergipssolution.api.gips.constraint.MappingConstraint12Ontrans_GH;
 import runningdinnergipssolution.api.gips.RunningdinnergipssolutionGipsAPI;
-import runningdinnergipssolution.api.gips.constraint.PatternConstraint10Ontrans_GuestGuest;
 import runningdinnergipssolution.api.gips.constraint.TypeConstraint3OnCourse;
 import runningdinnergipssolution.api.gips.constraint.TypeConstraint4OnCourse;
 import runningdinnergipssolution.api.gips.constraint.TypeConstraint7OnTeam;
@@ -72,23 +72,23 @@ public class RunningdinnergipssolutionGipsConstraintFactory extends GipsConstrai
 			case "PatternConstraint9OnteamPair" -> {
 			return new PatternConstraint9OnteamPair(engine, (PatternConstraint)constraint, eMoflonApi.teamPair());
 			}
-			case "PatternConstraint10Ontrans_GuestGuest" -> {
-			return new PatternConstraint10Ontrans_GuestGuest(engine, (PatternConstraint)constraint, eMoflonApi.trans_GuestGuest());
+			case "MappingConstraint10Ontrans_GG" -> {
+			return new MappingConstraint10Ontrans_GG(engine, (MappingConstraint)constraint);
 			}
-			case "PatternConstraint11Ontrans_HostGuest" -> {
-			return new PatternConstraint11Ontrans_HostGuest(engine, (PatternConstraint)constraint, eMoflonApi.trans_HostGuest());
+			case "MappingConstraint11Ontrans_HG" -> {
+			return new MappingConstraint11Ontrans_HG(engine, (MappingConstraint)constraint);
 			}
-			case "PatternConstraint12Ontrans_GuestHost" -> {
-			return new PatternConstraint12Ontrans_GuestHost(engine, (PatternConstraint)constraint, eMoflonApi.trans_GuestHost());
+			case "MappingConstraint12Ontrans_GH" -> {
+			return new MappingConstraint12Ontrans_GH(engine, (MappingConstraint)constraint);
 			}
-			case "PatternConstraint13Ontrans_GuestGuest" -> {
-			return new PatternConstraint13Ontrans_GuestGuest(engine, (PatternConstraint)constraint, eMoflonApi.trans_GuestGuest());
+			case "MappingConstraint13Ontrans_GG" -> {
+			return new MappingConstraint13Ontrans_GG(engine, (MappingConstraint)constraint);
 			}
-			case "PatternConstraint14Ontrans_HostGuest" -> {
-			return new PatternConstraint14Ontrans_HostGuest(engine, (PatternConstraint)constraint, eMoflonApi.trans_HostGuest());
+			case "MappingConstraint14Ontrans_HG" -> {
+			return new MappingConstraint14Ontrans_HG(engine, (MappingConstraint)constraint);
 			}
-			case "PatternConstraint15Ontrans_GuestHost" -> {
-			return new PatternConstraint15Ontrans_GuestHost(engine, (PatternConstraint)constraint, eMoflonApi.trans_GuestHost());
+			case "MappingConstraint15Ontrans_GH" -> {
+			return new MappingConstraint15Ontrans_GH(engine, (MappingConstraint)constraint);
 			}
 			default -> {
 				throw new IllegalArgumentException("Unknown constraint type: "+constraint);	

@@ -103,8 +103,8 @@ public class teamPair_83_junction extends GenericJunctionActor{
 	}
 	
 	public boolean check_constraint_18(HMatch match, int index) {
-		runningdinnermetamodel.Team t2 = (runningdinnermetamodel.Team) match.getNodes()[0];
-		runningdinnermetamodel.Team t1 = (runningdinnermetamodel.Team) match.getNodes()[1];
+		runningdinnermetamodel.Team t1 = (runningdinnermetamodel.Team) match.getNodes()[0];
+		runningdinnermetamodel.Team t2 = (runningdinnermetamodel.Team) match.getNodes()[1];
 		boolean predicate = !t1.equals(t2) && t1.getName()<t2.getName();
 		match.setConstraintSatisfied(index, predicate);
 		return predicate;

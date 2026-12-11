@@ -43,7 +43,7 @@ function run_wrap_all {
     setup
 
     # Actual run
-    export ARGS="$inputPath $gurobiThreads $gurobiTimelimit"
+    export ARGS="$inputPath $gurobiThreads $gurobiTimelimit $ageMultiplier $distanceMultiplier"
 
     echo "# Script info: Using ARGS: $ARGS"
     run_experiment
@@ -62,11 +62,13 @@ source env.sh
 export inputPath=$1
 export gurobiThreads=$2
 export gurobiTimelimit=$3
+export ageMultiplier=$4
+export distanceMultiplier=$5
 
 # Config
 export JAR="gips.jar"
 export outputFolder=$inputPath
 
 # Run wrapping function
-export RUN_NAME=$(date +%Y-%m-%d"_"%H-%M-%S)
+export RUN_NAME="log_${2}_${3}_${4}_${5}"
 run_wrap_all 2>&1 | tee "./$outputFolder/$RUN_NAME.log"

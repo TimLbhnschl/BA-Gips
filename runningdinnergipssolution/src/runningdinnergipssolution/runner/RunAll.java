@@ -10,7 +10,7 @@ public class RunAll {
     		String folder = "example1";
     		
     		System.out.println("CsvToModel started");
-        CsvToModel.main(new String[] {folder});
+        CsvToModel.main(new String[] {folder,"1","1"});
         
         System.out.println("Runner started");
         Runner.main(new String[] {folder});

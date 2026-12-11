@@ -15,7 +15,7 @@ import runningdinnermetamodel.Course;
 import runningdinnermetamodel.Team;
 
 /**
- * The pattern [org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@79081bef (name: c), org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@8ea20b1 (name: t1), org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@217572c2 (name: t2)] which does the following:
+ * The pattern [org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@699514a4 (name: c), org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@6c29d0a2 (name: t1), org.emoflon.ibex.patternmodel.IBeXPatternModel.impl.IBeXNodeImpl@582967f6 (name: t2)] which does the following:
  * 2. Muster für Tisch-Begegnungen an einem konkreten Kurs
  */
 @SuppressWarnings("unused")

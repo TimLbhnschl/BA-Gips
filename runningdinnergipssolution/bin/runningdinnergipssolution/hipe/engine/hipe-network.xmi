@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <hipe.network:HiPENetwork xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:HiPEPattern="platform:/resource/hipe.pattern/model/HiPEPattern" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:hipe.network="platform:/resource/hipe.network/model/hiPENetwork" xsi:schemaLocation="platform:/resource/hipe.pattern/model/HiPEPattern java://hipe.pattern.HiPEPatternPackage http://www.eclipse.org/emf/2002/Ecore java://org.eclipse.emf.ecore.EcorePackage platform:/resource/hipe.network/model/hiPENetwork java://hipe.network.NetworkPackage">
-  <networknode xmi:type="hipe.network:DispatchNode" name="DispatchNode" objectNodes="//@networknode.3 //@networknode.16 //@networknode.30 //@networknode.62 //@networknode.63 //@networknode.64 //@networknode.65 //@networknode.66 //@networknode.67" notificationNode="//@networknode.1">
+  <networknode xmi:type="hipe.network:DispatchNode" name="DispatchNode" objectNodes="//@networknode.3 //@networknode.16 //@networknode.30 //@networknode.61 //@networknode.62 //@networknode.63 //@networknode.64 //@networknode.65 //@networknode.66" notificationNode="//@networknode.1">
     <metamodels xmi:type="ecore:EPackage" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#/"/>
   </networknode>
   <networknode xmi:type="hipe.network:NotificationNode" name="NotificationNode" dispatchNode="//@networknode.0"/>
-  <networknode xmi:type="hipe.network:ReferenceNode" name="Team_speaks_0_reference" inputPort="//@networknode.62/@ports/@port.0 //@networknode.3/@ports/@port.0" patternName="collectiveLanguagePairGuests_2">
+  <networknode xmi:type="hipe.network:ReferenceNode" name="Team_speaks_0_reference" inputPort="//@networknode.61/@ports/@port.0 //@networknode.3/@ports/@port.0" patternName="collectiveLanguagePairGuests_2">
     <ports xmi:type="hipe.network:Ports">
       <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.4" patternName="collectiveLanguagePairGuests_2" matchingNode="//@networknode.2"/>
       <port xmi:type="hipe.network:SimplePort" portSlot="RIGHT" portTarget="//@networknode.4" patternName="collectiveLanguagePairGuests_2" matchingNode="//@networknode.2"/>
@@ -53,22 +53,34 @@
   </networknode>
   <networknode xmi:type="hipe.network:JunctionNode" name="collectiveLanguagePairGuests_CONDITION_t1_t2_7_junction" inputPort="//@networknode.2/@ports/@port.2 //@networknode.2/@ports/@port.3" patternName="collectiveLanguagePairGuests_CONDITION_t1_t2_7" overlaps="//@networknode.6/@allOverlaps.0" hasLocalNodes="true" mappings="//@networknode.6/@allMappings.0">
     <ports xmi:type="hipe.network:Ports">
-      <port xmi:type="hipe.network:ConstraintPort" portSlot="CENTER" portTarget="//@networknode.7" patternName="collectiveLanguagePairGuests_CONDITION_t1_t2_7" matchingNode="//@networknode.6" initializationCode="" constraintName="check_constraint_2" predicateCode="!t1.equals(t2)">
+      <port xmi:type="hipe.network:ConstraintPort" portSlot="CENTER" portTarget="//@networknode.7" patternName="collectiveLanguagePairGuests_CONDITION_t1_t2_7" matchingNode="//@networknode.6" initializationCode="" constraintName="check_constraint_2" predicateCode="!t1.equals(t2) &amp;&amp; !t1.equals(t2) &amp;&amp; t1.getName()&lt;t2.getName()">
         <indices>0</indices>
         <indices>2</indices>
         <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
         <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
         <nodeNames>t1</nodeNames>
         <nodeNames>t2</nodeNames>
+        <attributes xmi:type="ecore:EAttribute" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/name"/>
         <pattern xmi:type="HiPEPattern:HiPEPartialPattern" href="hipe-patterns.xmi#//@patterns.25"/>
       </port>
-      <port xmi:type="hipe.network:ConstraintPort" portSlot="RIGHT" portTarget="//@networknode.24" patternName="collectiveLanguagePairGuests_CONDITION_t1_t2_7" matchingNode="//@networknode.6" initializationCode="" constraintName="check_constraint_9" predicateCode="!t1.equals(t2)">
+      <port xmi:type="hipe.network:ConstraintPort" portSlot="RIGHT" portTarget="//@networknode.24" patternName="collectiveLanguagePairGuests_CONDITION_t1_t2_7" matchingNode="//@networknode.6" initializationCode="" constraintName="check_constraint_9" predicateCode="!t1.equals(t2) &amp;&amp; !t1.equals(t2) &amp;&amp; t1.getName()&lt;t2.getName()">
         <indices>0</indices>
         <indices>2</indices>
         <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
         <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
         <nodeNames>t1</nodeNames>
         <nodeNames>t2</nodeNames>
+        <attributes xmi:type="ecore:EAttribute" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/name"/>
+        <pattern xmi:type="HiPEPattern:HiPEPartialPattern" href="hipe-patterns.xmi#//@patterns.25"/>
+      </port>
+      <port xmi:type="hipe.network:ConstraintPort" portTarget="//@networknode.50" patternName="collectiveLanguagePairGuests_CONDITION_t1_t2_7" matchingNode="//@networknode.6" initializationCode="" constraintName="check_constraint_19" predicateCode="!t1.equals(t2) &amp;&amp; !t1.equals(t2) &amp;&amp; t1.getName()&lt;t2.getName()">
+        <indices>0</indices>
+        <indices>2</indices>
+        <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
+        <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
+        <nodeNames>t1</nodeNames>
+        <nodeNames>t2</nodeNames>
+        <attributes xmi:type="ecore:EAttribute" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/name"/>
         <pattern xmi:type="HiPEPattern:HiPEPartialPattern" href="hipe-patterns.xmi#//@patterns.25"/>
       </port>
     </ports>
@@ -92,12 +104,12 @@
   <networknode xmi:type="hipe.network:JunctionNode" name="collectiveLanguageth_13_junction" inputPort="//@networknode.2/@ports/@port.4 //@networknode.2/@ports/@port.5" patternName="collectiveLanguageth_13" overlaps="//@networknode.8/@allOverlaps.0" mappings="//@networknode.8/@allMappings.0">
     <ports xmi:type="hipe.network:Ports">
       <port xmi:type="hipe.network:ConstraintPort" portSlot="CENTER" portTarget="//@networknode.9" patternName="collectiveLanguageth_13" matchingNode="//@networknode.8" initializationCode="" constraintName="check_constraint_3" predicateCode="!h.equals(t)">
-        <indices>2</indices>
         <indices>0</indices>
+        <indices>2</indices>
         <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
         <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
-        <nodeNames>h</nodeNames>
         <nodeNames>t</nodeNames>
+        <nodeNames>h</nodeNames>
         <pattern xmi:type="HiPEPattern:HiPEPartialPattern" href="hipe-patterns.xmi#//@patterns.31"/>
       </port>
     </ports>
@@ -153,16 +165,16 @@
     <signatureElts xmi:type="hipe.network:IntegerToIntegerMapEntry" key="0" value="0"/>
     <signatureElts xmi:type="hipe.network:IntegerToIntegerMapEntry" key="2" value="1"/>
   </networknode>
-  <networknode xmi:type="hipe.network:ProductionNode" name="courseIsDessert_production" inputPort="//@networknode.66/@ports/@port.0" patternName="courseIsDessert">
+  <networknode xmi:type="hipe.network:ProductionNode" name="courseIsDessert_production" inputPort="//@networknode.65/@ports/@port.0" patternName="courseIsDessert">
     <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="c" value="0"/>
   </networknode>
-  <networknode xmi:type="hipe.network:ProductionNode" name="courseIsMain_production" inputPort="//@networknode.67/@ports/@port.0" patternName="courseIsMain">
+  <networknode xmi:type="hipe.network:ProductionNode" name="courseIsMain_production" inputPort="//@networknode.66/@ports/@port.0" patternName="courseIsMain">
     <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="c" value="0"/>
   </networknode>
-  <networknode xmi:type="hipe.network:ProductionNode" name="courseIsStarter_production" inputPort="//@networknode.66/@ports/@port.1" patternName="courseIsStarter">
+  <networknode xmi:type="hipe.network:ProductionNode" name="courseIsStarter_production" inputPort="//@networknode.65/@ports/@port.1" patternName="courseIsStarter">
     <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="c" value="0"/>
   </networknode>
-  <networknode xmi:type="hipe.network:ReferenceNode" name="Team_hasCriticalAllergiesAtHome_0_reference" inputPort="//@networknode.63/@ports/@port.0 //@networknode.16/@ports/@port.0" patternName="environmentConflict_29">
+  <networknode xmi:type="hipe.network:ReferenceNode" name="Team_hasCriticalAllergiesAtHome_0_reference" inputPort="//@networknode.62/@ports/@port.0 //@networknode.16/@ports/@port.0" patternName="environmentConflict_29">
     <ports xmi:type="hipe.network:Ports">
       <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.18" patternName="environmentConflict_29" matchingNode="//@networknode.15"/>
       <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.20" patternName="environmentConflict_29" matchingNode="//@networknode.15"/>
@@ -178,7 +190,7 @@
     </ports>
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//CriticalAllergie"/>
   </networknode>
-  <networknode xmi:type="hipe.network:ReferenceNode" name="Team_isAllergicToCriticalAllergie_0_reference" inputPort="//@networknode.64/@ports/@port.0 //@networknode.16/@ports/@port.1" patternName="environmentConflict_30">
+  <networknode xmi:type="hipe.network:ReferenceNode" name="Team_isAllergicToCriticalAllergie_0_reference" inputPort="//@networknode.63/@ports/@port.0 //@networknode.16/@ports/@port.1" patternName="environmentConflict_30">
     <ports xmi:type="hipe.network:Ports">
       <port xmi:type="hipe.network:SimplePort" portSlot="RIGHT" portTarget="//@networknode.18" patternName="environmentConflict_30" matchingNode="//@networknode.17"/>
       <port xmi:type="hipe.network:SimplePort" portSlot="RIGHT" portTarget="//@networknode.20" patternName="environmentConflict_30" matchingNode="//@networknode.17"/>
@@ -190,12 +202,12 @@
   <networknode xmi:type="hipe.network:JunctionNode" name="environmentConflict_28_junction" inputPort="//@networknode.15/@ports/@port.0 //@networknode.17/@ports/@port.0" patternName="environmentConflict_28" overlaps="//@networknode.18/@allOverlaps.0" mappings="//@networknode.18/@allMappings.0">
     <ports xmi:type="hipe.network:Ports">
       <port xmi:type="hipe.network:ConstraintPort" portSlot="CENTER" portTarget="//@networknode.19" patternName="environmentConflict_28" matchingNode="//@networknode.18" initializationCode="" constraintName="check_constraint_5" predicateCode="!h.equals(t)">
-        <indices>2</indices>
         <indices>0</indices>
+        <indices>2</indices>
         <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
         <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
-        <nodeNames>t</nodeNames>
         <nodeNames>h</nodeNames>
+        <nodeNames>t</nodeNames>
         <pattern xmi:type="HiPEPattern:HiPEPartialPattern" href="hipe-patterns.xmi#//@patterns.46"/>
       </port>
     </ports>
@@ -269,7 +281,7 @@
     <signatureElts xmi:type="hipe.network:IntegerToIntegerMapEntry" key="0" value="0"/>
     <signatureElts xmi:type="hipe.network:IntegerToIntegerMapEntry" key="2" value="1"/>
   </networknode>
-  <networknode xmi:type="hipe.network:JunctionNode" name="languageClash_43_junction" inputPort="//@networknode.65/@ports/@port.0 //@networknode.62/@ports/@port.1" patternName="languageClash_43" overlaps="//@networknode.22/@allOverlaps.0" mappings="//@networknode.22/@allMappings.0">
+  <networknode xmi:type="hipe.network:JunctionNode" name="languageClash_43_junction" inputPort="//@networknode.64/@ports/@port.0 //@networknode.61/@ports/@port.1" patternName="languageClash_43" overlaps="//@networknode.22/@allOverlaps.0" mappings="//@networknode.22/@allMappings.0">
     <ports xmi:type="hipe.network:Ports">
       <port xmi:type="hipe.network:ConstraintPort" portSlot="RIGHT" portTarget="//@networknode.23" patternName="languageClash_43" matchingNode="//@networknode.22" initializationCode="" constraintName="check_constraint_7" predicateCode="!h.equals(t2)">
         <indices>0</indices>
@@ -287,7 +299,7 @@
       <mapping xmi:type="hipe.network:Mapping" origin="RIGHT"/>
     </allMappings>
   </networknode>
-  <networknode xmi:type="hipe.network:JunctionNode" name="languageClash_41_junction" inputPort="//@networknode.63/@ports/@port.1 //@networknode.22/@ports/@port.0" patternName="languageClash_41" overlaps="//@networknode.23/@allOverlaps.0" mappings="//@networknode.23/@allMappings.0">
+  <networknode xmi:type="hipe.network:JunctionNode" name="languageClash_41_junction" inputPort="//@networknode.62/@ports/@port.1 //@networknode.22/@ports/@port.0" patternName="languageClash_41" overlaps="//@networknode.23/@allOverlaps.0" mappings="//@networknode.23/@allMappings.0">
     <ports xmi:type="hipe.network:Ports">
       <port xmi:type="hipe.network:ConstraintPort" portTarget="//@networknode.24" patternName="languageClash_41" matchingNode="//@networknode.23" initializationCode="" constraintName="check_constraint_8" predicateCode="!h.equals(t1) &amp;&amp; !t1.equals(t2) &amp;&amp; t1.getName()&lt;t2.getName()">
         <indices>1</indices>
@@ -324,16 +336,15 @@
     <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="t1" value="0"/>
     <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="t2" value="2"/>
   </networknode>
-  <networknode xmi:type="hipe.network:JunctionNode" name="languageClash2_47_junction" inputPort="//@networknode.64/@ports/@port.1 //@networknode.65/@ports/@port.1" patternName="languageClash2_47" overlaps="//@networknode.26/@allOverlaps.0" mappings="//@networknode.26/@allMappings.0">
+  <networknode xmi:type="hipe.network:JunctionNode" name="languageClash2_47_junction" inputPort="//@networknode.63/@ports/@port.1 //@networknode.64/@ports/@port.1" patternName="languageClash2_47" overlaps="//@networknode.26/@allOverlaps.0" mappings="//@networknode.26/@allMappings.0">
     <ports xmi:type="hipe.network:Ports">
-      <port xmi:type="hipe.network:ConstraintPort" portTarget="//@networknode.27" patternName="languageClash2_47" matchingNode="//@networknode.26" initializationCode="" constraintName="check_constraint_10" predicateCode="!h.equals(t) &amp;&amp; t.getName()&lt;h.getName()">
+      <port xmi:type="hipe.network:ConstraintPort" portTarget="//@networknode.27" patternName="languageClash2_47" matchingNode="//@networknode.26" initializationCode="" constraintName="check_constraint_10" predicateCode="!h.equals(t)">
         <indices>0</indices>
         <indices>1</indices>
         <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
         <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
         <nodeNames>h</nodeNames>
         <nodeNames>t</nodeNames>
-        <attributes xmi:type="ecore:EAttribute" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/name"/>
         <pattern xmi:type="HiPEPattern:HiPEPartialPattern" href="hipe-patterns.xmi#//@patterns.65"/>
       </port>
     </ports>
@@ -359,14 +370,14 @@
     <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="h" value="0"/>
     <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="t" value="1"/>
   </networknode>
-  <networknode xmi:type="hipe.network:ReferenceNode" name="Team_way_0_reference" inputPort="//@networknode.62/@ports/@port.2 //@networknode.30/@ports/@port.0" patternName="teamIsGuestAtDessert_53">
+  <networknode xmi:type="hipe.network:ReferenceNode" name="Team_way_0_reference" inputPort="//@networknode.61/@ports/@port.2 //@networknode.30/@ports/@port.0" patternName="teamIsGuestAtDessert_53">
     <ports xmi:type="hipe.network:Ports">
       <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.34" patternName="teamIsGuestAtDessert_53" matchingNode="//@networknode.29"/>
       <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.39" patternName="teamIsGuestAtDessert_53" matchingNode="//@networknode.29"/>
       <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.44" patternName="teamIsGuestAtDessert_53" matchingNode="//@networknode.29"/>
-      <port xmi:type="hipe.network:SimplePort" portSlot="RIGHT" portTarget="//@networknode.53" patternName="teamIsGuestAtDessert_53" matchingNode="//@networknode.29"/>
-      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.57" patternName="teamIsGuestAtDessert_53" matchingNode="//@networknode.29"/>
-      <port xmi:type="hipe.network:SimplePort" portSlot="RIGHT" portTarget="//@networknode.59" patternName="teamIsGuestAtDessert_53" matchingNode="//@networknode.29"/>
+      <port xmi:type="hipe.network:SimplePort" portSlot="RIGHT" portTarget="//@networknode.52" patternName="teamIsGuestAtDessert_53" matchingNode="//@networknode.29"/>
+      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.56" patternName="teamIsGuestAtDessert_53" matchingNode="//@networknode.29"/>
+      <port xmi:type="hipe.network:SimplePort" portSlot="RIGHT" portTarget="//@networknode.58" patternName="teamIsGuestAtDessert_53" matchingNode="//@networknode.29"/>
     </ports>
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/way"/>
     <srcType xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
@@ -379,26 +390,26 @@
     </ports>
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way"/>
   </networknode>
-  <networknode xmi:type="hipe.network:ReferenceNode" name="Way_destination_0_reference" inputPort="//@networknode.30/@ports/@port.1 //@networknode.63/@ports/@port.2" patternName="teamIsGuestAtDessert_57">
+  <networknode xmi:type="hipe.network:ReferenceNode" name="Way_destination_0_reference" inputPort="//@networknode.30/@ports/@port.1 //@networknode.62/@ports/@port.2" patternName="teamIsGuestAtDessert_57">
     <ports xmi:type="hipe.network:Ports">
       <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.33" patternName="teamIsGuestAtDessert_57" matchingNode="//@networknode.31"/>
       <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.38" patternName="teamIsGuestAtDessert_57" matchingNode="//@networknode.31"/>
       <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.43" patternName="teamIsGuestAtDessert_57" matchingNode="//@networknode.31"/>
-      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.53" patternName="teamIsGuestAtDessert_57" matchingNode="//@networknode.31"/>
-      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.56" patternName="teamIsGuestAtDessert_57" matchingNode="//@networknode.31"/>
-      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.59" patternName="teamIsGuestAtDessert_57" matchingNode="//@networknode.31"/>
+      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.52" patternName="teamIsGuestAtDessert_57" matchingNode="//@networknode.31"/>
+      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.55" patternName="teamIsGuestAtDessert_57" matchingNode="//@networknode.31"/>
+      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.58" patternName="teamIsGuestAtDessert_57" matchingNode="//@networknode.31"/>
     </ports>
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way/destination"/>
     <srcType xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way"/>
     <trgType xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </networknode>
-  <networknode xmi:type="hipe.network:ReferenceNode" name="Team_hosts_0_reference" inputPort="//@networknode.64/@ports/@port.2 //@networknode.67/@ports/@port.1" patternName="teamIsGuestAtDessert_58">
+  <networknode xmi:type="hipe.network:ReferenceNode" name="Team_hosts_0_reference" inputPort="//@networknode.63/@ports/@port.2 //@networknode.66/@ports/@port.1" patternName="teamIsGuestAtDessert_58">
     <ports xmi:type="hipe.network:Ports">
       <port xmi:type="hipe.network:SimplePort" portSlot="RIGHT" portTarget="//@networknode.33" patternName="teamIsGuestAtDessert_58" matchingNode="//@networknode.32"/>
       <port xmi:type="hipe.network:SimplePort" portSlot="RIGHT" portTarget="//@networknode.38" patternName="teamIsGuestAtDessert_58" matchingNode="//@networknode.32"/>
       <port xmi:type="hipe.network:SimplePort" portSlot="RIGHT" portTarget="//@networknode.43" patternName="teamIsGuestAtDessert_58" matchingNode="//@networknode.32"/>
-      <port xmi:type="hipe.network:SimplePort" portSlot="RIGHT" portTarget="//@networknode.56" patternName="teamIsGuestAtDessert_58" matchingNode="//@networknode.32"/>
-      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.60" patternName="teamIsGuestAtDessert_58" matchingNode="//@networknode.32"/>
+      <port xmi:type="hipe.network:SimplePort" portSlot="RIGHT" portTarget="//@networknode.55" patternName="teamIsGuestAtDessert_58" matchingNode="//@networknode.32"/>
+      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.59" patternName="teamIsGuestAtDessert_58" matchingNode="//@networknode.32"/>
     </ports>
     <type xmi:type="ecore:EReference" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/hosts"/>
     <srcType xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
@@ -420,12 +431,12 @@
   <networknode xmi:type="hipe.network:JunctionNode" name="teamIsGuestAtDessert_52_junction" inputPort="//@networknode.29/@ports/@port.0 //@networknode.33/@ports/@port.0" patternName="teamIsGuestAtDessert_52" overlaps="//@networknode.34/@allOverlaps.0" mappings="//@networknode.34/@allMappings.0">
     <ports xmi:type="hipe.network:Ports">
       <port xmi:type="hipe.network:ConstraintPort" portTarget="//@networknode.35" patternName="teamIsGuestAtDessert_52" matchingNode="//@networknode.34" initializationCode="" constraintName="check_constraint_12" predicateCode="!h.equals(t)">
-        <indices>2</indices>
         <indices>0</indices>
+        <indices>2</indices>
         <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
         <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
-        <nodeNames>h</nodeNames>
         <nodeNames>t</nodeNames>
+        <nodeNames>h</nodeNames>
         <pattern xmi:type="HiPEPattern:HiPEPartialPattern" href="hipe-patterns.xmi#//@patterns.70"/>
       </port>
     </ports>
@@ -479,12 +490,12 @@
   <networknode xmi:type="hipe.network:JunctionNode" name="teamIsGuestAtMain_63_junction" inputPort="//@networknode.29/@ports/@port.1 //@networknode.38/@ports/@port.0" patternName="teamIsGuestAtMain_63" overlaps="//@networknode.39/@allOverlaps.0" mappings="//@networknode.39/@allMappings.0">
     <ports xmi:type="hipe.network:Ports">
       <port xmi:type="hipe.network:ConstraintPort" portTarget="//@networknode.40" patternName="teamIsGuestAtMain_63" matchingNode="//@networknode.39" initializationCode="" constraintName="check_constraint_14" predicateCode="!h.equals(t)">
-        <indices>0</indices>
         <indices>2</indices>
+        <indices>0</indices>
         <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
         <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
-        <nodeNames>t</nodeNames>
         <nodeNames>h</nodeNames>
+        <nodeNames>t</nodeNames>
         <pattern xmi:type="HiPEPattern:HiPEPartialPattern" href="hipe-patterns.xmi#//@patterns.81"/>
       </port>
     </ports>
@@ -538,12 +549,12 @@
   <networknode xmi:type="hipe.network:JunctionNode" name="teamIsGuestAtStarter_74_junction" inputPort="//@networknode.29/@ports/@port.2 //@networknode.43/@ports/@port.0" patternName="teamIsGuestAtStarter_74" overlaps="//@networknode.44/@allOverlaps.0" mappings="//@networknode.44/@allMappings.0">
     <ports xmi:type="hipe.network:Ports">
       <port xmi:type="hipe.network:ConstraintPort" portTarget="//@networknode.45" patternName="teamIsGuestAtStarter_74" matchingNode="//@networknode.44" initializationCode="" constraintName="check_constraint_16" predicateCode="!h.equals(t)">
-        <indices>2</indices>
         <indices>0</indices>
+        <indices>2</indices>
         <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
         <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
-        <nodeNames>h</nodeNames>
         <nodeNames>t</nodeNames>
+        <nodeNames>h</nodeNames>
         <pattern xmi:type="HiPEPattern:HiPEPartialPattern" href="hipe-patterns.xmi#//@patterns.92"/>
       </port>
     </ports>
@@ -581,15 +592,15 @@
     <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="t" value="0"/>
     <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="w" value="1"/>
   </networknode>
-  <networknode xmi:type="hipe.network:JunctionNode" name="teamPair_83_junction" inputPort="//@networknode.65/@ports/@port.2 //@networknode.62/@ports/@port.3" patternName="teamPair_83" overlaps="//@networknode.48/@allOverlaps.0" mappings="//@networknode.48/@allMappings.0">
+  <networknode xmi:type="hipe.network:JunctionNode" name="teamPair_83_junction" inputPort="//@networknode.64/@ports/@port.2 //@networknode.61/@ports/@port.3" patternName="teamPair_83" overlaps="//@networknode.48/@allOverlaps.0" mappings="//@networknode.48/@allMappings.0">
     <ports xmi:type="hipe.network:Ports">
       <port xmi:type="hipe.network:ConstraintPort" portSlot="CENTER" portTarget="//@networknode.49" patternName="teamPair_83" matchingNode="//@networknode.48" initializationCode="" constraintName="check_constraint_18" predicateCode="!t1.equals(t2) &amp;&amp; t1.getName()&lt;t2.getName()">
         <indices>0</indices>
         <indices>1</indices>
         <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
         <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
-        <nodeNames>t2</nodeNames>
         <nodeNames>t1</nodeNames>
+        <nodeNames>t2</nodeNames>
         <attributes xmi:type="ecore:EAttribute" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/name"/>
         <pattern xmi:type="HiPEPattern:HiPEPartialPattern" href="hipe-patterns.xmi#//@patterns.101"/>
       </port>
@@ -601,54 +612,38 @@
     </allMappings>
   </networknode>
   <networknode xmi:type="hipe.network:ProductionNode" name="teamPair_production" inputPort="//@networknode.48/@ports/@port.0" patternName="teamPair">
-    <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="t1" value="1"/>
-    <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="t2" value="0"/>
+    <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="t1" value="0"/>
+    <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="t2" value="1"/>
   </networknode>
-  <networknode xmi:type="hipe.network:JunctionNode" name="teamPairAtCourse_88_junction" inputPort="//@networknode.66/@ports/@port.2 //@networknode.63/@ports/@port.3" patternName="teamPairAtCourse_88" overlaps="//@networknode.50/@allOverlaps.0" mappings="//@networknode.50/@allMappings.0">
+  <networknode xmi:type="hipe.network:JunctionNode" name="teamPairAtCourse_86_junction" inputPort="//@networknode.6/@ports/@port.2 //@networknode.65/@ports/@port.2" patternName="teamPairAtCourse_86" overlaps="//@networknode.50/@allOverlaps.0" hasLocalNodes="true" mappings="//@networknode.50/@allMappings.0">
     <ports xmi:type="hipe.network:Ports">
-      <port xmi:type="hipe.network:SimplePort" portSlot="RIGHT" portTarget="//@networknode.51" patternName="teamPairAtCourse_88" matchingNode="//@networknode.50"/>
+      <port xmi:type="hipe.network:SimplePort" portSlot="CENTER" portTarget="//@networknode.51" patternName="teamPairAtCourse_86" matchingNode="//@networknode.50"/>
     </ports>
     <allOverlaps xmi:type="hipe.network:Overlaps"/>
-    <allMappings xmi:type="hipe.network:Mappings">
+    <allMappings xmi:type="hipe.network:Mappings" hasLocalNodes="true">
       <mapping xmi:type="hipe.network:Mapping"/>
+      <mapping xmi:type="hipe.network:Mapping" index="2"/>
       <mapping xmi:type="hipe.network:Mapping" origin="RIGHT"/>
+      <signatureMapping xmi:type="hipe.network:Mapping"/>
+      <signatureMapping xmi:type="hipe.network:Mapping" index="2"/>
+      <signatureMapping xmi:type="hipe.network:Mapping" origin="RIGHT"/>
     </allMappings>
   </networknode>
-  <networknode xmi:type="hipe.network:JunctionNode" name="teamPairAtCourse_86_junction" inputPort="//@networknode.64/@ports/@port.3 //@networknode.50/@ports/@port.0" patternName="teamPairAtCourse_86" overlaps="//@networknode.51/@allOverlaps.0" mappings="//@networknode.51/@allMappings.0">
+  <networknode xmi:type="hipe.network:ProductionNode" name="teamPairAtCourse_production" inputPort="//@networknode.50/@ports/@port.0" patternName="teamPairAtCourse">
+    <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="c" value="2"/>
+    <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="t1" value="0"/>
+    <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="t2" value="1"/>
+  </networknode>
+  <networknode xmi:type="hipe.network:JunctionNode" name="trans_GuestGuest_90_junction" inputPort="//@networknode.31/@ports/@port.3 //@networknode.29/@ports/@port.3" patternName="trans_GuestGuest_90" overlaps="//@networknode.52/@allOverlaps.0" mappings="//@networknode.52/@allMappings.0">
     <ports xmi:type="hipe.network:Ports">
-      <port xmi:type="hipe.network:ConstraintPort" portSlot="CENTER" portTarget="//@networknode.52" patternName="teamPairAtCourse_86" matchingNode="//@networknode.51" initializationCode="" constraintName="check_constraint_19" predicateCode="!t1.equals(t2) &amp;&amp; t1.getName()&lt;t2.getName()">
+      <port xmi:type="hipe.network:ConstraintPort" portSlot="RIGHT" portTarget="//@networknode.53" patternName="trans_GuestGuest_90" matchingNode="//@networknode.52" initializationCode="" constraintName="check_constraint_20" predicateCode="!h1.equals(h2)">
         <indices>2</indices>
-        <indices>0</indices>
-        <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
-        <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
-        <nodeNames>t1</nodeNames>
-        <nodeNames>t2</nodeNames>
-        <attributes xmi:type="ecore:EAttribute" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/name"/>
-        <pattern xmi:type="HiPEPattern:HiPEPartialPattern" href="hipe-patterns.xmi#//@patterns.104"/>
-      </port>
-    </ports>
-    <allOverlaps xmi:type="hipe.network:Overlaps"/>
-    <allMappings xmi:type="hipe.network:Mappings">
-      <mapping xmi:type="hipe.network:Mapping"/>
-      <mapping xmi:type="hipe.network:Mapping" origin="RIGHT"/>
-      <mapping xmi:type="hipe.network:Mapping" origin="RIGHT" index="1"/>
-    </allMappings>
-  </networknode>
-  <networknode xmi:type="hipe.network:ProductionNode" name="teamPairAtCourse_production" inputPort="//@networknode.51/@ports/@port.0" patternName="teamPairAtCourse">
-    <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="c" value="1"/>
-    <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="t1" value="2"/>
-    <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="t2" value="0"/>
-  </networknode>
-  <networknode xmi:type="hipe.network:JunctionNode" name="trans_GuestGuest_93_junction" inputPort="//@networknode.31/@ports/@port.3 //@networknode.29/@ports/@port.3" patternName="trans_GuestGuest_93" overlaps="//@networknode.53/@allOverlaps.0" mappings="//@networknode.53/@allMappings.0">
-    <ports xmi:type="hipe.network:Ports">
-      <port xmi:type="hipe.network:ConstraintPort" portSlot="RIGHT" portTarget="//@networknode.54" patternName="trans_GuestGuest_93" matchingNode="//@networknode.53" initializationCode="" constraintName="check_constraint_20" predicateCode="!h1.equals(h2)">
         <indices>1</indices>
-        <indices>2</indices>
         <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
         <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
-        <nodeNames>h2</nodeNames>
         <nodeNames>h1</nodeNames>
-        <pattern xmi:type="HiPEPattern:HiPEPartialPattern" href="hipe-patterns.xmi#//@patterns.111"/>
+        <nodeNames>h2</nodeNames>
+        <pattern xmi:type="HiPEPattern:HiPEPartialPattern" href="hipe-patterns.xmi#//@patterns.108"/>
       </port>
     </ports>
     <allOverlaps xmi:type="hipe.network:Overlaps">
@@ -660,19 +655,19 @@
       <mapping xmi:type="hipe.network:Mapping" origin="RIGHT"/>
     </allMappings>
   </networknode>
-  <networknode xmi:type="hipe.network:JunctionNode" name="trans_GuestGuest_91_junction" inputPort="//@networknode.65/@ports/@port.3 //@networknode.53/@ports/@port.0" patternName="trans_GuestGuest_91" overlaps="//@networknode.54/@allOverlaps.0" mappings="//@networknode.54/@allMappings.0">
+  <networknode xmi:type="hipe.network:JunctionNode" name="trans_GuestGuest_88_junction" inputPort="//@networknode.62/@ports/@port.3 //@networknode.52/@ports/@port.0" patternName="trans_GuestGuest_88" overlaps="//@networknode.53/@allOverlaps.0" mappings="//@networknode.53/@allMappings.0">
     <ports xmi:type="hipe.network:Ports">
-      <port xmi:type="hipe.network:ConstraintPort" portSlot="CENTER" portTarget="//@networknode.55" patternName="trans_GuestGuest_91" matchingNode="//@networknode.54" initializationCode="" constraintName="check_constraint_21" predicateCode="!h1.equals(t) &amp;&amp; !h2.equals(t)">
+      <port xmi:type="hipe.network:ConstraintPort" portSlot="CENTER" portTarget="//@networknode.54" patternName="trans_GuestGuest_88" matchingNode="//@networknode.53" initializationCode="" constraintName="check_constraint_21" predicateCode="!h1.equals(t) &amp;&amp; !h2.equals(t)">
+        <indices>3</indices>
         <indices>0</indices>
         <indices>2</indices>
-        <indices>3</indices>
         <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
         <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
         <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
+        <nodeNames>h1</nodeNames>
         <nodeNames>t</nodeNames>
         <nodeNames>h2</nodeNames>
-        <nodeNames>h1</nodeNames>
-        <pattern xmi:type="HiPEPattern:HiPEPartialPattern" href="hipe-patterns.xmi#//@patterns.109"/>
+        <pattern xmi:type="HiPEPattern:HiPEPartialPattern" href="hipe-patterns.xmi#//@patterns.106"/>
       </port>
     </ports>
     <allOverlaps xmi:type="hipe.network:Overlaps"/>
@@ -683,15 +678,15 @@
       <mapping xmi:type="hipe.network:Mapping" origin="RIGHT" index="2"/>
     </allMappings>
   </networknode>
-  <networknode xmi:type="hipe.network:ProductionNode" name="trans_GuestGuest_production" inputPort="//@networknode.54/@ports/@port.0" patternName="trans_GuestGuest">
+  <networknode xmi:type="hipe.network:ProductionNode" name="trans_GuestGuest_production" inputPort="//@networknode.53/@ports/@port.0" patternName="trans_GuestGuest">
     <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="h1" value="3"/>
     <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="h2" value="2"/>
     <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="t" value="0"/>
     <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="w" value="1"/>
   </networknode>
-  <networknode xmi:type="hipe.network:JunctionNode" name="trans_GuestHost_101_junction" inputPort="//@networknode.31/@ports/@port.4 //@networknode.32/@ports/@port.3" patternName="trans_GuestHost_101" overlaps="//@networknode.56/@allOverlaps.0" mappings="//@networknode.56/@allMappings.0">
+  <networknode xmi:type="hipe.network:JunctionNode" name="trans_GuestHost_98_junction" inputPort="//@networknode.31/@ports/@port.4 //@networknode.32/@ports/@port.3" patternName="trans_GuestHost_98" overlaps="//@networknode.55/@allOverlaps.0" mappings="//@networknode.55/@allMappings.0">
     <ports xmi:type="hipe.network:Ports">
-      <port xmi:type="hipe.network:SimplePort" portSlot="RIGHT" portTarget="//@networknode.57" patternName="trans_GuestHost_101" matchingNode="//@networknode.56"/>
+      <port xmi:type="hipe.network:SimplePort" portSlot="RIGHT" portTarget="//@networknode.56" patternName="trans_GuestHost_98" matchingNode="//@networknode.55"/>
     </ports>
     <allOverlaps xmi:type="hipe.network:Overlaps">
       <overlap xmi:type="hipe.network:Overlap" leftIndex="1"/>
@@ -702,16 +697,16 @@
       <mapping xmi:type="hipe.network:Mapping" origin="RIGHT" index="1"/>
     </allMappings>
   </networknode>
-  <networknode xmi:type="hipe.network:JunctionNode" name="trans_GuestHost_99_junction" inputPort="//@networknode.29/@ports/@port.4 //@networknode.56/@ports/@port.0" patternName="trans_GuestHost_99" overlaps="//@networknode.57/@allOverlaps.0" mappings="//@networknode.57/@allMappings.0">
+  <networknode xmi:type="hipe.network:JunctionNode" name="trans_GuestHost_96_junction" inputPort="//@networknode.29/@ports/@port.4 //@networknode.55/@ports/@port.0" patternName="trans_GuestHost_96" overlaps="//@networknode.56/@allOverlaps.0" mappings="//@networknode.56/@allMappings.0">
     <ports xmi:type="hipe.network:Ports">
-      <port xmi:type="hipe.network:ConstraintPort" portSlot="CENTER" portTarget="//@networknode.58" patternName="trans_GuestHost_99" matchingNode="//@networknode.57" initializationCode="" constraintName="check_constraint_22" predicateCode="!h1.equals(t)">
-        <indices>2</indices>
+      <port xmi:type="hipe.network:ConstraintPort" portSlot="CENTER" portTarget="//@networknode.57" patternName="trans_GuestHost_96" matchingNode="//@networknode.56" initializationCode="" constraintName="check_constraint_22" predicateCode="!h1.equals(t)">
         <indices>0</indices>
+        <indices>2</indices>
         <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
         <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
-        <nodeNames>t</nodeNames>
         <nodeNames>h1</nodeNames>
-        <pattern xmi:type="HiPEPattern:HiPEPartialPattern" href="hipe-patterns.xmi#//@patterns.117"/>
+        <nodeNames>t</nodeNames>
+        <pattern xmi:type="HiPEPattern:HiPEPartialPattern" href="hipe-patterns.xmi#//@patterns.114"/>
       </port>
     </ports>
     <allOverlaps xmi:type="hipe.network:Overlaps">
@@ -724,22 +719,22 @@
       <mapping xmi:type="hipe.network:Mapping" origin="RIGHT" index="2"/>
     </allMappings>
   </networknode>
-  <networknode xmi:type="hipe.network:ProductionNode" name="trans_GuestHost_production" inputPort="//@networknode.57/@ports/@port.0" patternName="trans_GuestHost">
+  <networknode xmi:type="hipe.network:ProductionNode" name="trans_GuestHost_production" inputPort="//@networknode.56/@ports/@port.0" patternName="trans_GuestHost">
     <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="ct" value="3"/>
     <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="h1" value="0"/>
     <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="t" value="2"/>
     <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="w" value="1"/>
   </networknode>
-  <networknode xmi:type="hipe.network:JunctionNode" name="trans_HostGuest_110_junction" inputPort="//@networknode.31/@ports/@port.5 //@networknode.29/@ports/@port.5" patternName="trans_HostGuest_110" overlaps="//@networknode.59/@allOverlaps.0" mappings="//@networknode.59/@allMappings.0">
+  <networknode xmi:type="hipe.network:JunctionNode" name="trans_HostGuest_107_junction" inputPort="//@networknode.31/@ports/@port.5 //@networknode.29/@ports/@port.5" patternName="trans_HostGuest_107" overlaps="//@networknode.58/@allOverlaps.0" mappings="//@networknode.58/@allMappings.0">
     <ports xmi:type="hipe.network:Ports">
-      <port xmi:type="hipe.network:ConstraintPort" portSlot="RIGHT" portTarget="//@networknode.60" patternName="trans_HostGuest_110" matchingNode="//@networknode.59" initializationCode="" constraintName="check_constraint_23" predicateCode="!h2.equals(t)">
-        <indices>2</indices>
+      <port xmi:type="hipe.network:ConstraintPort" portSlot="RIGHT" portTarget="//@networknode.59" patternName="trans_HostGuest_107" matchingNode="//@networknode.58" initializationCode="" constraintName="check_constraint_23" predicateCode="!h2.equals(t)">
         <indices>1</indices>
+        <indices>2</indices>
         <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
         <types xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
-        <nodeNames>t</nodeNames>
         <nodeNames>h2</nodeNames>
-        <pattern xmi:type="HiPEPattern:HiPEPartialPattern" href="hipe-patterns.xmi#//@patterns.128"/>
+        <nodeNames>t</nodeNames>
+        <pattern xmi:type="HiPEPattern:HiPEPartialPattern" href="hipe-patterns.xmi#//@patterns.125"/>
       </port>
     </ports>
     <allOverlaps xmi:type="hipe.network:Overlaps">
@@ -751,9 +746,9 @@
       <mapping xmi:type="hipe.network:Mapping" origin="RIGHT"/>
     </allMappings>
   </networknode>
-  <networknode xmi:type="hipe.network:JunctionNode" name="trans_HostGuest_108_junction" inputPort="//@networknode.32/@ports/@port.4 //@networknode.59/@ports/@port.0" patternName="trans_HostGuest_108" overlaps="//@networknode.60/@allOverlaps.0" mappings="//@networknode.60/@allMappings.0">
+  <networknode xmi:type="hipe.network:JunctionNode" name="trans_HostGuest_105_junction" inputPort="//@networknode.32/@ports/@port.4 //@networknode.58/@ports/@port.0" patternName="trans_HostGuest_105" overlaps="//@networknode.59/@allOverlaps.0" mappings="//@networknode.59/@allMappings.0">
     <ports xmi:type="hipe.network:Ports">
-      <port xmi:type="hipe.network:SimplePort" portSlot="CENTER" portTarget="//@networknode.61" patternName="trans_HostGuest_108" matchingNode="//@networknode.60"/>
+      <port xmi:type="hipe.network:SimplePort" portSlot="CENTER" portTarget="//@networknode.60" patternName="trans_HostGuest_105" matchingNode="//@networknode.59"/>
     </ports>
     <allOverlaps xmi:type="hipe.network:Overlaps">
       <overlap xmi:type="hipe.network:Overlap" rightIndex="2"/>
@@ -765,7 +760,7 @@
       <mapping xmi:type="hipe.network:Mapping" origin="RIGHT" index="1"/>
     </allMappings>
   </networknode>
-  <networknode xmi:type="hipe.network:ProductionNode" name="trans_HostGuest_production" inputPort="//@networknode.60/@ports/@port.0" patternName="trans_HostGuest">
+  <networknode xmi:type="hipe.network:ProductionNode" name="trans_HostGuest_production" inputPort="//@networknode.59/@ports/@port.0" patternName="trans_HostGuest">
     <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="c" value="1"/>
     <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="h2" value="3"/>
     <labelToIndex xmi:type="hipe.network:StringToIntegerMapEntry" key="t" value="0"/>
@@ -773,52 +768,50 @@
   </networknode>
   <networknode xmi:type="hipe.network:ObjectNode" name="Team_object_SP0" patternName="collectiveLanguagePairGuests_4" dispatchnode="//@networknode.0">
     <ports xmi:type="hipe.network:Ports">
-      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.2" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.62"/>
-      <port xmi:type="hipe.network:SimplePort" portSlot="RIGHT" portTarget="//@networknode.22" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.62"/>
-      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.29" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.62"/>
-      <port xmi:type="hipe.network:SimplePort" portSlot="RIGHT" portTarget="//@networknode.48" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.62"/>
+      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.2" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.61"/>
+      <port xmi:type="hipe.network:SimplePort" portSlot="RIGHT" portTarget="//@networknode.22" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.61"/>
+      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.29" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.61"/>
+      <port xmi:type="hipe.network:SimplePort" portSlot="RIGHT" portTarget="//@networknode.48" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.61"/>
     </ports>
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </networknode>
   <networknode xmi:type="hipe.network:ObjectNode" name="Team_object_SP1" patternName="collectiveLanguagePairGuests_4" dispatchnode="//@networknode.0">
     <ports xmi:type="hipe.network:Ports">
-      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.15" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.63"/>
-      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.23" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.63"/>
-      <port xmi:type="hipe.network:SimplePort" portSlot="RIGHT" portTarget="//@networknode.31" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.63"/>
-      <port xmi:type="hipe.network:SimplePort" portSlot="RIGHT" portTarget="//@networknode.50" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.63"/>
+      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.15" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.62"/>
+      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.23" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.62"/>
+      <port xmi:type="hipe.network:SimplePort" portSlot="RIGHT" portTarget="//@networknode.31" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.62"/>
+      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.53" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.62"/>
     </ports>
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </networknode>
   <networknode xmi:type="hipe.network:ObjectNode" name="Team_object_SP2" patternName="collectiveLanguagePairGuests_4" dispatchnode="//@networknode.0">
     <ports xmi:type="hipe.network:Ports">
-      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.17" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.64"/>
-      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.26" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.64"/>
-      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.32" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.64"/>
-      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.51" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.64"/>
+      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.17" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.63"/>
+      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.26" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.63"/>
+      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.32" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.63"/>
     </ports>
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </networknode>
   <networknode xmi:type="hipe.network:ObjectNode" name="Team_object_SP3" patternName="collectiveLanguagePairGuests_4" dispatchnode="//@networknode.0">
     <ports xmi:type="hipe.network:Ports">
-      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.22" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.65"/>
-      <port xmi:type="hipe.network:SimplePort" portSlot="RIGHT" portTarget="//@networknode.26" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.65"/>
-      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.48" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.65"/>
-      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.54" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.65"/>
+      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.22" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.64"/>
+      <port xmi:type="hipe.network:SimplePort" portSlot="RIGHT" portTarget="//@networknode.26" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.64"/>
+      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.48" patternName="collectiveLanguagePairGuests_4" matchingNode="//@networknode.64"/>
     </ports>
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   </networknode>
   <networknode xmi:type="hipe.network:ObjectNode" name="Course_object_SP0" patternName="courseIsDessert_25" dispatchnode="//@networknode.0">
     <ports xmi:type="hipe.network:Ports">
-      <port xmi:type="hipe.network:SimplePort" portSlot="CENTER" portTarget="//@networknode.12" patternName="courseIsDessert_25" matchingNode="//@networknode.66"/>
-      <port xmi:type="hipe.network:SimplePort" portSlot="CENTER" portTarget="//@networknode.14" patternName="courseIsDessert_25" matchingNode="//@networknode.66"/>
-      <port xmi:type="hipe.network:SimplePort" portTarget="//@networknode.50" patternName="courseIsDessert_25" matchingNode="//@networknode.66"/>
+      <port xmi:type="hipe.network:SimplePort" portSlot="CENTER" portTarget="//@networknode.12" patternName="courseIsDessert_25" matchingNode="//@networknode.65"/>
+      <port xmi:type="hipe.network:SimplePort" portSlot="CENTER" portTarget="//@networknode.14" patternName="courseIsDessert_25" matchingNode="//@networknode.65"/>
+      <port xmi:type="hipe.network:SimplePort" portSlot="RIGHT" portTarget="//@networknode.50" patternName="courseIsDessert_25" matchingNode="//@networknode.65"/>
     </ports>
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Course"/>
   </networknode>
   <networknode xmi:type="hipe.network:ObjectNode" name="Course_object_SP1" patternName="courseIsDessert_25" dispatchnode="//@networknode.0">
     <ports xmi:type="hipe.network:Ports">
-      <port xmi:type="hipe.network:SimplePort" portSlot="CENTER" portTarget="//@networknode.13" patternName="courseIsDessert_25" matchingNode="//@networknode.67"/>
-      <port xmi:type="hipe.network:SimplePort" portSlot="RIGHT" portTarget="//@networknode.32" patternName="courseIsDessert_25" matchingNode="//@networknode.67"/>
+      <port xmi:type="hipe.network:SimplePort" portSlot="CENTER" portTarget="//@networknode.13" patternName="courseIsDessert_25" matchingNode="//@networknode.66"/>
+      <port xmi:type="hipe.network:SimplePort" portSlot="RIGHT" portTarget="//@networknode.32" patternName="courseIsDessert_25" matchingNode="//@networknode.66"/>
     </ports>
     <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Course"/>
   </networknode>

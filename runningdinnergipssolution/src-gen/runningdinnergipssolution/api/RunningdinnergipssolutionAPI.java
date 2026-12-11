@@ -207,7 +207,7 @@ public class RunningdinnergipssolutionAPI extends GraphTransformationAPI {
 	}
 	/**
 	* Creates a new instance of the pattern <code>collectiveLanguagePairGuests()</code> which does the following:
-	* ALright nochmal verbessert. Jetzt wird nur noch auf die zwei gast Teams geprüft. Das ganze funktioniert, dawir in GuestAt schon prüfen, ob Guest und Host die gleiche Sprache sprechen und da wir nur zwei Sprachenim anmeldeformular anbieten, wird so schon sichergestellt, dass alle Teams an einem gang die gleiche sprache sprechen
+	* ALright nochmal verbessert. Jetzt wird nur noch auf die zwei gast Teams geprüft. Das ganze funktioniert, dawir in GuestAt schon prüfen, ob Guest und Host die gleiche Sprache sprechen und da wir nur zwei Sprachenim anmeldeformular anbieten, wird so schon sichergestellt, dass alle Teams an einem gang die gleiche sprache sprechenich glaube hier kann man auch das pattern collectiveLanguageth benutzen, man muss dann nur drauf achten das h != h in unserem kontext
 	*
 	* @return the new instance of the pattern»
 	*/

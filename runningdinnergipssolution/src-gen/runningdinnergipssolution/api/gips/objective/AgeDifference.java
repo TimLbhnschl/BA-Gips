@@ -33,16 +33,6 @@ public class AgeDifference extends GipsTypeLinearFunction<Runningdinnergipssolut
 		builder_2(terms, context);
 	}
 		
-	protected void builder_0(final List<Term> terms, final Team context) {
-		engine.getMapper("guestAtStarter").getMappings()
-			.values()
-			.parallelStream()
-			.map(mapping -> (GuestAtStarterMapping) mapping)
-		.filter(elt -> elt.getT().equals(context))
-		.forEach(elt -> {
-			terms.add(new Term(elt, (double) ((1.0) * ((Math.abs(context.getAge() + (-1.0) * (elt.getH().getAge()))) / ((context.getAge() + elt.getH().getAge()) / (2)))) * ((Math.abs(context.getAge() + (-1.0) * (elt.getH().getAge()))) / ((context.getAge() + elt.getH().getAge()) / (2)))));
-		});
-	}
 	protected void builder_1(final List<Term> terms, final Team context) {
 		engine.getMapper("guestAtMain").getMappings()
 			.values()
@@ -50,7 +40,17 @@ public class AgeDifference extends GipsTypeLinearFunction<Runningdinnergipssolut
 			.map(mapping -> (GuestAtMainMapping) mapping)
 		.filter(elt -> elt.getT().equals(context))
 		.forEach(elt -> {
-			terms.add(new Term(elt, (double) ((1.0) * ((Math.abs(context.getAge() + (-1.0) * (elt.getH().getAge()))) / ((context.getAge() + elt.getH().getAge()) / (2)))) * ((Math.abs(context.getAge() + (-1.0) * (elt.getH().getAge()))) / ((context.getAge() + elt.getH().getAge()) / (2)))));
+			terms.add(new Term(elt, (double) ((1.0) * ((Math.abs(context.getAge() + (-1.0) * (elt.getH().getAge()))) / ((context.getAge() + elt.getH().getAge()) / (2.0)))) * ((Math.abs(context.getAge() + (-1.0) * (elt.getH().getAge()))) / ((context.getAge() + elt.getH().getAge()) / (2.0)))));
+		});
+	}
+	protected void builder_0(final List<Term> terms, final Team context) {
+		engine.getMapper("guestAtStarter").getMappings()
+			.values()
+			.parallelStream()
+			.map(mapping -> (GuestAtStarterMapping) mapping)
+		.filter(elt -> elt.getT().equals(context))
+		.forEach(elt -> {
+			terms.add(new Term(elt, (double) ((1.0) * ((Math.abs(context.getAge() + (-1.0) * (elt.getH().getAge()))) / ((context.getAge() + elt.getH().getAge()) / (2.0)))) * ((Math.abs(context.getAge() + (-1.0) * (elt.getH().getAge()))) / ((context.getAge() + elt.getH().getAge()) / (2.0)))));
 		});
 	}
 	protected void builder_2(final List<Term> terms, final Team context) {
@@ -60,7 +60,7 @@ public class AgeDifference extends GipsTypeLinearFunction<Runningdinnergipssolut
 			.map(mapping -> (GuestAtDessertMapping) mapping)
 		.filter(elt -> elt.getT().equals(context))
 		.forEach(elt -> {
-			terms.add(new Term(elt, (double) ((1.0) * ((Math.abs(context.getAge() + (-1.0) * (elt.getH().getAge()))) / ((context.getAge() + elt.getH().getAge()) / (2)))) * ((Math.abs(context.getAge() + (-1.0) * (elt.getH().getAge()))) / ((context.getAge() + elt.getH().getAge()) / (2)))));
+			terms.add(new Term(elt, (double) ((1.0) * ((Math.abs(context.getAge() + (-1.0) * (elt.getH().getAge()))) / ((context.getAge() + elt.getH().getAge()) / (2.0)))) * ((Math.abs(context.getAge() + (-1.0) * (elt.getH().getAge()))) / ((context.getAge() + elt.getH().getAge()) / (2.0)))));
 		});
 	}
 	

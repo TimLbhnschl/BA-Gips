@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GipsIntermediate:GipsIntermediateModel xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:GipsIntermediate="platform:/resource/org.emoflon.gips.intermediate/model/GipsIntermediate.ecore" xmlns:IBeXPatternModel="platform:/resource/org.emoflon.ibex.patternmodel/model/IBeXPatternModel.ecore" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xsi:schemaLocation="platform:/resource/org.emoflon.gips.intermediate/model/GipsIntermediate.ecore java://org.emoflon.gips.intermediate.GipsIntermediate.GipsIntermediatePackage platform:/resource/org.emoflon.ibex.patternmodel/model/IBeXPatternModel.ecore java://org.emoflon.ibex.patternmodel.IBeXPatternModel.IBeXPatternModelPackage http://www.eclipse.org/emf/2002/Ecore java://org.eclipse.emf.ecore.EcorePackage" name="Model" requiredPatterns="//@ibexModel/@patternSet/@contextPatterns.11 //@ibexModel/@patternSet/@contextPatterns.2 //@ibexModel/@patternSet/@contextPatterns.15 //@ibexModel/@patternSet/@contextPatterns.17 //@ibexModel/@patternSet/@contextPatterns.9 //@ibexModel/@patternSet/@contextPatterns.10 //@ibexModel/@patternSet/@contextPatterns.6 //@ibexModel/@patternSet/@contextPatterns.7 //@ibexModel/@patternSet/@contextPatterns.4 //@ibexModel/@patternSet/@contextPatterns.13 //@ibexModel/@patternSet/@contextPatterns.5 //@ibexModel/@patternSet/@contextPatterns.12 //@ibexModel/@patternSet/@contextPatterns.0 //@ibexModel/@patternSet/@contextPatterns.14 //@ibexModel/@patternSet/@contextPatterns.16 //@ibexModel/@patternSet/@contextPatterns.18" requiredRules="//@ibexModel/@ruleSet/@rules.5 //@ibexModel/@ruleSet/@rules.3 //@ibexModel/@ruleSet/@rules.1 //@ibexModel/@ruleSet/@rules.4 //@ibexModel/@ruleSet/@rules.2 //@ibexModel/@ruleSet/@rules.0">
+<GipsIntermediate:GipsIntermediateModel xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:GipsIntermediate="platform:/resource/org.emoflon.gips.intermediate/model/GipsIntermediate.ecore" xmlns:IBeXPatternModel="platform:/resource/org.emoflon.ibex.patternmodel/model/IBeXPatternModel.ecore" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xsi:schemaLocation="http://www.eclipse.org/emf/2002/Ecore java://org.eclipse.emf.ecore.EcorePackage" name="Model" requiredPatterns="//@ibexModel/@patternSet/@contextPatterns.11 //@ibexModel/@patternSet/@contextPatterns.2 //@ibexModel/@patternSet/@contextPatterns.15 //@ibexModel/@patternSet/@contextPatterns.17 //@ibexModel/@patternSet/@contextPatterns.9 //@ibexModel/@patternSet/@contextPatterns.6 //@ibexModel/@patternSet/@contextPatterns.10 //@ibexModel/@patternSet/@contextPatterns.7 //@ibexModel/@patternSet/@contextPatterns.4 //@ibexModel/@patternSet/@contextPatterns.13 //@ibexModel/@patternSet/@contextPatterns.5 //@ibexModel/@patternSet/@contextPatterns.12 //@ibexModel/@patternSet/@contextPatterns.0 //@ibexModel/@patternSet/@contextPatterns.14 //@ibexModel/@patternSet/@contextPatterns.18 //@ibexModel/@patternSet/@contextPatterns.16" requiredRules="//@ibexModel/@ruleSet/@rules.5 //@ibexModel/@ruleSet/@rules.3 //@ibexModel/@ruleSet/@rules.1 //@ibexModel/@ruleSet/@rules.4 //@ibexModel/@ruleSet/@rules.2 //@ibexModel/@ruleSet/@rules.0">
   <ibexModel xmi:type="IBeXPatternModel:IBeXModel">
     <patternSet xmi:type="IBeXPatternModel:IBeXPatternSet">
-      <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="collectiveLanguagePairGuests" documentation="ALright nochmal verbessert. Jetzt wird nur noch auf die zwei gast Teams geprüft. Das ganze funktioniert, dawir in GuestAt schon prüfen, ob Guest und Host die gleiche Sprache sprechen und da wir nur zwei Sprachenim anmeldeformular anbieten, wird so schon sichergestellt, dass alle Teams an einem gang die gleiche sprache sprechen" localEdges="//@ibexModel/@edgeSet/@edges.22 //@ibexModel/@edgeSet/@edges.24" signatureNodes="//@ibexModel/@nodeSet/@nodes.26 //@ibexModel/@nodeSet/@nodes.41 //@ibexModel/@nodeSet/@nodes.46">
+      <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="collectiveLanguagePairGuests" documentation="ALright nochmal verbessert. Jetzt wird nur noch auf die zwei gast Teams geprüft. Das ganze funktioniert, dawir in GuestAt schon prüfen, ob Guest und Host die gleiche Sprache sprechen und da wir nur zwei Sprachenim anmeldeformular anbieten, wird so schon sichergestellt, dass alle Teams an einem gang die gleiche sprache sprechenich glaube hier kann man auch das pattern collectiveLanguageth benutzen, man muss dann nur drauf achten das h != h in unserem kontext" localEdges="//@ibexModel/@edgeSet/@edges.22 //@ibexModel/@edgeSet/@edges.24" signatureNodes="//@ibexModel/@nodeSet/@nodes.26 //@ibexModel/@nodeSet/@nodes.41 //@ibexModel/@nodeSet/@nodes.46">
         <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@ibexModel/@nodeSet/@nodes.41 //@ibexModel/@nodeSet/@nodes.46"/>
       </contextPatterns>
-      <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="collectiveLanguagePairGuests_CONDITION_t1_t2" documentation="ALright nochmal verbessert. Jetzt wird nur noch auf die zwei gast Teams geprüft. Das ganze funktioniert, dawir in GuestAt schon prüfen, ob Guest und Host die gleiche Sprache sprechen und da wir nur zwei Sprachenim anmeldeformular anbieten, wird so schon sichergestellt, dass alle Teams an einem gang die gleiche sprache sprechen" localEdges="//@ibexModel/@edgeSet/@edges.23 //@ibexModel/@edgeSet/@edges.25" localNodes="//@ibexModel/@nodeSet/@nodes.27" signatureNodes="//@ibexModel/@nodeSet/@nodes.43 //@ibexModel/@nodeSet/@nodes.48">
+      <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="collectiveLanguagePairGuests_CONDITION_t1_t2" documentation="ALright nochmal verbessert. Jetzt wird nur noch auf die zwei gast Teams geprüft. Das ganze funktioniert, dawir in GuestAt schon prüfen, ob Guest und Host die gleiche Sprache sprechen und da wir nur zwei Sprachenim anmeldeformular anbieten, wird so schon sichergestellt, dass alle Teams an einem gang die gleiche sprache sprechenich glaube hier kann man auch das pattern collectiveLanguageth benutzen, man muss dann nur drauf achten das h != h in unserem kontext" localEdges="//@ibexModel/@edgeSet/@edges.23 //@ibexModel/@edgeSet/@edges.25" localNodes="//@ibexModel/@nodeSet/@nodes.27" signatureNodes="//@ibexModel/@nodeSet/@nodes.43 //@ibexModel/@nodeSet/@nodes.48">
         <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@ibexModel/@nodeSet/@nodes.43 //@ibexModel/@nodeSet/@nodes.48"/>
       </contextPatterns>
       <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="collectiveLanguageth" documentation="pattern collectiveLanguagePair {t:Team{-speaks -> l}h:Team{-speaks -> l}l : Language}" localEdges="//@ibexModel/@edgeSet/@edges.16 //@ibexModel/@edgeSet/@edges.5" signatureNodes="//@ibexModel/@nodeSet/@nodes.12 //@ibexModel/@nodeSet/@nodes.24 //@ibexModel/@nodeSet/@nodes.29">
@@ -41,14 +41,6 @@
         </invocations>
       </contextPatterns>
       <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="languageClash2" documentation="" signatureNodes="//@ibexModel/@nodeSet/@nodes.15 //@ibexModel/@nodeSet/@nodes.32">
-        <attributeConstraint xmi:type="IBeXPatternModel:IBeXAttributeConstraint" relation="SMALLER">
-          <lhs xmi:type="IBeXPatternModel:IBeXAttributeExpression" node="//@ibexModel/@nodeSet/@nodes.32">
-            <attribute xmi:type="ecore:EAttribute" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/name"/>
-          </lhs>
-          <rhs xmi:type="IBeXPatternModel:IBeXAttributeExpression" node="//@ibexModel/@nodeSet/@nodes.15">
-            <attribute xmi:type="ecore:EAttribute" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team/name"/>
-          </rhs>
-        </attributeConstraint>
         <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@ibexModel/@nodeSet/@nodes.15 //@ibexModel/@nodeSet/@nodes.32"/>
         <invocations xmi:type="IBeXPatternModel:IBeXPatternInvocation" invokedPattern="//@ibexModel/@patternSet/@contextPatterns.3">
           <mapping xmi:type="IBeXPatternModel:IBeXNodeToNodeMapping" key="//@ibexModel/@nodeSet/@nodes.15" value="//@ibexModel/@nodeSet/@nodes.19"/>
@@ -109,6 +101,10 @@
           </rhs>
         </attributeConstraint>
         <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@ibexModel/@nodeSet/@nodes.39 //@ibexModel/@nodeSet/@nodes.44"/>
+        <invocations xmi:type="IBeXPatternModel:IBeXPatternInvocation" positive="true" invokedPattern="//@ibexModel/@patternSet/@contextPatterns.1">
+          <mapping xmi:type="IBeXPatternModel:IBeXNodeToNodeMapping" key="//@ibexModel/@nodeSet/@nodes.39" value="//@ibexModel/@nodeSet/@nodes.43"/>
+          <mapping xmi:type="IBeXPatternModel:IBeXNodeToNodeMapping" key="//@ibexModel/@nodeSet/@nodes.44" value="//@ibexModel/@nodeSet/@nodes.48"/>
+        </invocations>
       </contextPatterns>
       <contextPatterns xmi:type="IBeXPatternModel:IBeXContextPattern" name="trans_GuestGuest" documentation="mapping guestMeetingStarter to teamPairAtCourse;mapping guestMeetingMain to teamPairAtCourse;mapping guestMeetingDessert to teamPairAtCourse;constraint with teamPairAtCourse {mappings.guestAtStarter->filter(element.nodes.t == context.nodes.t1 &amp; element.nodes.c == context.nodes.c)->sum(element.value)+mappings.guestAtStarter->filter(element.nodes.t == context.nodes.t2 &amp; element.nodes.c == context.nodes.c)->sum(element.value)&lt;= 1 +mappings.guestMeetingStarter->filter(element.nodes.t1 == context.nodes.t1 &amp; element.nodes.t2 == context.nodes.t2 &amp; element.nodes.c == context.nodes.c)->sum(element.value)}constraint with teamPairAtCourse {mappings.guestAtMain->filter(element.nodes.t == context.nodes.t1 &amp; element.nodes.c == context.nodes.c)->sum(element.value)+mappings.guestAtMain->filter(element.nodes.t == context.nodes.t2 &amp; element.nodes.c == context.nodes.c)->sum(element.value)&lt;= 1 +mappings.guestMeetingMain->filter(element.nodes.t1 == context.nodes.t1 &amp; element.nodes.t2 == context.nodes.t2 &amp; element.nodes.c == context.nodes.c)->sum(element.value)}constraint with teamPairAtCourse {mappings.guestAtDessert->filter(element.nodes.t == context.nodes.t1 &amp; element.nodes.c == context.nodes.c)->sum(element.value)+mappings.guestAtDessert->filter(element.nodes.t == context.nodes.t2 &amp; element.nodes.c == context.nodes.c)->sum(element.value)&lt;= 1 +mappings.guestMeetingDessert->filter(element.nodes.t1 == context.nodes.t1 &amp; element.nodes.t2 == context.nodes.t2 &amp; element.nodes.c == context.nodes.c)->sum(element.value)}4. Das globale Haupt-Constraint: Summe ALLER Begegnungen über alle 3 Gänge &lt;= 1constraint with teamPair {A) Host-Guest Begegnungen (Vorspeise, Hauptspeise, Dessert)mappings.guestAtStarter->filter(element.nodes.t == context.nodes.t1 &amp; element.nodes.h == context.nodes.t2 |element.nodes.t == context.nodes.t2 &amp; element.nodes.h == context.nodes.t1)->sum(element.value) +mappings.guestAtMain->filter(element.nodes.t == context.nodes.t1 &amp; element.nodes.h == context.nodes.t2 |element.nodes.t == context.nodes.t2 &amp; element.nodes.h == context.nodes.t1)->sum(element.value) +mappings.guestAtDessert->filter(element.nodes.t == context.nodes.t1 &amp; element.nodes.h == context.nodes.t2 |element.nodes.t == context.nodes.t2 &amp; element.nodes.h == context.nodes.t1)->sum(element.value) +B) Guest-Guest Begegnungen (Vorspeise, Hauptspeise, Dessert)mappings.guestMeetingStarter->filter(element.nodes.t1 == context.nodes.t1 &amp; element.nodes.t2 == context.nodes.t2)->sum(element.value) +mappings.guestMeetingMain->filter(element.nodes.t1 == context.nodes.t1 &amp; element.nodes.t2 == context.nodes.t2)->sum(element.value) +mappings.guestMeetingDessert->filter(element.nodes.t1 == context.nodes.t1 &amp; element.nodes.t2 == context.nodes.t2)->sum(element.value)&lt;= 1}Neue Weg Funktion: Gast bei h1 -> Gast bei h2 (Reise von Host h1 zu Host h2)" localEdges="//@ibexModel/@edgeSet/@edges.29 //@ibexModel/@edgeSet/@edges.8" signatureNodes="//@ibexModel/@nodeSet/@nodes.21 //@ibexModel/@nodeSet/@nodes.22 //@ibexModel/@nodeSet/@nodes.37 //@ibexModel/@nodeSet/@nodes.53">
         <injectivityConstraints xmi:type="IBeXPatternModel:IBeXInjectivityConstraint" values="//@ibexModel/@nodeSet/@nodes.21 //@ibexModel/@nodeSet/@nodes.22"/>
@@ -1352,7 +1348,7 @@
       <rhs xmi:type="GipsIntermediate:IntegerLiteral" literal="1"/>
     </expression>
   </constraints>
-  <constraints xmi:type="GipsIntermediate:PatternConstraint" name="PatternConstraint10Ontrans_GuestGuest" pattern="//@ibexModel/@patternSet/@contextPatterns.16" contextPattern="//@ibexModel/@patternSet/@contextPatterns.16">
+  <constraints xmi:type="GipsIntermediate:MappingConstraint" name="MappingConstraint10Ontrans_GG" mapping="//@mappings.7">
     <expression xmi:type="GipsIntermediate:RelationalExpression" operator="LessOrEqual">
       <lhs xmi:type="GipsIntermediate:ArithmeticBinaryExpression">
         <lhs xmi:type="GipsIntermediate:MappingReference" mapping="//@mappings.3">
@@ -1410,45 +1406,9 @@
               </setReduce>
             </setExpression>
           </lhs>
-          <rhs xmi:type="GipsIntermediate:MappingReference" mapping="//@mappings.7">
-            <setExpression xmi:type="GipsIntermediate:SetExpression">
-              <setOperation xmi:type="GipsIntermediate:SetFilter">
-                <expression xmi:type="GipsIntermediate:BooleanBinaryExpression">
-                  <lhs xmi:type="GipsIntermediate:BooleanBinaryExpression">
-                    <lhs xmi:type="GipsIntermediate:RelationalExpression" operator="Equal" requiresComparables="true">
-                      <lhs xmi:type="GipsIntermediate:MemberReference">
-                        <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.37"/>
-                      </lhs>
-                      <rhs xmi:type="GipsIntermediate:MemberReference" local="true">
-                        <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.37"/>
-                      </rhs>
-                    </lhs>
-                    <rhs xmi:type="GipsIntermediate:RelationalExpression" operator="Equal" requiresComparables="true">
-                      <lhs xmi:type="GipsIntermediate:MemberReference">
-                        <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.21"/>
-                      </lhs>
-                      <rhs xmi:type="GipsIntermediate:MemberReference" local="true">
-                        <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.21"/>
-                      </rhs>
-                    </rhs>
-                  </lhs>
-                  <rhs xmi:type="GipsIntermediate:RelationalExpression" operator="Equal" requiresComparables="true">
-                    <lhs xmi:type="GipsIntermediate:MemberReference">
-                      <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.22"/>
-                    </lhs>
-                    <rhs xmi:type="GipsIntermediate:MemberReference" local="true">
-                      <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.22"/>
-                    </rhs>
-                  </rhs>
-                </expression>
-              </setOperation>
-              <setReduce xmi:type="GipsIntermediate:SetSummation">
-                <expression xmi:type="GipsIntermediate:ArithmeticBinaryExpression" operator="MULTIPLY">
-                  <lhs xmi:type="GipsIntermediate:DoubleLiteral" literal="-1.0"/>
-                  <rhs xmi:type="GipsIntermediate:VariableReference" variable="//@variables.7"/>
-                </expression>
-              </setReduce>
-            </setExpression>
+          <rhs xmi:type="GipsIntermediate:ArithmeticBinaryExpression" operator="MULTIPLY">
+            <lhs xmi:type="GipsIntermediate:DoubleLiteral" literal="-1.0"/>
+            <rhs xmi:type="GipsIntermediate:VariableReference" local="true" variable="//@variables.7"/>
           </rhs>
         </rhs>
       </lhs>
@@ -1463,7 +1423,7 @@
       </rhs>
     </expression>
   </constraints>
-  <constraints xmi:type="GipsIntermediate:PatternConstraint" name="PatternConstraint11Ontrans_HostGuest" pattern="//@ibexModel/@patternSet/@contextPatterns.18" contextPattern="//@ibexModel/@patternSet/@contextPatterns.18">
+  <constraints xmi:type="GipsIntermediate:MappingConstraint" name="MappingConstraint11Ontrans_HG" mapping="//@mappings.8">
     <expression xmi:type="GipsIntermediate:RelationalExpression" operator="LessOrEqual">
       <lhs xmi:type="GipsIntermediate:ArithmeticBinaryExpression">
         <lhs xmi:type="GipsIntermediate:MappingReference" mapping="//@mappings.0">
@@ -1511,35 +1471,9 @@
               </setReduce>
             </setExpression>
           </lhs>
-          <rhs xmi:type="GipsIntermediate:MappingReference" mapping="//@mappings.8">
-            <setExpression xmi:type="GipsIntermediate:SetExpression">
-              <setOperation xmi:type="GipsIntermediate:SetFilter">
-                <expression xmi:type="GipsIntermediate:BooleanBinaryExpression">
-                  <lhs xmi:type="GipsIntermediate:RelationalExpression" operator="Equal" requiresComparables="true">
-                    <lhs xmi:type="GipsIntermediate:MemberReference">
-                      <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.38"/>
-                    </lhs>
-                    <rhs xmi:type="GipsIntermediate:MemberReference" local="true">
-                      <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.38"/>
-                    </rhs>
-                  </lhs>
-                  <rhs xmi:type="GipsIntermediate:RelationalExpression" operator="Equal" requiresComparables="true">
-                    <lhs xmi:type="GipsIntermediate:MemberReference">
-                      <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.23"/>
-                    </lhs>
-                    <rhs xmi:type="GipsIntermediate:MemberReference" local="true">
-                      <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.23"/>
-                    </rhs>
-                  </rhs>
-                </expression>
-              </setOperation>
-              <setReduce xmi:type="GipsIntermediate:SetSummation">
-                <expression xmi:type="GipsIntermediate:ArithmeticBinaryExpression" operator="MULTIPLY">
-                  <lhs xmi:type="GipsIntermediate:DoubleLiteral" literal="-1.0"/>
-                  <rhs xmi:type="GipsIntermediate:VariableReference" variable="//@variables.8"/>
-                </expression>
-              </setReduce>
-            </setExpression>
+          <rhs xmi:type="GipsIntermediate:ArithmeticBinaryExpression" operator="MULTIPLY">
+            <lhs xmi:type="GipsIntermediate:DoubleLiteral" literal="-1.0"/>
+            <rhs xmi:type="GipsIntermediate:VariableReference" local="true" variable="//@variables.8"/>
           </rhs>
         </rhs>
       </lhs>
@@ -1554,7 +1488,7 @@
       </rhs>
     </expression>
   </constraints>
-  <constraints xmi:type="GipsIntermediate:PatternConstraint" name="PatternConstraint12Ontrans_GuestHost" pattern="//@ibexModel/@patternSet/@contextPatterns.17" contextPattern="//@ibexModel/@patternSet/@contextPatterns.17">
+  <constraints xmi:type="GipsIntermediate:MappingConstraint" name="MappingConstraint12Ontrans_GH" mapping="//@mappings.9">
     <expression xmi:type="GipsIntermediate:RelationalExpression" operator="LessOrEqual">
       <lhs xmi:type="GipsIntermediate:ArithmeticBinaryExpression">
         <lhs xmi:type="GipsIntermediate:MappingReference" mapping="//@mappings.3">
@@ -1602,35 +1536,9 @@
               </setReduce>
             </setExpression>
           </lhs>
-          <rhs xmi:type="GipsIntermediate:MappingReference" mapping="//@mappings.9">
-            <setExpression xmi:type="GipsIntermediate:SetExpression">
-              <setOperation xmi:type="GipsIntermediate:SetFilter">
-                <expression xmi:type="GipsIntermediate:BooleanBinaryExpression">
-                  <lhs xmi:type="GipsIntermediate:RelationalExpression" operator="Equal" requiresComparables="true">
-                    <lhs xmi:type="GipsIntermediate:MemberReference">
-                      <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.31"/>
-                    </lhs>
-                    <rhs xmi:type="GipsIntermediate:MemberReference" local="true">
-                      <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.31"/>
-                    </rhs>
-                  </lhs>
-                  <rhs xmi:type="GipsIntermediate:RelationalExpression" operator="Equal" requiresComparables="true">
-                    <lhs xmi:type="GipsIntermediate:MemberReference">
-                      <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.20"/>
-                    </lhs>
-                    <rhs xmi:type="GipsIntermediate:MemberReference" local="true">
-                      <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.20"/>
-                    </rhs>
-                  </rhs>
-                </expression>
-              </setOperation>
-              <setReduce xmi:type="GipsIntermediate:SetSummation">
-                <expression xmi:type="GipsIntermediate:ArithmeticBinaryExpression" operator="MULTIPLY">
-                  <lhs xmi:type="GipsIntermediate:DoubleLiteral" literal="-1.0"/>
-                  <rhs xmi:type="GipsIntermediate:VariableReference" variable="//@variables.9"/>
-                </expression>
-              </setReduce>
-            </setExpression>
+          <rhs xmi:type="GipsIntermediate:ArithmeticBinaryExpression" operator="MULTIPLY">
+            <lhs xmi:type="GipsIntermediate:DoubleLiteral" literal="-1.0"/>
+            <rhs xmi:type="GipsIntermediate:VariableReference" local="true" variable="//@variables.9"/>
           </rhs>
         </rhs>
       </lhs>
@@ -1645,7 +1553,7 @@
       </rhs>
     </expression>
   </constraints>
-  <constraints xmi:type="GipsIntermediate:PatternConstraint" name="PatternConstraint13Ontrans_GuestGuest" pattern="//@ibexModel/@patternSet/@contextPatterns.16" contextPattern="//@ibexModel/@patternSet/@contextPatterns.16">
+  <constraints xmi:type="GipsIntermediate:MappingConstraint" name="MappingConstraint13Ontrans_GG" mapping="//@mappings.7">
     <expression xmi:type="GipsIntermediate:RelationalExpression" operator="LessOrEqual">
       <lhs xmi:type="GipsIntermediate:ArithmeticBinaryExpression">
         <lhs xmi:type="GipsIntermediate:MappingReference" mapping="//@mappings.4">
@@ -1703,45 +1611,9 @@
               </setReduce>
             </setExpression>
           </lhs>
-          <rhs xmi:type="GipsIntermediate:MappingReference" mapping="//@mappings.7">
-            <setExpression xmi:type="GipsIntermediate:SetExpression">
-              <setOperation xmi:type="GipsIntermediate:SetFilter">
-                <expression xmi:type="GipsIntermediate:BooleanBinaryExpression">
-                  <lhs xmi:type="GipsIntermediate:BooleanBinaryExpression">
-                    <lhs xmi:type="GipsIntermediate:RelationalExpression" operator="Equal" requiresComparables="true">
-                      <lhs xmi:type="GipsIntermediate:MemberReference">
-                        <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.37"/>
-                      </lhs>
-                      <rhs xmi:type="GipsIntermediate:MemberReference" local="true">
-                        <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.37"/>
-                      </rhs>
-                    </lhs>
-                    <rhs xmi:type="GipsIntermediate:RelationalExpression" operator="Equal" requiresComparables="true">
-                      <lhs xmi:type="GipsIntermediate:MemberReference">
-                        <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.21"/>
-                      </lhs>
-                      <rhs xmi:type="GipsIntermediate:MemberReference" local="true">
-                        <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.21"/>
-                      </rhs>
-                    </rhs>
-                  </lhs>
-                  <rhs xmi:type="GipsIntermediate:RelationalExpression" operator="Equal" requiresComparables="true">
-                    <lhs xmi:type="GipsIntermediate:MemberReference">
-                      <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.22"/>
-                    </lhs>
-                    <rhs xmi:type="GipsIntermediate:MemberReference" local="true">
-                      <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.22"/>
-                    </rhs>
-                  </rhs>
-                </expression>
-              </setOperation>
-              <setReduce xmi:type="GipsIntermediate:SetSummation">
-                <expression xmi:type="GipsIntermediate:ArithmeticBinaryExpression" operator="MULTIPLY">
-                  <lhs xmi:type="GipsIntermediate:DoubleLiteral" literal="-1.0"/>
-                  <rhs xmi:type="GipsIntermediate:VariableReference" variable="//@variables.7"/>
-                </expression>
-              </setReduce>
-            </setExpression>
+          <rhs xmi:type="GipsIntermediate:ArithmeticBinaryExpression" operator="MULTIPLY">
+            <lhs xmi:type="GipsIntermediate:DoubleLiteral" literal="-1.0"/>
+            <rhs xmi:type="GipsIntermediate:VariableReference" local="true" variable="//@variables.7"/>
           </rhs>
         </rhs>
       </lhs>
@@ -1756,7 +1628,7 @@
       </rhs>
     </expression>
   </constraints>
-  <constraints xmi:type="GipsIntermediate:PatternConstraint" name="PatternConstraint14Ontrans_HostGuest" pattern="//@ibexModel/@patternSet/@contextPatterns.18" contextPattern="//@ibexModel/@patternSet/@contextPatterns.18">
+  <constraints xmi:type="GipsIntermediate:MappingConstraint" name="MappingConstraint14Ontrans_HG" mapping="//@mappings.8">
     <expression xmi:type="GipsIntermediate:RelationalExpression" operator="LessOrEqual">
       <lhs xmi:type="GipsIntermediate:ArithmeticBinaryExpression">
         <lhs xmi:type="GipsIntermediate:MappingReference" mapping="//@mappings.1">
@@ -1804,35 +1676,9 @@
               </setReduce>
             </setExpression>
           </lhs>
-          <rhs xmi:type="GipsIntermediate:MappingReference" mapping="//@mappings.8">
-            <setExpression xmi:type="GipsIntermediate:SetExpression">
-              <setOperation xmi:type="GipsIntermediate:SetFilter">
-                <expression xmi:type="GipsIntermediate:BooleanBinaryExpression">
-                  <lhs xmi:type="GipsIntermediate:RelationalExpression" operator="Equal" requiresComparables="true">
-                    <lhs xmi:type="GipsIntermediate:MemberReference">
-                      <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.38"/>
-                    </lhs>
-                    <rhs xmi:type="GipsIntermediate:MemberReference" local="true">
-                      <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.38"/>
-                    </rhs>
-                  </lhs>
-                  <rhs xmi:type="GipsIntermediate:RelationalExpression" operator="Equal" requiresComparables="true">
-                    <lhs xmi:type="GipsIntermediate:MemberReference">
-                      <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.23"/>
-                    </lhs>
-                    <rhs xmi:type="GipsIntermediate:MemberReference" local="true">
-                      <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.23"/>
-                    </rhs>
-                  </rhs>
-                </expression>
-              </setOperation>
-              <setReduce xmi:type="GipsIntermediate:SetSummation">
-                <expression xmi:type="GipsIntermediate:ArithmeticBinaryExpression" operator="MULTIPLY">
-                  <lhs xmi:type="GipsIntermediate:DoubleLiteral" literal="-1.0"/>
-                  <rhs xmi:type="GipsIntermediate:VariableReference" variable="//@variables.8"/>
-                </expression>
-              </setReduce>
-            </setExpression>
+          <rhs xmi:type="GipsIntermediate:ArithmeticBinaryExpression" operator="MULTIPLY">
+            <lhs xmi:type="GipsIntermediate:DoubleLiteral" literal="-1.0"/>
+            <rhs xmi:type="GipsIntermediate:VariableReference" local="true" variable="//@variables.8"/>
           </rhs>
         </rhs>
       </lhs>
@@ -1847,7 +1693,7 @@
       </rhs>
     </expression>
   </constraints>
-  <constraints xmi:type="GipsIntermediate:PatternConstraint" name="PatternConstraint15Ontrans_GuestHost" pattern="//@ibexModel/@patternSet/@contextPatterns.17" contextPattern="//@ibexModel/@patternSet/@contextPatterns.17">
+  <constraints xmi:type="GipsIntermediate:MappingConstraint" name="MappingConstraint15Ontrans_GH" mapping="//@mappings.9">
     <expression xmi:type="GipsIntermediate:RelationalExpression" operator="LessOrEqual">
       <lhs xmi:type="GipsIntermediate:ArithmeticBinaryExpression">
         <lhs xmi:type="GipsIntermediate:MappingReference" mapping="//@mappings.4">
@@ -1895,35 +1741,9 @@
               </setReduce>
             </setExpression>
           </lhs>
-          <rhs xmi:type="GipsIntermediate:MappingReference" mapping="//@mappings.9">
-            <setExpression xmi:type="GipsIntermediate:SetExpression">
-              <setOperation xmi:type="GipsIntermediate:SetFilter">
-                <expression xmi:type="GipsIntermediate:BooleanBinaryExpression">
-                  <lhs xmi:type="GipsIntermediate:RelationalExpression" operator="Equal" requiresComparables="true">
-                    <lhs xmi:type="GipsIntermediate:MemberReference">
-                      <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.31"/>
-                    </lhs>
-                    <rhs xmi:type="GipsIntermediate:MemberReference" local="true">
-                      <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.31"/>
-                    </rhs>
-                  </lhs>
-                  <rhs xmi:type="GipsIntermediate:RelationalExpression" operator="Equal" requiresComparables="true">
-                    <lhs xmi:type="GipsIntermediate:MemberReference">
-                      <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.20"/>
-                    </lhs>
-                    <rhs xmi:type="GipsIntermediate:MemberReference" local="true">
-                      <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.20"/>
-                    </rhs>
-                  </rhs>
-                </expression>
-              </setOperation>
-              <setReduce xmi:type="GipsIntermediate:SetSummation">
-                <expression xmi:type="GipsIntermediate:ArithmeticBinaryExpression" operator="MULTIPLY">
-                  <lhs xmi:type="GipsIntermediate:DoubleLiteral" literal="-1.0"/>
-                  <rhs xmi:type="GipsIntermediate:VariableReference" variable="//@variables.9"/>
-                </expression>
-              </setReduce>
-            </setExpression>
+          <rhs xmi:type="GipsIntermediate:ArithmeticBinaryExpression" operator="MULTIPLY">
+            <lhs xmi:type="GipsIntermediate:DoubleLiteral" literal="-1.0"/>
+            <rhs xmi:type="GipsIntermediate:VariableReference" local="true" variable="//@variables.9"/>
           </rhs>
         </rhs>
       </lhs>
@@ -2123,7 +1943,7 @@
                           </member>
                         </rhs>
                       </lhs>
-                      <rhs xmi:type="GipsIntermediate:IntegerLiteral" literal="2"/>
+                      <rhs xmi:type="GipsIntermediate:DoubleLiteral" literal="2.0"/>
                     </rhs>
                   </rhs>
                 </lhs>
@@ -2162,7 +1982,7 @@
                         </member>
                       </rhs>
                     </lhs>
-                    <rhs xmi:type="GipsIntermediate:IntegerLiteral" literal="2"/>
+                    <rhs xmi:type="GipsIntermediate:DoubleLiteral" literal="2.0"/>
                   </rhs>
                 </rhs>
               </expression>
@@ -2218,7 +2038,7 @@
                           </member>
                         </rhs>
                       </lhs>
-                      <rhs xmi:type="GipsIntermediate:IntegerLiteral" literal="2"/>
+                      <rhs xmi:type="GipsIntermediate:DoubleLiteral" literal="2.0"/>
                     </rhs>
                   </rhs>
                 </lhs>
@@ -2257,7 +2077,7 @@
                         </member>
                       </rhs>
                     </lhs>
-                    <rhs xmi:type="GipsIntermediate:IntegerLiteral" literal="2"/>
+                    <rhs xmi:type="GipsIntermediate:DoubleLiteral" literal="2.0"/>
                   </rhs>
                 </rhs>
               </expression>
@@ -2314,7 +2134,7 @@
                         </member>
                       </rhs>
                     </lhs>
-                    <rhs xmi:type="GipsIntermediate:IntegerLiteral" literal="2"/>
+                    <rhs xmi:type="GipsIntermediate:DoubleLiteral" literal="2.0"/>
                   </rhs>
                 </rhs>
               </lhs>
@@ -2353,87 +2173,8 @@
                       </member>
                     </rhs>
                   </lhs>
-                  <rhs xmi:type="GipsIntermediate:IntegerLiteral" literal="2"/>
+                  <rhs xmi:type="GipsIntermediate:DoubleLiteral" literal="2.0"/>
                 </rhs>
-              </rhs>
-            </expression>
-          </setReduce>
-        </setExpression>
-      </rhs>
-    </expression>
-    <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
-  </functions>
-  <functions xmi:type="GipsIntermediate:TypeFunction" name="totalDistancefalse">
-    <expression xmi:type="GipsIntermediate:ArithmeticBinaryExpression">
-      <lhs xmi:type="GipsIntermediate:ArithmeticBinaryExpression">
-        <lhs xmi:type="GipsIntermediate:MappingReference" mapping="//@mappings.3">
-          <setExpression xmi:type="GipsIntermediate:SetExpression">
-            <setOperation xmi:type="GipsIntermediate:SetFilter">
-              <expression xmi:type="GipsIntermediate:RelationalExpression" operator="Equal" requiresComparables="true">
-                <lhs xmi:type="GipsIntermediate:MemberReference">
-                  <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.34"/>
-                </lhs>
-                <rhs xmi:type="GipsIntermediate:ContextReference" local="true"/>
-              </expression>
-            </setOperation>
-            <setReduce xmi:type="GipsIntermediate:SetSummation">
-              <expression xmi:type="GipsIntermediate:ArithmeticBinaryExpression" operator="MULTIPLY">
-                <lhs xmi:type="GipsIntermediate:VariableReference" variable="//@variables.3"/>
-                <rhs xmi:type="GipsIntermediate:MemberReference">
-                  <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.51">
-                    <next xmi:type="GipsIntermediate:AttributeExpression">
-                      <feature xmi:type="ecore:EAttribute" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way/distance"/>
-                    </next>
-                  </member>
-                </rhs>
-              </expression>
-            </setReduce>
-          </setExpression>
-        </lhs>
-        <rhs xmi:type="GipsIntermediate:MappingReference" mapping="//@mappings.4">
-          <setExpression xmi:type="GipsIntermediate:SetExpression">
-            <setOperation xmi:type="GipsIntermediate:SetFilter">
-              <expression xmi:type="GipsIntermediate:RelationalExpression" operator="Equal" requiresComparables="true">
-                <lhs xmi:type="GipsIntermediate:MemberReference">
-                  <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.35"/>
-                </lhs>
-                <rhs xmi:type="GipsIntermediate:ContextReference" local="true"/>
-              </expression>
-            </setOperation>
-            <setReduce xmi:type="GipsIntermediate:SetSummation">
-              <expression xmi:type="GipsIntermediate:ArithmeticBinaryExpression" operator="MULTIPLY">
-                <lhs xmi:type="GipsIntermediate:VariableReference" variable="//@variables.4"/>
-                <rhs xmi:type="GipsIntermediate:MemberReference">
-                  <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.52">
-                    <next xmi:type="GipsIntermediate:AttributeExpression">
-                      <feature xmi:type="ecore:EAttribute" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way/distance"/>
-                    </next>
-                  </member>
-                </rhs>
-              </expression>
-            </setReduce>
-          </setExpression>
-        </rhs>
-      </lhs>
-      <rhs xmi:type="GipsIntermediate:MappingReference" mapping="//@mappings.5">
-        <setExpression xmi:type="GipsIntermediate:SetExpression">
-          <setOperation xmi:type="GipsIntermediate:SetFilter">
-            <expression xmi:type="GipsIntermediate:RelationalExpression" operator="Equal" requiresComparables="true">
-              <lhs xmi:type="GipsIntermediate:MemberReference">
-                <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.28"/>
-              </lhs>
-              <rhs xmi:type="GipsIntermediate:ContextReference" local="true"/>
-            </expression>
-          </setOperation>
-          <setReduce xmi:type="GipsIntermediate:SetSummation">
-            <expression xmi:type="GipsIntermediate:ArithmeticBinaryExpression" operator="MULTIPLY">
-              <lhs xmi:type="GipsIntermediate:VariableReference" variable="//@variables.5"/>
-              <rhs xmi:type="GipsIntermediate:MemberReference">
-                <member xmi:type="GipsIntermediate:NodeExpression" node="//@ibexModel/@nodeSet/@nodes.49">
-                  <next xmi:type="GipsIntermediate:AttributeExpression">
-                    <feature xmi:type="ecore:EAttribute" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Way/distance"/>
-                  </next>
-                </member>
               </rhs>
             </expression>
           </setReduce>
@@ -2445,9 +2186,9 @@
   <objective xmi:type="GipsIntermediate:Objective">
     <expression xmi:type="GipsIntermediate:ArithmeticBinaryExpression">
       <lhs xmi:type="GipsIntermediate:ArithmeticBinaryExpression" operator="MULTIPLY">
-        <lhs xmi:type="GipsIntermediate:LinearFunctionReference" function="//@functions.1"/>
-        <rhs xmi:type="GipsIntermediate:ArithmeticBinaryExpression" operator="POW">
-          <lhs xmi:type="GipsIntermediate:TypeReference">
+        <lhs xmi:type="GipsIntermediate:ArithmeticBinaryExpression" operator="DIVIDE">
+          <lhs xmi:type="GipsIntermediate:LinearFunctionReference" function="//@functions.1"/>
+          <rhs xmi:type="GipsIntermediate:TypeReference">
             <setExpression xmi:type="GipsIntermediate:SetExpression">
               <setReduce xmi:type="GipsIntermediate:SetSummation">
                 <expression xmi:type="GipsIntermediate:MemberReference">
@@ -2458,14 +2199,25 @@
               </setReduce>
             </setExpression>
             <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Root"/>
-          </lhs>
-          <rhs xmi:type="GipsIntermediate:DoubleLiteral" literal="-1.0"/>
+          </rhs>
+        </lhs>
+        <rhs xmi:type="GipsIntermediate:TypeReference">
+          <setExpression xmi:type="GipsIntermediate:SetExpression">
+            <setReduce xmi:type="GipsIntermediate:SetSummation">
+              <expression xmi:type="GipsIntermediate:MemberReference">
+                <member xmi:type="GipsIntermediate:AttributeExpression">
+                  <feature xmi:type="ecore:EAttribute" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Root/ageMultiplier"/>
+                </member>
+              </expression>
+            </setReduce>
+          </setExpression>
+          <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Root"/>
         </rhs>
       </lhs>
       <rhs xmi:type="GipsIntermediate:ArithmeticBinaryExpression" operator="MULTIPLY">
-        <lhs xmi:type="GipsIntermediate:LinearFunctionReference" function="//@functions.0"/>
-        <rhs xmi:type="GipsIntermediate:ArithmeticBinaryExpression" operator="POW">
-          <lhs xmi:type="GipsIntermediate:TypeReference">
+        <lhs xmi:type="GipsIntermediate:ArithmeticBinaryExpression" operator="DIVIDE">
+          <lhs xmi:type="GipsIntermediate:LinearFunctionReference" function="//@functions.0"/>
+          <rhs xmi:type="GipsIntermediate:TypeReference">
             <setExpression xmi:type="GipsIntermediate:SetExpression">
               <setReduce xmi:type="GipsIntermediate:SetSummation">
                 <expression xmi:type="GipsIntermediate:MemberReference">
@@ -2476,13 +2228,24 @@
               </setReduce>
             </setExpression>
             <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Root"/>
-          </lhs>
-          <rhs xmi:type="GipsIntermediate:DoubleLiteral" literal="-1.0"/>
+          </rhs>
+        </lhs>
+        <rhs xmi:type="GipsIntermediate:TypeReference">
+          <setExpression xmi:type="GipsIntermediate:SetExpression">
+            <setReduce xmi:type="GipsIntermediate:SetSummation">
+              <expression xmi:type="GipsIntermediate:MemberReference">
+                <member xmi:type="GipsIntermediate:AttributeExpression">
+                  <feature xmi:type="ecore:EAttribute" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Root/distanzeMultiplier"/>
+                </member>
+              </expression>
+            </setReduce>
+          </setExpression>
+          <type xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Root"/>
         </rhs>
       </rhs>
     </expression>
   </objective>
-  <requiredTypes xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   <requiredTypes xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Course"/>
+  <requiredTypes xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Team"/>
   <requiredTypes xmi:type="ecore:EClass" href="platform:/resource/runningdinnermetamodel/model/Runningdinnermetamodel.ecore#//Root"/>
 </GipsIntermediate:GipsIntermediateModel>

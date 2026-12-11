@@ -20,8 +20,8 @@ import org.emoflon.gips.core.milp.model.NestedLinearFunction;
 
 public class RunningdinnergipssolutionGipsObjective extends GipsObjective<RunningdinnergipssolutionGipsAPI>{
 	
-	protected AgeDifference ageDifference;
 	protected TotalDistance totalDistance;
+	protected AgeDifference ageDifference;
 	
 	public RunningdinnergipssolutionGipsObjective(final RunningdinnergipssolutionGipsAPI engine, final Objective objective) {
 		super(engine, objective);
@@ -29,8 +29,8 @@ public class RunningdinnergipssolutionGipsObjective extends GipsObjective<Runnin
 	
 	@Override
 	protected void initLocalObjectives() {
-		ageDifference = (AgeDifference) engine.getLinearFunctions().get("ageDifference");
 		totalDistance = (TotalDistance) engine.getLinearFunctions().get("totalDistance");
+		ageDifference = (AgeDifference) engine.getLinearFunctions().get("ageDifference");
 	}
 	
 	@Override
@@ -41,10 +41,10 @@ public class RunningdinnergipssolutionGipsObjective extends GipsObjective<Runnin
 	}
 	
 	
-	protected double builder_0() {
-		return (1.0) * (Math.pow(indexer.getObjectsOfType("Root").parallelStream().map(type -> (Root) type).map(elt -> (double)(elt.getAvgAgeDifference())).reduce(0.0, (sum, elt) -> sum + elt), -1.0));
-	}
 	protected double builder_1() {
-		return (1.0) * (Math.pow(indexer.getObjectsOfType("Root").parallelStream().map(type -> (Root) type).map(elt -> (double)(elt.getAvgDistance())).reduce(0.0, (sum, elt) -> sum + elt), -1.0));
+		return ((1.0) / (indexer.getObjectsOfType("Root").parallelStream().map(type -> (Root) type).map(elt -> (double)(elt.getAvgDistance())).reduce(0.0, (sum, elt) -> sum + elt))) * (indexer.getObjectsOfType("Root").parallelStream().map(type -> (Root) type).map(elt -> (double)(elt.getDistanzeMultiplier())).reduce(0.0, (sum, elt) -> sum + elt));
+	}
+	protected double builder_0() {
+		return ((1.0) / (indexer.getObjectsOfType("Root").parallelStream().map(type -> (Root) type).map(elt -> (double)(elt.getAvgAgeDifference())).reduce(0.0, (sum, elt) -> sum + elt))) * (indexer.getObjectsOfType("Root").parallelStream().map(type -> (Root) type).map(elt -> (double)(elt.getAgeMultiplier())).reduce(0.0, (sum, elt) -> sum + elt));
 	}
 }

@@ -18,14 +18,8 @@ public class NotificationActor extends GenericNotificationActor {
 	
 	@Override
 	protected void initializeExploration() {
-		explorationConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getWay(), obj -> {
+		explorationConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getGroup(), obj -> {
 			Collection<EObject> children = new LinkedList<>();
-			return children;
-		});
-		explorationConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getTeam(), obj -> {
-			Collection<EObject> children = new LinkedList<>();
-			runningdinnermetamodel.Team _team = (runningdinnermetamodel.Team) obj;
-			children.addAll(_team.getWay());
 			return children;
 		});
 		explorationConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getCourse(), obj -> {
@@ -36,7 +30,17 @@ public class NotificationActor extends GenericNotificationActor {
 			Collection<EObject> children = new LinkedList<>();
 			return children;
 		});
-		explorationConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getGroup(), obj -> {
+		explorationConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getLanguage(), obj -> {
+			Collection<EObject> children = new LinkedList<>();
+			return children;
+		});
+		explorationConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getTeam(), obj -> {
+			Collection<EObject> children = new LinkedList<>();
+			runningdinnermetamodel.Team _team = (runningdinnermetamodel.Team) obj;
+			children.addAll(_team.getWay());
+			return children;
+		});
+		explorationConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getWay(), obj -> {
 			Collection<EObject> children = new LinkedList<>();
 			return children;
 		});
@@ -48,10 +52,6 @@ public class NotificationActor extends GenericNotificationActor {
 			children.addAll(_root.getCourse());
 			children.addAll(_root.getCriticalAllergies());
 			children.addAll(_root.getLanguages());
-			return children;
-		});
-		explorationConsumer.put(runningdinnermetamodel.RunningdinnermetamodelPackage.eINSTANCE.getLanguage(), obj -> {
-			Collection<EObject> children = new LinkedList<>();
 			return children;
 		});
 	}

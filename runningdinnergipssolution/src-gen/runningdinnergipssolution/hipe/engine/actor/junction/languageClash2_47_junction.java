@@ -28,7 +28,6 @@ import hipe.generic.actor.junction.GenericJunctionActor;
 import hipe.network.JunctionNode;
 
 public class languageClash2_47_junction extends GenericJunctionActor{
-	private Map<Object, Collection<HMatch>> team_1_AttrMap = HiPEMultiUtil.createMap();
 	
 	@Override
 	protected void initializePorts(Map<String, ActorRef> name2actor, JunctionNode node) {
@@ -40,36 +39,10 @@ public class languageClash2_47_junction extends GenericJunctionActor{
 	
 	@Override
 	protected void registerMatchForAttributeChanges(HMatch match) {
-		Object[] matchObjects = match.getNodes();
-		Collection<HMatch> team_0_Matches = team_1_AttrMap.get(matchObjects[0]);
-		if(team_0_Matches == null) {
-			team_0_Matches = new LinkedList<>();
-			team_1_AttrMap.put(matchObjects[0], team_0_Matches);
-		}
-		
-		team_0_Matches.add(match);
-		
-		Collection<HMatch> team_1_Matches = team_1_AttrMap.get(matchObjects[1]);
-		if(team_1_Matches == null) {
-			team_1_Matches = new LinkedList<>();
-			team_1_AttrMap.put(matchObjects[1], team_1_Matches);
-		}
-		
-		team_1_Matches.add(match);
-		
 	}
 	
 	@Override
 	protected void deregisterMatchForAttributeChanges(Set<HMatch> matches, HMatch match) {
-		Object[] matchObjects = match.getNodes();
-		Collection<HMatch> matches_0 = team_1_AttrMap.get(matchObjects[0]);
-		if(matches_0 != null) {
-			matches_0.remove(match);
-		}
-		Collection<HMatch> matches_1 = team_1_AttrMap.get(matchObjects[1]);
-		if(matches_1 != null) {
-			matches_1.remove(match);
-		}
 	}
 	
 	@Override
@@ -78,26 +51,6 @@ public class languageClash2_47_junction extends GenericJunctionActor{
 			message.initialMessage.increment();
 			port.forwardMessage(message);
 		}
-		Object obj = message.node;
-		if(obj instanceof runningdinnermetamodel.Team) {
-			if(team_1_AttrMap.containsKey(obj)) {
-				for(HMatch attr_match : team_1_AttrMap.get(obj)) {
-					for(int i=0; i<ports.size(); i++) {
-						Port<HMatch> port = ports.get(i);
-						HMatch match = attr_match;
-												
-						if(match.isConstraintSatisfied(i)) {
-							if(!constraints.get(i).apply(match, i))
-								port.sendRemove(message.initialMessage, match);
-						}
-						else {
-							if(constraints.get(i).apply(match, i))
-								port.sendAdd(message.initialMessage, match);
-						}
-					}
-				}
-			}
-		}
 		
 		message.initialMessage.decrement();
 	}
@@ -105,7 +58,7 @@ public class languageClash2_47_junction extends GenericJunctionActor{
 	public boolean check_constraint_10(HMatch match, int index) {
 		runningdinnermetamodel.Team h = (runningdinnermetamodel.Team) match.getNodes()[0];
 		runningdinnermetamodel.Team t = (runningdinnermetamodel.Team) match.getNodes()[1];
-		boolean predicate = !h.equals(t) && t.getName()<h.getName();
+		boolean predicate = !h.equals(t);
 		match.setConstraintSatisfied(index, predicate);
 		return predicate;
 	}

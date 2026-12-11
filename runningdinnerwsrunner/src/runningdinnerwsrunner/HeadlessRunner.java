@@ -2,9 +2,8 @@ package runningdinnerwsrunner;
 
 import java.io.IOException;
 import java.nio.file.Path;
-import java.util.Date;
-import java.util.logging.Logger;
 import java.time.LocalDateTime;
+import java.util.logging.Logger;
 
 import org.emoflon.gips.core.milp.SolverOutput;
 
@@ -19,9 +18,9 @@ public class HeadlessRunner {
 	private static final Logger logger = Logger.getLogger(HeadlessRunner.class.getName());
 
 	public static void main(String[] args) {
-		if (args.length != 3) {
-			throw new IllegalArgumentException("Expected one argument: the dataset folder or its path.");
-			// TODO
+		if (args.length != 5) {
+			throw new IllegalArgumentException(
+					"Expected five arguments: <dataset folder> <thread count> <time limit> <age multiplier> <distance multiplier>.");
 		}
 		
 		LoggerUtils.configureLogging(logger);
@@ -31,7 +30,8 @@ public class HeadlessRunner {
 		} catch (final IOException e) {
 			throw new IllegalArgumentException("Could not locate the dataset directory.", e);
 		}
-
+		final String ageMultiplier = args[3];
+		final String distanceMultiplier = args[4];
 		final Path inputModel = datasetDirectory.resolve("model-in.xmi");
 		final Path outputModel = datasetDirectory.resolve("model-out.xmi");
 		final CsvToModel converter = new CsvToModel();
@@ -39,7 +39,9 @@ public class HeadlessRunner {
 			converter.convertCsvToModel(
 					datasetDirectory.resolve("inputCsvTeams.csv").toString(),
 					datasetDirectory.resolve("inputCsvWayMatrix.csv").toString(),
-					datasetDirectory.resolve("distanceToParty.csv").toString());
+					datasetDirectory.resolve("distanceToParty.csv").toString(),
+					ageMultiplier,
+					distanceMultiplier);
 			converter.save(inputModel.toString());
 		} catch (final IOException e) {
 			throw new IllegalStateException("Could not create the input model.", e);
